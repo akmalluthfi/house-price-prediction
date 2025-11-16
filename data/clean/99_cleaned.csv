@@ -1,0 +1,5096 @@
+price,bedroom,bathroom,land_area,building_area,location
+200,2,1,78,78,Surabaya
+200,2,1,72,70,"Jambangan, Surabaya"
+200,3,1,152,150,Surabaya
+200,2,1,78,75,Surabaya
+225,4,2,143,143,"Wiyung, Surabaya"
+235,2,1,69,65,Surabaya
+241,2,1,84,52,Surabaya
+247,2,1,90,78,Gresik
+250,4,2,79,120,Surabaya
+250,2,1,79,40,Surabaya
+250,2,1,72,72,Sidoarjo
+250,2,1,72,56,Surabaya
+255,2,1,149,149,Surabaya
+260,2,1,78,78,Surabaya
+260,2,1,94,64,Gresik
+265,1,1,24,24,"Tambaksari, Surabaya"
+268,2,1,48,36,Gresik
+270,2,1,60,32,Gresik
+270,2,2,21,40,Surabaya
+275,2,1,48,36,Gresik
+275,2,1,22,40,"Kenjeran, Surabaya"
+280,2,2,21,42,"Mulyorejo, Surabaya"
+280,2,2,21,40,"Tambaksari, Surabaya"
+280,2,1,148,130,Sidoarjo
+280,3,1,69,69,Surabaya
+290,1,1,33,33,"Tambaksari, Surabaya"
+290,1,1,33,33,"Kenjeran, Surabaya"
+293,2,1,72,36,Surabaya
+300,2,1,60,30,Surabaya
+300,2,1,60,30,"Lakarsantri, Surabaya"
+300,2,1,60,36,Surabaya
+300,2,1,92,36,Surabaya
+300,2,1,70,36,Surabaya
+300,2,1,24,50,Surabaya
+300,2,2,24,24,Surabaya
+300,2,2,27,50,"Sukolilo, Surabaya"
+300,2,2,21,50,Surabaya
+300,2,1,21,50,"Sukolilo, Surabaya"
+300,2,1,72,36,Surabaya
+300,2,1,105,71,Surabaya
+300,2,1,98,76,Gresik
+300,2,1,34,60,Gresik
+300,3,2,72,72,"Benowo, Surabaya"
+306,1,1,18,25,Surabaya
+315,3,1,90,90,"Pakal, Surabaya"
+315,2,2,21,42,"Tambaksari, Surabaya"
+315,1,2,18,36,"Kenjeran, Surabaya"
+315,2,1,90,90,"Pakal, Surabaya"
+315,2,2,21,42,Surabaya
+317,2,1,61,40,"Tandes, Surabaya"
+325,2,2,20,40,"Tambaksari, Surabaya"
+325,2,1,120,84,"Benowo, Surabaya"
+325,2,1,90,60,Surabaya
+325,2,1,45,30,Gresik
+329,2,1,120,84,"Tandes, Surabaya"
+335,2,1,24,19,"Benowo, Surabaya"
+338,2,1,110,82,Surabaya
+338,2,1,91,70,"Tandes, Surabaya"
+342,2,1,60,34,Gresik
+349,1,1,152,120,"Lakarsantri, Surabaya"
+350,3,3,84,80,Surabaya
+350,2,1,90,36,Sidoarjo
+350,2,1,91,91,"Tandes, Surabaya"
+350,2,1,28,28,"Jambangan, Surabaya"
+350,2,1,92,60,Surabaya
+350,2,1,90,36,Surabaya
+350,2,1,63,63,Surabaya
+352,3,1,84,82,Surabaya
+353,1,1,84,34,"Rungkut, Surabaya"
+355,2,1,72,36,Sidoarjo
+360,2,1,24,72,"Tambaksari, Surabaya"
+368,2,1,60,36,Surabaya
+370,2,1,60,60,"Pakal, Surabaya"
+372,2,1,60,34,Gresik
+374,2,1,69,42,"Benowo, Surabaya"
+375,2,1,42,54,"Rungkut, Surabaya"
+375,2,1,71,60,"Pakal, Surabaya"
+375,2,1,70,36,Surabaya
+380,2,1,72,36,Surabaya
+381,1,1,86,50,"Rungkut, Surabaya"
+385,2,1,72,45,Surabaya
+387,3,2,89,80,"Rungkut, Surabaya"
+388,2,1,60,36,Gresik
+388,2,1,60,36,"Lakarsantri, Surabaya"
+389,2,1,25,25,"Rungkut, Surabaya"
+390,2,1,72,36,Surabaya
+390,2,1,30,60,"Tambaksari, Surabaya"
+397,2,1,60,34,Gresik
+399,1,1,25,20,Surabaya
+399,2,1,60,40,"Wiyung, Surabaya"
+399,2,1,25,45,"Rungkut, Surabaya"
+400,2,1,27,28,Surabaya
+400,2,1,36,40,Surabaya
+400,2,1,78,57,Surabaya
+400,2,1,95,95,Surabaya
+400,3,1,91,91,Sidoarjo
+400,2,1,32,58,"Benowo, Surabaya"
+400,2,1,69,45,"Pakal, Surabaya"
+400,1,1,27,29,"Rungkut, Surabaya"
+400,2,1,50,40,"Rungkut, Surabaya"
+400,2,1,60,48,"Rungkut, Surabaya"
+400,2,1,69,55,Surabaya
+400,3,2,185,100,"Rungkut, Surabaya"
+400,2,1,28,21,Surabaya
+410,2,1,105,105,Surabaya
+410,2,1,90,96,"Pakal, Surabaya"
+411,2,1,60,40,Gresik
+411,2,1,60,40,"Wiyung, Surabaya"
+413,2,1,116,60,"Pakal, Surabaya"
+417,2,2,35,68,Surabaya
+420,3,1,112,112,Surabaya
+420,2,1,84,67,Surabaya
+420,3,2,112,120,Surabaya
+420,2,1,50,30,Surabaya
+420,2,2,112,100,Surabaya
+420,2,2,84,67,"Rungkut, Surabaya"
+425,3,2,126,126,Surabaya
+425,2,1,134,30,"Benowo, Surabaya"
+425,2,1,27,31,Surabaya
+425,2,2,40,68,"Wiyung, Surabaya"
+425,2,1,58,38,Surabaya
+425,2,1,72,36,Sidoarjo
+425,2,2,24,40,Surabaya
+430,2,1,60,40,Surabaya
+430,2,1,60,36,Gresik
+430,2,1,60,30,"Wiyung, Surabaya"
+434,2,1,72,32,Sidoarjo
+435,2,1,40,30,Surabaya
+435,2,1,50,50,Surabaya
+435,2,1,40,30,"Rungkut, Surabaya"
+435,3,1,90,75,Surabaya
+436,2,1,148,120,Surabaya
+445,2,1,90,40,Sidoarjo
+450,5,2,73,73,"Tandes, Surabaya"
+450,2,1,54,54,"Rungkut, Surabaya"
+450,2,1,54,45,"Rungkut, Surabaya"
+450,2,1,65,50,"Kenjeran, Surabaya"
+450,2,1,35,35,"Rungkut, Surabaya"
+450,2,1,90,80,"Wiyung, Surabaya"
+450,2,1,54,54,Surabaya
+450,2,1,90,90,"Benowo, Surabaya"
+450,2,1,54,40,"Rungkut, Surabaya"
+450,2,1,54,70,"Rungkut, Surabaya"
+450,2,1,35,70,Surabaya
+450,2,1,72,35,"Benowo, Surabaya"
+454,1,1,27,28,Surabaya
+455,2,1,84,120,"Benowo, Surabaya"
+455,2,1,70,140,"Benowo, Surabaya"
+460,2,1,72,36,Sidoarjo
+465,1,1,24,72,"Tambaksari, Surabaya"
+469,1,1,177,120,"Mulyorejo, Surabaya"
+470,2,1,60,36,Gresik
+470,2,1,72,72,"Tenggilis Mejoyo, Surabaya"
+470,2,2,28,55,"Rungkut, Surabaya"
+470,2,1,54,70,"Rungkut, Surabaya"
+470,2,1,60,36,Surabaya
+474,2,1,72,45,Sidoarjo
+475,2,1,72,42,Gresik
+475,2,1,54,40,Surabaya
+475,2,1,72,40,"Rungkut, Surabaya"
+485,2,2,32,48,Surabaya
+485,2,1,90,90,Surabaya
+485,2,2,32,52,"Rungkut, Surabaya"
+485,2,2,32,60,Surabaya
+485,2,1,90,70,Sidoarjo
+485,2,1,90,65,Sidoarjo
+490,2,1,28,56,Surabaya
+490,2,2,30,60,"Rungkut, Surabaya"
+490,2,1,72,30,Sidoarjo
+490,3,2,60,29,Sidoarjo
+490,2,2,28,56,"Kenjeran, Surabaya"
+490,2,2,32,60,Surabaya
+490,2,1,52,36,"Rungkut, Surabaya"
+490,2,1,72,30,Surabaya
+494,2,1,100,65,"Rungkut, Surabaya"
+495,2,1,84,45,Sidoarjo
+495,2,1,69,40,Surabaya
+495,2,2,32,60,"Rungkut, Surabaya"
+495,2,1,84,50,Gresik
+495,5,1,120,100,Surabaya
+498,3,1,48,70,Surabaya
+498,2,1,50,50,Surabaya
+499,2,2,36,60,Surabaya
+499,2,1,72,36,Sidoarjo
+499,2,1,54,50,"Rungkut, Surabaya"
+500,2,1,50,30,"Rungkut, Surabaya"
+500,2,1,78,45,Sidoarjo
+500,2,1,84,50,Gresik
+500,2,1,60,50,Surabaya
+500,2,1,50,30,Surabaya
+500,2,1,60,40,"Rungkut, Surabaya"
+500,2,1,60,40,Surabaya
+500,2,1,72,72,Surabaya
+500,4,2,96,96,"Benowo, Surabaya"
+500,2,1,75,75,"Benowo, Surabaya"
+500,2,1,54,54,"Sambikerep, Surabaya"
+500,2,1,75,75,"Pakal, Surabaya"
+500,3,1,125,125,Surabaya
+500,2,1,54,54,"Rungkut, Surabaya"
+500,2,1,48,36,"Rungkut, Surabaya"
+500,2,1,72,36,Surabaya
+500,2,1,50,35,"Rungkut, Surabaya"
+500,2,1,33,22,"Rungkut, Surabaya"
+500,1,2,19,40,Surabaya
+500,2,1,50,36,Surabaya
+500,2,1,47,31,Surabaya
+500,2,1,40,26,Surabaya
+500,2,2,30,37,"Rungkut, Surabaya"
+500,2,1,80,36,Gresik
+500,2,1,131,120,"Wiyung, Surabaya"
+500,2,2,80,80,Surabaya
+500,3,2,65,65,Gresik
+500,3,2,105,105,"Rungkut, Surabaya"
+500,2,1,60,36,Gresik
+502,2,1,96,120,Surabaya
+505,2,1,60,36,Surabaya
+507,2,1,145,120,Surabaya
+507,1,1,90,80,Surabaya
+510,2,1,72,36,Sidoarjo
+510,2,1,72,32,"Rungkut, Surabaya"
+510,2,1,72,30,Sidoarjo
+510,3,1,84,45,Surabaya
+520,2,1,168,170,"Kenjeran, Surabaya"
+520,2,1,90,132,"Rungkut, Surabaya"
+520,2,1,185,120,"Rungkut, Surabaya"
+525,2,1,72,36,"Rungkut, Surabaya"
+525,2,1,37,37,"Rungkut, Surabaya"
+525,2,2,33,66,Surabaya
+525,2,2,34,68,"Rungkut, Surabaya"
+525,2,2,40,80,"Tambaksari, Surabaya"
+525,2,2,40,80,"Rungkut, Surabaya"
+525,2,1,60,36,"Wiyung, Surabaya"
+525,2,1,45,30,"Tambaksari, Surabaya"
+525,2,1,45,45,"Tambaksari, Surabaya"
+525,2,1,72,50,Sidoarjo
+527,2,2,32,40,Surabaya
+527,2,2,32,43,"Rungkut, Surabaya"
+530,2,1,60,45,"Rungkut, Surabaya"
+530,1,1,72,50,Surabaya
+530,2,1,48,28,Surabaya
+530,2,1,109,70,"Rungkut, Surabaya"
+531,1,1,72,50,Surabaya
+534,1,1,84,120,Surabaya
+535,2,1,50,50,Surabaya
+536,2,1,78,51,"Sambikerep, Surabaya"
+540,3,1,91,45,"Lakarsantri, Surabaya"
+540,2,1,72,30,Sidoarjo
+545,2,1,72,36,Sidoarjo
+545,2,2,25,42,Surabaya
+546,2,1,125,100,Surabaya
+546,2,1,112,130,Surabaya
+550,4,2,70,50,"Benowo, Surabaya"
+550,2,1,82,53,Surabaya
+550,2,1,44,44,Surabaya
+550,2,1,72,90,Surabaya
+550,2,1,72,36,Sidoarjo
+550,2,1,84,36,Gresik
+550,2,1,75,60,"Pakal, Surabaya"
+550,2,1,82,53,"Lakarsantri, Surabaya"
+550,2,1,84,45,Surabaya
+550,2,1,35,35,"Rungkut, Surabaya"
+550,2,2,36,72,"Wiyung, Surabaya"
+550,3,1,87,65,Surabaya
+550,2,1,72,36,Surabaya
+550,3,1,100,70,Surabaya
+550,3,1,95,135,Surabaya
+550,2,2,35,70,"Tambaksari, Surabaya"
+550,2,1,84,84,"Wiyung, Surabaya"
+550,2,1,62,38,"Pakal, Surabaya"
+550,2,1,104,86,Surabaya
+550,2,2,28,50,"Kenjeran, Surabaya"
+550,2,1,50,30,"Rungkut, Surabaya"
+550,2,2,28,50,Surabaya
+550,2,1,50,36,Surabaya
+550,3,2,72,55,"Rungkut, Surabaya"
+550,2,1,65,65,"Kenjeran, Surabaya"
+555,3,2,90,60,Surabaya
+560,2,1,105,100,Surabaya
+567,2,1,90,60,"Pakal, Surabaya"
+567,2,1,90,60,"Benowo, Surabaya"
+570,2,1,90,60,"Waru, Sidoarjo"
+575,2,1,72,36,"Rungkut, Surabaya"
+575,2,1,90,90,Surabaya
+575,2,1,72,38,Surabaya
+575,2,2,34,57,Surabaya
+575,2,2,34,57,"Rungkut, Surabaya"
+575,2,2,44,55,"Rungkut, Surabaya"
+575,3,2,45,90,"Rungkut, Surabaya"
+575,2,2,40,50,Surabaya
+575,2,1,61,46,Surabaya
+575,2,1,45,30,"Tambaksari, Surabaya"
+575,2,1,40,50,Surabaya
+580,3,1,90,60,Surabaya
+580,3,2,60,65,"Wiyung, Surabaya"
+580,3,2,60,60,"Waru, Sidoarjo"
+580,2,1,84,45,Gresik
+580,2,2,42,58,"Sambikerep, Surabaya"
+580,3,2,127,127,Surabaya
+584,3,2,60,65,Gresik
+585,2,1,112,224,Surabaya
+585,2,1,50,36,"Rungkut, Surabaya"
+585,2,2,48,45,Surabaya
+585,3,3,60,63,Surabaya
+585,2,1,72,60,Surabaya
+585,2,2,42,58,"Sambikerep, Surabaya"
+585,3,3,60,63,"Rungkut, Surabaya"
+585,3,3,60,63,"Wiyung, Surabaya"
+585,2,1,105,77,"Rungkut, Surabaya"
+587,3,2,60,64,"Rungkut, Surabaya"
+587,2,2,32,55,Surabaya
+590,2,2,78,156,Gresik
+590,2,1,50,40,"Rungkut, Surabaya"
+590,1,4,96,96,Sidoarjo
+590,2,1,72,32,"Waru, Sidoarjo"
+590,2,1,52,40,Surabaya
+590,2,1,52,40,"Rungkut, Surabaya"
+590,3,2,90,65,Sidoarjo
+594,2,1,90,40,Sidoarjo
+594,3,1,147,145,Surabaya
+594,2,1,147,105,"Tambaksari, Surabaya"
+595,2,1,90,60,"Benowo, Surabaya"
+595,2,2,32,64,"Kenjeran, Surabaya"
+595,2,1,90,60,"Tandes, Surabaya"
+595,2,1,90,60,Surabaya
+595,2,1,50,36,"Rungkut, Surabaya"
+595,2,1,90,60,"Pakal, Surabaya"
+597,2,1,44,66,Surabaya
+598,3,2,60,65,"Wiyung, Surabaya"
+599,2,2,39,40,"Rungkut, Surabaya"
+599,3,1,72,94,Surabaya
+599,1,1,30,21,"Rungkut, Surabaya"
+599,2,1,60,54,Surabaya
+599,3,1,100,50,"Rungkut, Surabaya"
+599,2,1,100,50,"Rungkut, Surabaya"
+600,2,2,39,55,"Kenjeran, Surabaya"
+600,2,1,50,48,"Rungkut, Surabaya"
+600,2,1,60,36,"Lakarsantri, Surabaya"
+600,3,2,72,36,Surabaya
+600,2,1,60,50,"Rungkut, Surabaya"
+600,2,1,80,36,Surabaya
+600,2,1,84,84,"Benowo, Surabaya"
+600,2,1,72,54,"Rungkut, Surabaya"
+600,2,1,54,40,Surabaya
+600,2,2,36,80,Surabaya
+600,2,1,90,60,"Benowo, Surabaya"
+600,2,1,60,36,Surabaya
+600,2,1,50,32,"Rungkut, Surabaya"
+600,2,1,60,60,Surabaya
+600,2,1,52,40,"Rungkut, Surabaya"
+600,1,1,96,90,"Tandes, Surabaya"
+600,2,1,60,60,Surabaya
+600,2,2,92,92,Surabaya
+600,2,1,154,120,"Benowo, Surabaya"
+600,2,2,50,48,Surabaya
+600,2,1,54,40,"Rungkut, Surabaya"
+600,2,1,40,39,"Sukolilo, Surabaya"
+600,2,1,90,80,"Benowo, Surabaya"
+600,2,1,50,56,Surabaya
+600,2,1,60,60,"Lakarsantri, Surabaya"
+600,2,1,50,36,"Rungkut, Surabaya"
+600,2,1,148,113,Surabaya
+600,2,1,72,50,"Rungkut, Surabaya"
+600,2,2,50,66,Gresik
+600,2,1,50,35,Surabaya
+600,2,1,72,54,Surabaya
+600,2,1,60,48,"Lakarsantri, Surabaya"
+600,2,1,100,70,"Rungkut, Surabaya"
+600,2,1,70,77,"Kenjeran, Surabaya"
+600,2,1,50,33,"Pakal, Surabaya"
+600,2,1,60,46,Gresik
+600,3,2,180,180,Sidoarjo
+600,3,2,60,60,Gresik
+602,2,2,63,60,Surabaya
+610,2,1,40,110,"Wonocolo, Surabaya"
+615,2,1,72,52,Surabaya
+616,2,2,99,45,Surabaya
+616,2,2,99,90,Sidoarjo
+616,3,1,81,105,"Waru, Sidoarjo"
+618,3,1,90,90,Surabaya
+619,3,2,91,90,Surabaya
+620,4,2,210,190,"Rungkut, Surabaya"
+620,2,1,72,45,Surabaya
+620,2,1,85,65,"Rungkut, Surabaya"
+620,2,1,87,63,Surabaya
+620,3,2,50,66,Surabaya
+623,2,1,50,36,Surabaya
+623,2,2,50,50,"Rungkut, Surabaya"
+623,2,2,50,50,Surabaya
+623,2,2,50,36,Surabaya
+624,3,1,72,72,"Jambangan, Surabaya"
+624,2,1,152,240,Surabaya
+624,2,1,182,240,Surabaya
+625,2,1,50,70,"Tambaksari, Surabaya"
+625,2,2,25,42,Surabaya
+625,3,2,75,102,"Tambaksari, Surabaya"
+625,3,2,49,70,Surabaya
+625,2,1,100,40,"Rungkut, Surabaya"
+625,2,2,40,65,"Rungkut, Surabaya"
+625,3,1,64,100,"Benowo, Surabaya"
+625,3,2,40,55,"Rungkut, Surabaya"
+630,2,1,100,65,Surabaya
+630,3,1,100,65,Surabaya
+630,3,1,100,65,"Rungkut, Surabaya"
+630,2,1,100,65,"Rungkut, Surabaya"
+630,2,1,149,114,Surabaya
+634,1,1,143,120,"Tambaksari, Surabaya"
+634,1,1,120,120,"Benowo, Surabaya"
+635,5,2,148,140,Surabaya
+635,2,1,50,32,Surabaya
+635,4,2,148,140,Surabaya
+640,3,1,99,90,Surabaya
+640,3,2,60,65,Gresik
+645,3,1,99,95,Surabaya
+645,3,1,99,90,Surabaya
+645,3,1,111,111,"Rungkut, Surabaya"
+645,2,1,72,36,Surabaya
+649,3,1,99,95,Surabaya
+650,2,1,72,42,Surabaya
+650,3,1,112,80,"Rungkut, Surabaya"
+650,2,2,100,80,"Rungkut, Surabaya"
+650,2,1,90,65,Surabaya
+650,3,1,100,75,Surabaya
+650,3,2,50,120,"Kenjeran, Surabaya"
+650,2,1,90,48,Gresik
+650,2,2,42,50,Surabaya
+650,3,2,55,72,"Rungkut, Surabaya"
+650,3,2,72,55,Surabaya
+650,3,2,49,90,Surabaya
+650,3,1,50,60,"Tambaksari, Surabaya"
+650,4,2,96,190,Surabaya
+650,2,2,73,65,Surabaya
+650,2,2,40,45,Surabaya
+650,3,2,50,95,Surabaya
+650,3,2,50,65,Surabaya
+650,3,2,64,72,Surabaya
+650,2,1,87,62,Surabaya
+650,3,2,38,65,"Tambaksari, Surabaya"
+650,4,2,84,168,Gresik
+650,2,1,86,62,Surabaya
+650,3,2,72,55,"Rungkut, Surabaya"
+650,2,1,60,45,"Rungkut, Surabaya"
+650,2,3,136,187,"Benowo, Surabaya"
+650,2,1,78,48,"Benowo, Surabaya"
+650,3,2,60,72,"Rungkut, Surabaya"
+650,2,2,40,50,Surabaya
+650,3,2,60,53,Surabaya
+650,2,2,60,90,Surabaya
+650,3,1,88,60,Surabaya
+650,2,2,72,50,Surabaya
+650,3,2,51,93,"Kenjeran, Surabaya"
+650,2,1,50,30,Surabaya
+650,3,1,110,70,Surabaya
+650,3,1,99,90,Surabaya
+650,3,1,105,72,Surabaya
+650,2,1,90,70,Surabaya
+650,2,1,112,85,Gresik
+650,3,1,110,70,"Rungkut, Surabaya"
+650,2,2,70,70,Surabaya
+650,3,1,100,65,"Rungkut, Surabaya"
+650,2,1,120,120,Sidoarjo
+650,2,1,60,42,Surabaya
+650,2,2,44,55,Surabaya
+650,2,2,60,30,Surabaya
+650,2,1,72,55,Surabaya
+650,2,1,92,48,Surabaya
+650,2,2,36,60,"Kenjeran, Surabaya"
+650,2,1,81,57,Surabaya
+650,2,1,125,100,Surabaya
+650,2,1,110,70,"Rungkut, Surabaya"
+650,2,1,72,50,"Rungkut, Surabaya"
+650,2,2,40,45,Surabaya
+650,2,1,60,65,Surabaya
+650,2,2,47,40,"Kenjeran, Surabaya"
+650,2,1,53,36,"Rungkut, Surabaya"
+650,2,1,90,96,"Pakal, Surabaya"
+650,2,1,60,42,"Rungkut, Surabaya"
+650,2,1,86,62,"Rungkut, Surabaya"
+651,2,1,232,250,"Dukuh Pakis, Surabaya"
+656,2,1,45,45,Surabaya
+657,2,1,64,60,Surabaya
+658,1,1,100,32,Surabaya
+659,1,1,90,90,"Rungkut, Surabaya"
+665,3,2,50,70,Surabaya
+667,2,1,60,48,"Wiyung, Surabaya"
+670,2,1,60,48,Gresik
+670,2,1,60,34,"Waru, Sidoarjo"
+673,2,2,34,45,"Rungkut, Surabaya"
+675,2,2,40,80,"Kenjeran, Surabaya"
+675,3,2,50,70,Surabaya
+675,3,2,45,60,Surabaya
+675,3,2,55,110,"Kenjeran, Surabaya"
+675,3,2,55,110,"Tambaksari, Surabaya"
+675,2,2,40,70,Surabaya
+675,3,2,60,45,"Rungkut, Surabaya"
+675,3,2,50,70,"Rungkut, Surabaya"
+675,3,2,50,65,"Rungkut, Surabaya"
+675,2,1,72,45,Surabaya
+675,3,1,88,60,"Rungkut, Surabaya"
+678,2,2,34,45,Surabaya
+680,2,1,81,55,"Rungkut, Surabaya"
+680,2,1,90,36,"Waru, Sidoarjo"
+680,2,1,80,60,Surabaya
+680,3,2,146,140,"Benowo, Surabaya"
+685,3,2,50,66,Surabaya
+685,2,2,40,60,Surabaya
+685,2,1,90,55,"Rungkut, Surabaya"
+690,1,1,24,29,Surabaya
+690,2,1,84,84,Surabaya
+690,2,1,100,50,Surabaya
+690,2,2,84,105,Sidoarjo
+690,2,1,60,60,Surabaya
+690,3,1,84,45,Sidoarjo
+690,3,2,100,70,Sidoarjo
+690,2,1,96,96,Surabaya
+690,2,2,32,48,"Kenjeran, Surabaya"
+690,2,1,90,60,"Rungkut, Surabaya"
+690,2,1,90,50,Surabaya
+693,1,1,96,96,"Sambikerep, Surabaya"
+695,2,2,84,105,Sidoarjo
+695,2,1,100,60,"Rungkut, Surabaya"
+695,2,1,69,50,Surabaya
+695,2,1,69,69,Surabaya
+695,3,1,90,72,Surabaya
+695,3,2,60,65,"Rungkut, Surabaya"
+695,2,2,60,56,"Rungkut, Surabaya"
+695,2,2,50,56,Surabaya
+695,3,1,90,55,"Rungkut, Surabaya"
+697,1,1,105,120,"Benowo, Surabaya"
+698,2,2,25,45,Surabaya
+698,2,1,69,69,"Tenggilis Mejoyo, Surabaya"
+699,3,1,100,55,"Rungkut, Surabaya"
+699,2,1,72,36,"Rungkut, Surabaya"
+699,3,1,157,100,Surabaya
+699,2,1,90,50,Surabaya
+699,2,1,60,60,"Rungkut, Surabaya"
+699,3,2,72,55,Surabaya
+700,2,2,50,100,"Rungkut, Surabaya"
+700,2,2,60,75,"Rungkut, Surabaya"
+700,3,1,100,65,Surabaya
+700,2,1,72,36,Surabaya
+700,3,2,78,110,"Benowo, Surabaya"
+700,3,2,55,110,"Kenjeran, Surabaya"
+700,2,1,84,84,"Wiyung, Surabaya"
+700,3,1,84,45,Sidoarjo
+700,3,2,108,160,"Wiyung, Surabaya"
+700,2,1,112,95,Surabaya
+700,3,2,50,100,"Kenjeran, Surabaya"
+700,3,1,112,90,"Tambaksari, Surabaya"
+700,2,1,105,80,Surabaya
+700,2,2,78,60,Surabaya
+700,2,1,60,60,Surabaya
+700,2,2,38,76,"Kenjeran, Surabaya"
+700,2,1,50,32,Surabaya
+700,2,1,96,45,Surabaya
+700,2,1,90,90,Surabaya
+700,2,1,100,70,"Pakal, Surabaya"
+700,3,2,90,132,Surabaya
+700,2,1,153,153,Surabaya
+700,2,3,136,187,"Benowo, Surabaya"
+700,2,3,120,100,"Lakarsantri, Surabaya"
+700,3,3,72,72,Surabaya
+700,2,1,60,36,Surabaya
+700,2,1,60,30,Surabaya
+700,2,1,105,60,"Benowo, Surabaya"
+700,2,1,104,86,Surabaya
+700,3,2,40,55,Surabaya
+700,3,1,45,50,"Rungkut, Surabaya"
+700,2,2,60,120,"Wiyung, Surabaya"
+700,3,2,40,80,Surabaya
+700,2,1,50,30,Surabaya
+700,3,2,60,63,Surabaya
+700,2,1,107,42,Surabaya
+700,3,2,50,70,Surabaya
+700,3,2,60,70,"Wiyung, Surabaya"
+700,2,1,69,50,Surabaya
+700,2,1,81,50,Surabaya
+700,3,2,180,100,"Waru, Sidoarjo"
+700,2,1,60,60,"Mulyorejo, Surabaya"
+705,3,2,90,65,Surabaya
+708,2,1,44,44,Surabaya
+710,2,1,100,50,Surabaya
+710,3,2,46,70,"Rungkut, Surabaya"
+710,3,2,46,70,Surabaya
+710,3,2,43,60,"Rungkut, Surabaya"
+710,2,2,90,65,Surabaya
+712,2,1,72,43,Sidoarjo
+715,3,2,60,60,Surabaya
+715,2,1,54,40,Surabaya
+715,2,1,120,80,Surabaya
+715,2,1,50,30,Surabaya
+715,2,1,60,30,"Waru, Sidoarjo"
+715,2,1,54,38,Surabaya
+725,2,2,45,60,Surabaya
+725,3,1,105,80,Surabaya
+725,3,2,40,55,"Rungkut, Surabaya"
+725,3,2,52,90,"Rungkut, Surabaya"
+725,2,2,32,60,"Kenjeran, Surabaya"
+725,2,1,100,80,"Rungkut, Surabaya"
+725,3,2,50,60,Surabaya
+725,2,2,50,55,Surabaya
+725,3,2,50,70,Surabaya
+725,2,2,40,60,Surabaya
+725,2,1,60,50,Surabaya
+725,3,2,90,65,Sidoarjo
+725,2,1,80,80,Surabaya
+725,2,1,91,60,Sidoarjo
+725,2,1,61,50,Surabaya
+725,2,1,69,51,Surabaya
+725,2,1,98,65,Surabaya
+730,2,1,60,85,Surabaya
+730,4,3,79,120,Surabaya
+730,3,2,46,90,Surabaya
+730,2,1,72,45,"Rungkut, Surabaya"
+730,3,2,56,75,"Rungkut, Surabaya"
+730,5,4,81,110,Surabaya
+730,2,2,60,57,Gresik
+733,2,1,59,36,"Rungkut, Surabaya"
+735,3,2,52,80,Surabaya
+738,2,1,72,70,"Tambaksari, Surabaya"
+739,2,1,147,120,"Tambaksari, Surabaya"
+740,2,1,91,70,Sidoarjo
+740,2,2,95,90,Sidoarjo
+744,2,1,44,60,Surabaya
+745,3,2,91,58,Surabaya
+745,2,2,95,95,Surabaya
+748,2,1,100,80,"Rungkut, Surabaya"
+750,2,2,61,85,Surabaya
+750,3,2,102,95,Surabaya
+750,2,1,120,120,Surabaya
+750,3,1,100,55,"Rungkut, Surabaya"
+750,3,2,40,80,"Kenjeran, Surabaya"
+750,3,2,78,110,"Benowo, Surabaya"
+750,2,1,78,60,"Sambikerep, Surabaya"
+750,3,2,72,45,"Rungkut, Surabaya"
+750,3,2,75,78,Gresik
+750,2,1,97,97,"Benowo, Surabaya"
+750,2,1,69,69,Surabaya
+750,2,1,72,55,Surabaya
+750,3,2,40,65,"Rungkut, Surabaya"
+750,2,1,98,60,"Sambikerep, Surabaya"
+750,2,1,90,36,Surabaya
+750,2,1,72,55,"Rungkut, Surabaya"
+750,3,2,40,55,Surabaya
+750,2,1,72,46,Surabaya
+750,2,2,111,111,"Wiyung, Surabaya"
+750,3,1,100,100,"Rungkut, Surabaya"
+750,3,3,52,85,Surabaya
+750,3,3,52,85,"Rungkut, Surabaya"
+750,2,2,100,70,Surabaya
+750,2,2,84,60,Surabaya
+750,2,2,40,60,"Wonocolo, Surabaya"
+750,2,1,50,30,Surabaya
+750,3,2,75,78,"Lakarsantri, Surabaya"
+750,3,2,71,90,"Kenjeran, Surabaya"
+750,3,2,72,85,Surabaya
+750,2,1,72,90,"Sambikerep, Surabaya"
+750,2,1,90,50,Surabaya
+750,2,1,100,50,Surabaya
+750,3,3,162,110,Surabaya
+750,2,2,40,75,"Kenjeran, Surabaya"
+750,3,1,100,55,Surabaya
+750,3,2,60,71,"Lakarsantri, Surabaya"
+750,2,1,75,50,Surabaya
+750,2,1,56,45,Surabaya
+750,2,1,100,75,Surabaya
+750,3,1,100,60,Surabaya
+750,3,1,100,65,"Rungkut, Surabaya"
+750,2,1,100,90,Surabaya
+750,2,1,90,45,"Rungkut, Surabaya"
+750,2,1,72,42,"Pakal, Surabaya"
+750,2,1,91,39,"Waru, Sidoarjo"
+750,3,2,73,57,Surabaya
+750,2,1,84,84,"Rungkut, Surabaya"
+750,2,1,69,60,Surabaya
+750,2,1,90,60,"Lakarsantri, Surabaya"
+750,2,2,100,70,"Rungkut, Surabaya"
+750,3,1,95,95,"Wiyung, Surabaya"
+750,3,2,75,76,Surabaya
+750,2,2,39,78,"Kenjeran, Surabaya"
+756,3,3,128,125,Surabaya
+757,2,1,149,114,Surabaya
+758,3,2,78,110,"Benowo, Surabaya"
+760,2,1,72,46,"Pakal, Surabaya"
+760,3,2,60,71,Surabaya
+760,2,1,72,46,Surabaya
+760,3,1,100,70,"Rungkut, Surabaya"
+760,2,2,72,72,"Sambikerep, Surabaya"
+760,2,1,72,46,"Sambikerep, Surabaya"
+760,3,2,97,97,Surabaya
+761,1,1,97,97,"Rungkut, Surabaya"
+765,2,1,70,40,"Kenjeran, Surabaya"
+765,3,1,75,50,Surabaya
+767,2,1,120,120,Surabaya
+770,3,2,100,130,Surabaya
+770,2,2,84,50,"Wiyung, Surabaya"
+770,3,2,56,75,Surabaya
+770,2,1,50,30,"Rungkut, Surabaya"
+770,2,1,45,90,"Rungkut, Surabaya"
+770,3,2,55,64,Surabaya
+770,3,2,102,200,"Wonocolo, Surabaya"
+775,2,2,50,65,"Lakarsantri, Surabaya"
+775,2,2,50,60,"Lakarsantri, Surabaya"
+775,3,3,52,72,Surabaya
+775,3,1,78,100,Surabaya
+775,3,3,60,70,Surabaya
+775,3,2,60,70,Surabaya
+775,3,2,82,80,"Tambaksari, Surabaya"
+775,3,1,84,100,"Tandes, Surabaya"
+775,6,2,120,200,Surabaya
+775,2,2,96,70,Surabaya
+775,3,3,52,85,Surabaya
+775,3,2,60,65,"Rungkut, Surabaya"
+775,3,3,52,85,"Rungkut, Surabaya"
+780,2,1,84,70,"Wiyung, Surabaya"
+780,2,2,90,52,"Waru, Sidoarjo"
+780,3,2,43,78,"Tambaksari, Surabaya"
+780,2,1,91,91,"Rungkut, Surabaya"
+780,2,2,129,115,"Pakal, Surabaya"
+780,2,1,91,75,Surabaya
+780,2,1,63,50,Surabaya
+782,2,1,90,54,"Kenjeran, Surabaya"
+783,3,2,54,80,Surabaya
+784,2,1,105,90,"Waru, Sidoarjo"
+785,3,1,84,120,Surabaya
+785,2,1,78,80,Surabaya
+785,3,1,75,60,Surabaya
+785,3,1,75,56,Surabaya
+787,3,2,57,100,"Rungkut, Surabaya"
+789,2,1,56,78,"Wiyung, Surabaya"
+789,2,1,96,96,Sidoarjo
+790,3,2,91,91,"Pakal, Surabaya"
+790,4,4,90,160,"Benowo, Surabaya"
+790,3,1,100,75,Surabaya
+790,4,2,90,160,"Pakal, Surabaya"
+790,2,2,50,56,Surabaya
+790,4,2,90,160,Surabaya
+790,3,2,50,65,Surabaya
+790,3,2,85,65,"Kenjeran, Surabaya"
+790,3,2,83,75,"Tambaksari, Surabaya"
+790,2,1,78,70,"Rungkut, Surabaya"
+790,2,2,60,72,Gresik
+795,2,1,85,80,Surabaya
+795,2,1,78,78,Surabaya
+795,3,1,75,60,"Rungkut, Surabaya"
+795,2,1,100,100,"Rungkut, Surabaya"
+795,2,1,90,50,"Rungkut, Surabaya"
+795,3,2,79,120,Surabaya
+795,3,1,78,70,Surabaya
+795,3,1,90,72,Surabaya
+795,4,3,79,120,Surabaya
+795,3,2,75,65,"Rungkut, Surabaya"
+795,3,1,75,55,Surabaya
+795,2,1,100,55,"Rungkut, Surabaya"
+795,2,1,100,70,"Rungkut, Surabaya"
+795,3,2,55,65,Surabaya
+795,3,2,62,60,"Kenjeran, Surabaya"
+795,3,2,75,65,Surabaya
+795,4,3,79,120,"Rungkut, Surabaya"
+795,3,1,78,70,"Rungkut, Surabaya"
+799,3,1,75,50,"Rungkut, Surabaya"
+799,3,2,75,65,Surabaya
+799,2,1,84,56,Surabaya
+799,3,2,60,71,Gresik
+799,4,3,136,100,Sidoarjo
+799,3,2,50,70,"Kenjeran, Surabaya"
+800,2,1,50,32,"Rungkut, Surabaya"
+800,3,1,90,78,"Rungkut, Surabaya"
+800,2,1,75,50,"Rungkut, Surabaya"
+800,2,1,90,60,Surabaya
+800,3,1,85,85,"Tambaksari, Surabaya"
+800,3,1,90,120,"Wiyung, Surabaya"
+800,2,1,66,66,"Jambangan, Surabaya"
+800,2,1,60,53,Gresik
+800,2,2,107,108,"Kenjeran, Surabaya"
+800,2,2,60,56,Gresik
+800,2,1,100,60,"Rungkut, Surabaya"
+800,3,2,54,45,"Wiyung, Surabaya"
+800,4,2,75,50,"Benowo, Surabaya"
+800,2,1,146,80,Sidoarjo
+800,2,2,90,90,"Lakarsantri, Surabaya"
+800,2,1,84,84,Surabaya
+800,3,2,50,100,"Tambaksari, Surabaya"
+800,3,2,45,90,"Kenjeran, Surabaya"
+800,2,1,91,70,Surabaya
+800,1,1,86,111,Surabaya
+800,3,2,72,60,Sidoarjo
+800,2,1,100,75,"Rungkut, Surabaya"
+800,2,1,100,80,Surabaya
+800,2,1,100,80,"Rungkut, Surabaya"
+800,3,2,110,110,"Rungkut, Surabaya"
+800,3,2,90,56,"Waru, Sidoarjo"
+800,4,3,50,90,Surabaya
+800,3,2,90,90,"Wiyung, Surabaya"
+800,2,1,84,84,"Rungkut, Surabaya"
+800,3,2,75,75,Surabaya
+800,4,2,102,90,"Waru, Sidoarjo"
+800,2,1,91,91,"Sukolilo, Surabaya"
+800,2,1,100,60,Surabaya
+800,2,1,91,39,Surabaya
+800,2,1,147,105,Surabaya
+800,3,2,101,101,Surabaya
+800,2,1,96,90,"Wiyung, Surabaya"
+800,4,1,86,172,Sidoarjo
+800,3,2,112,85,Surabaya
+800,2,1,84,54,Surabaya
+800,2,1,90,70,"Kenjeran, Surabaya"
+800,2,1,90,90,"Lakarsantri, Surabaya"
+800,1,2,40,59,"Sukolilo, Surabaya"
+800,3,1,90,125,"Wiyung, Surabaya"
+800,2,2,50,56,Surabaya
+800,4,2,90,160,"Benowo, Surabaya"
+800,2,2,98,48,Surabaya
+800,2,1,90,90,"Rungkut, Surabaya"
+800,2,1,121,36,"Rungkut, Surabaya"
+800,2,1,100,80,"Kenjeran, Surabaya"
+800,2,1,84,56,Surabaya
+800,3,2,54,74,Surabaya
+800,3,2,104,98,Surabaya
+800,2,1,90,60,"Kenjeran, Surabaya"
+800,3,2,144,144,Surabaya
+800,2,1,72,60,"Rungkut, Surabaya"
+800,3,2,120,120,"Sambikerep, Surabaya"
+802,2,1,50,32,Surabaya
+805,3,1,100,75,"Rungkut, Surabaya"
+805,2,1,120,45,Surabaya
+806,3,2,72,60,Surabaya
+806,2,1,210,170,Surabaya
+810,2,2,40,60,"Tambaksari, Surabaya"
+812,2,1,135,72,"Wiyung, Surabaya"
+815,3,1,90,55,"Rungkut, Surabaya"
+815,3,2,50,75,"Tambaksari, Surabaya"
+815,3,1,90,57,"Rungkut, Surabaya"
+815,3,2,90,50,Surabaya
+817,2,1,100,55,Surabaya
+818,3,2,43,45,"Rungkut, Surabaya"
+819,3,2,50,70,Surabaya
+820,3,2,45,65,"Rungkut, Surabaya"
+820,2,1,117,42,"Rungkut, Surabaya"
+821,1,1,101,100,Surabaya
+823,2,2,43,60,Surabaya
+824,2,1,203,200,"Wonocolo, Surabaya"
+825,2,1,80,80,Surabaya
+825,2,1,60,56,Surabaya
+825,3,2,61,150,"Wiyung, Surabaya"
+825,3,1,75,75,"Wiyung, Surabaya"
+825,2,2,45,63,Surabaya
+826,3,2,72,70,Sidoarjo
+827,2,1,100,55,Surabaya
+830,2,1,78,56,"Rungkut, Surabaya"
+835,2,1,72,46,Surabaya
+835,2,2,84,80,"Wiyung, Surabaya"
+835,3,1,100,75,Surabaya
+835,3,1,100,64,Surabaya
+835,3,2,51,66,"Kenjeran, Surabaya"
+835,3,1,90,57,"Rungkut, Surabaya"
+840,2,2,100,85,Surabaya
+840,3,1,90,90,Sidoarjo
+842,2,1,72,60,Surabaya
+845,3,2,100,100,Surabaya
+845,3,2,72,60,Sidoarjo
+847,2,1,100,55,"Wiyung, Surabaya"
+850,3,1,90,135,"Rungkut, Surabaya"
+850,4,1,96,170,Surabaya
+850,4,1,96,192,Surabaya
+850,3,1,85,85,"Tambaksari, Surabaya"
+850,2,1,84,60,"Mulyorejo, Surabaya"
+850,3,2,100,90,"Rungkut, Surabaya"
+850,2,1,198,198,Surabaya
+850,2,2,45,60,"Wonocolo, Surabaya"
+850,3,2,126,117,Surabaya
+850,3,1,86,86,"Rungkut, Surabaya"
+850,2,1,85,85,Surabaya
+850,3,2,102,90,Surabaya
+850,2,1,65,55,"Tambaksari, Surabaya"
+850,5,2,72,144,Surabaya
+850,3,2,91,89,Surabaya
+850,2,2,72,84,"Sambikerep, Surabaya"
+850,2,1,63,50,"Mulyorejo, Surabaya"
+850,2,1,90,70,Surabaya
+850,2,1,120,120,Surabaya
+850,2,1,72,72,"Rungkut, Surabaya"
+850,2,1,70,50,Gresik
+850,2,1,72,42,Surabaya
+850,5,2,68,136,"Tambaksari, Surabaya"
+850,2,1,72,46,Surabaya
+850,1,1,73,36,Surabaya
+850,2,1,46,72,Surabaya
+850,4,2,90,90,"Lakarsantri, Surabaya"
+850,2,2,32,48,"Kenjeran, Surabaya"
+850,2,1,107,108,"Kenjeran, Surabaya"
+850,2,2,90,60,Surabaya
+850,2,1,64,50,"Mulyorejo, Surabaya"
+850,5,1,140,140,"Waru, Sidoarjo"
+850,2,1,75,60,"Sukolilo, Surabaya"
+850,2,2,90,60,"Rungkut, Surabaya"
+850,3,1,72,72,Surabaya
+850,3,2,117,95,Surabaya
+850,2,1,75,48,"Sukolilo, Surabaya"
+850,4,3,79,115,"Rungkut, Surabaya"
+850,2,1,104,94,"Rungkut, Surabaya"
+850,2,1,72,70,"Rungkut, Surabaya"
+850,2,1,72,60,Surabaya
+850,6,2,120,200,Surabaya
+850,7,2,120,200,Surabaya
+850,3,2,84,56,"Rungkut, Surabaya"
+850,2,1,85,45,Surabaya
+850,2,1,75,100,"Rungkut, Surabaya"
+850,2,1,84,65,Surabaya
+850,3,1,100,60,Surabaya
+850,2,1,78,48,Surabaya
+850,3,2,100,70,Surabaya
+850,2,1,80,64,"Rungkut, Surabaya"
+850,2,1,84,64,Surabaya
+850,3,2,160,100,Gresik
+850,4,2,54,108,Surabaya
+850,3,2,40,70,Surabaya
+850,3,2,140,120,Surabaya
+850,2,1,84,60,Surabaya
+850,2,1,75,75,"Sukolilo, Surabaya"
+850,2,1,84,56,"Rungkut, Surabaya"
+850,2,2,96,180,"Wiyung, Surabaya"
+850,4,2,84,129,"Sukolilo, Surabaya"
+850,3,2,117,100,Surabaya
+850,2,1,198,138,Surabaya
+850,2,1,110,100,Surabaya
+850,2,1,70,70,"Tambaksari, Surabaya"
+850,3,1,102,102,"Sukolilo, Surabaya"
+850,3,1,90,114,"Sukolilo, Surabaya"
+850,2,2,50,85,"Kenjeran, Surabaya"
+850,3,2,90,90,Surabaya
+850,3,2,100,65,"Tambaksari, Surabaya"
+850,3,3,128,128,"Rungkut, Surabaya"
+852,1,1,155,155,Surabaya
+853,3,2,51,60,Surabaya
+860,3,1,84,65,Surabaya
+860,1,1,150,18,"Rungkut, Surabaya"
+860,2,2,72,42,Surabaya
+860,2,2,72,42,"Rungkut, Surabaya"
+865,3,2,50,70,"Kenjeran, Surabaya"
+865,3,2,97,90,"Tambaksari, Surabaya"
+865,3,2,50,70,"Tambaksari, Surabaya"
+865,3,2,50,65,"Kenjeran, Surabaya"
+865,3,2,58,75,"Kenjeran, Surabaya"
+867,2,1,100,55,Surabaya
+869,3,1,90,80,"Tambaksari, Surabaya"
+870,3,1,90,90,Surabaya
+870,3,2,47,70,Surabaya
+870,3,2,56,80,"Rungkut, Surabaya"
+870,2,2,50,52,"Lakarsantri, Surabaya"
+870,3,3,57,100,Surabaya
+870,2,1,128,101,Surabaya
+870,2,1,84,84,"Wiyung, Surabaya"
+872,2,2,72,72,Surabaya
+875,3,2,42,60,Surabaya
+875,3,2,117,95,Surabaya
+875,3,2,100,60,Surabaya
+875,3,1,72,144,"Benowo, Surabaya"
+875,3,2,100,60,"Rungkut, Surabaya"
+875,4,2,50,100,"Rungkut, Surabaya"
+875,3,2,91,134,Surabaya
+875,3,2,50,75,"Mulyorejo, Surabaya"
+875,3,2,100,70,Surabaya
+875,3,3,55,90,"Kenjeran, Surabaya"
+875,2,1,84,54,"Rungkut, Surabaya"
+875,4,2,112,102,Surabaya
+875,3,1,100,65,Surabaya
+875,2,1,90,90,"Wiyung, Surabaya"
+875,2,1,100,47,Surabaya
+875,3,2,82,90,Surabaya
+875,4,2,50,100,Surabaya
+875,2,1,84,84,Surabaya
+875,2,1,72,40,Surabaya
+875,3,1,100,58,"Rungkut, Surabaya"
+875,3,1,96,96,"Jambangan, Surabaya"
+875,2,1,89,70,Surabaya
+875,3,2,90,84,"Rungkut, Surabaya"
+875,3,1,75,48,Surabaya
+875,2,1,100,52,Surabaya
+875,2,1,48,48,"Tandes, Surabaya"
+875,3,3,55,110,"Tambaksari, Surabaya"
+875,2,2,40,60,"Tambaksari, Surabaya"
+875,2,2,50,52,"Lakarsantri, Surabaya"
+875,3,2,100,50,Surabaya
+877,2,1,100,55,"Rungkut, Surabaya"
+878,3,2,50,57,"Rungkut, Surabaya"
+878,2,1,153,90,Surabaya
+878,2,1,153,90,"Pakal, Surabaya"
+880,2,2,35,60,"Kenjeran, Surabaya"
+880,3,2,162,210,Surabaya
+880,2,1,134,90,Surabaya
+880,2,1,75,60,"Sukolilo, Surabaya"
+883,3,2,78,60,"Sambikerep, Surabaya"
+885,2,2,91,75,"Waru, Sidoarjo"
+885,3,2,100,60,"Rungkut, Surabaya"
+885,3,2,120,120,Sidoarjo
+885,3,2,45,64,"Rungkut, Surabaya"
+887,3,2,82,90,"Rungkut, Surabaya"
+887,3,2,85,90,Surabaya
+887,3,2,84,90,Surabaya
+887,3,2,84,90,"Rungkut, Surabaya"
+888,2,2,105,90,"Lakarsantri, Surabaya"
+889,3,2,45,65,"Sukolilo, Surabaya"
+889,3,2,45,60,"Sukolilo, Surabaya"
+890,3,1,150,150,"Waru, Sidoarjo"
+890,2,2,135,140,"Wiyung, Surabaya"
+890,3,1,100,65,Surabaya
+890,3,1,105,75,"Rungkut, Surabaya"
+890,2,2,91,70,Surabaya
+890,2,2,91,70,"Rungkut, Surabaya"
+890,2,1,90,60,Surabaya
+890,4,3,126,100,"Mulyorejo, Surabaya"
+890,3,2,72,60,Sidoarjo
+890,3,1,120,150,"Waru, Sidoarjo"
+890,2,2,61,85,"Rungkut, Surabaya"
+890,1,1,78,78,"Benowo, Surabaya"
+890,3,2,50,100,"Mulyorejo, Surabaya"
+890,2,2,91,58,Surabaya
+890,2,2,91,56,"Rungkut, Surabaya"
+891,2,1,40,53,Surabaya
+895,1,2,75,58,Surabaya
+899,4,2,170,150,Sidoarjo
+899,2,1,84,63,Surabaya
+899,3,2,60,71,Gresik
+899,3,1,95,82,Surabaya
+899,3,1,82,95,Surabaya
+899,2,2,55,52,"Lakarsantri, Surabaya"
+899,2,1,84,60,"Wiyung, Surabaya"
+900,2,1,90,60,"Benowo, Surabaya"
+900,1,1,107,100,Surabaya
+900,1,2,96,45,Surabaya
+900,3,3,135,110,Surabaya
+900,2,2,60,90,"Rungkut, Surabaya"
+900,6,4,105,85,"Tambaksari, Surabaya"
+900,3,1,100,70,Surabaya
+900,3,2,100,75,"Kenjeran, Surabaya"
+900,3,2,50,80,"Rungkut, Surabaya"
+900,2,1,173,80,Surabaya
+900,2,2,72,131,"Benowo, Surabaya"
+900,2,2,90,78,Surabaya
+900,3,2,60,54,Surabaya
+900,3,1,120,120,Surabaya
+900,2,2,128,128,"Tandes, Surabaya"
+900,2,2,96,128,"Tandes, Surabaya"
+900,6,3,120,100,Surabaya
+900,2,2,47,58,Surabaya
+900,4,2,90,90,"Wiyung, Surabaya"
+900,3,2,100,200,Surabaya
+900,2,2,47,75,Surabaya
+900,3,2,72,90,"Sukolilo, Surabaya"
+900,2,2,154,66,Surabaya
+900,2,1,83,60,"Tambaksari, Surabaya"
+900,2,1,84,50,"Rungkut, Surabaya"
+900,3,3,72,110,"Rungkut, Surabaya"
+900,2,1,96,75,Surabaya
+900,3,2,170,150,Sidoarjo
+900,3,2,84,117,Surabaya
+900,5,2,135,199,Surabaya
+900,3,2,91,95,Surabaya
+900,2,2,116,90,"Mulyorejo, Surabaya"
+900,4,3,182,190,"Rungkut, Surabaya"
+900,3,2,100,75,Surabaya
+900,2,1,90,42,Surabaya
+900,2,1,84,60,"Wiyung, Surabaya"
+900,3,3,108,108,"Tambaksari, Surabaya"
+900,2,1,84,60,Surabaya
+900,3,2,66,120,"Sukolilo, Surabaya"
+900,3,2,90,90,"Mulyorejo, Surabaya"
+900,2,1,72,72,"Wiyung, Surabaya"
+900,2,1,72,72,Surabaya
+900,3,2,90,90,Surabaya
+900,3,1,102,78,Surabaya
+900,3,2,209,168,Surabaya
+900,2,2,45,75,"Wonocolo, Surabaya"
+900,2,2,50,52,"Lakarsantri, Surabaya"
+900,2,1,84,54,"Rungkut, Surabaya"
+900,2,1,60,60,Surabaya
+900,3,2,55,110,"Kenjeran, Surabaya"
+900,4,1,86,172,Sidoarjo
+900,2,1,84,80,"Pakal, Surabaya"
+900,2,2,62,75,Surabaya
+900,3,2,68,85,"Rungkut, Surabaya"
+900,3,2,94,95,Surabaya
+900,2,2,60,56,Gresik
+900,2,2,150,150,Surabaya
+900,2,2,70,54,"Rungkut, Surabaya"
+900,2,1,84,60,"Rungkut, Surabaya"
+900,2,2,120,150,"Rungkut, Surabaya"
+900,3,2,115,108,Surabaya
+900,2,1,72,33,Surabaya
+900,2,1,100,95,Surabaya
+900,2,2,60,60,"Benowo, Surabaya"
+900,3,1,90,60,Surabaya
+900,2,2,72,131,Surabaya
+900,4,3,135,190,"Mulyorejo, Surabaya"
+900,2,1,90,90,Surabaya
+900,2,1,110,110,"Rungkut, Surabaya"
+900,2,1,60,45,Surabaya
+900,2,2,66,66,Surabaya
+900,2,2,96,128,Surabaya
+900,3,2,120,120,Surabaya
+900,3,2,57,100,"Tambaksari, Surabaya"
+900,5,2,105,110,Surabaya
+900,3,2,91,95,"Rungkut, Surabaya"
+900,4,4,166,200,Surabaya
+900,2,1,90,65,Surabaya
+900,2,1,84,84,Surabaya
+905,2,1,90,132,"Rungkut, Surabaya"
+911,3,2,90,90,"Rungkut, Surabaya"
+913,3,2,100,55,Surabaya
+913,2,1,100,55,Surabaya
+913,1,1,112,112,"Kenjeran, Surabaya"
+919,2,2,210,200,"Rungkut, Surabaya"
+920,3,2,117,117,Surabaya
+920,3,2,126,126,Surabaya
+920,2,1,169,119,Surabaya
+925,3,1,140,140,Sidoarjo
+925,3,2,105,90,Surabaya
+925,2,1,105,90,Surabaya
+925,4,2,80,100,"Tambaksari, Surabaya"
+925,2,1,80,80,Surabaya
+925,3,1,160,100,"Rungkut, Surabaya"
+925,4,2,75,110,Surabaya
+925,3,2,50,80,Surabaya
+925,2,1,105,90,"Rungkut, Surabaya"
+925,2,2,150,120,"Lakarsantri, Surabaya"
+925,2,1,70,60,"Rungkut, Surabaya"
+925,3,1,82,95,Surabaya
+925,4,2,80,100,"Mulyorejo, Surabaya"
+925,4,2,80,100,Surabaya
+925,2,1,77,70,"Rungkut, Surabaya"
+930,3,2,78,110,Surabaya
+930,3,1,105,80,"Wiyung, Surabaya"
+930,3,2,78,110,"Sambikerep, Surabaya"
+934,1,1,112,120,Surabaya
+935,2,1,67,45,"Kenjeran, Surabaya"
+935,3,2,67,67,Surabaya
+939,4,2,140,240,Surabaya
+940,2,1,133,70,"Waru, Sidoarjo"
+940,3,1,72,72,Surabaya
+940,2,1,85,60,Surabaya
+944,3,2,90,85,Sidoarjo
+945,1,1,136,136,Surabaya
+945,3,2,136,256,Surabaya
+945,2,1,136,256,Surabaya
+945,2,1,84,55,"Gayungan, Surabaya"
+946,2,2,205,200,Surabaya
+950,3,2,84,150,Surabaya
+950,2,2,55,45,Surabaya
+950,2,2,49,98,"Rungkut, Surabaya"
+950,3,3,72,140,Surabaya
+950,3,1,84,60,Surabaya
+950,3,3,50,60,"Kenjeran, Surabaya"
+950,4,4,72,83,Surabaya
+950,2,1,91,91,Surabaya
+950,2,1,84,55,"Gayungan, Surabaya"
+950,3,3,72,140,"Rungkut, Surabaya"
+950,2,1,84,80,"Jambangan, Surabaya"
+950,2,1,120,110,Surabaya
+950,3,3,112,100,Gresik
+950,3,2,100,100,"Rungkut, Surabaya"
+950,3,2,76,75,Surabaya
+950,2,1,105,100,"Tambaksari, Surabaya"
+950,2,1,120,60,Surabaya
+950,2,1,90,90,Surabaya
+950,1,2,60,60,Surabaya
+950,3,2,86,100,"Rungkut, Surabaya"
+950,2,1,80,39,Surabaya
+950,2,1,100,90,"Gayungan, Surabaya"
+950,3,2,60,78,"Sukolilo, Surabaya"
+950,3,1,96,96,Surabaya
+950,2,2,49,99,"Tambaksari, Surabaya"
+950,2,2,60,62,Surabaya
+950,5,2,152,148,"Tandes, Surabaya"
+950,4,2,114,171,"Tandes, Surabaya"
+950,2,1,84,45,"Rungkut, Surabaya"
+950,3,1,120,70,Surabaya
+950,2,1,157,100,"Wiyung, Surabaya"
+950,3,2,82,100,Surabaya
+950,3,2,128,128,Surabaya
+950,3,1,91,62,"Gayungan, Surabaya"
+950,3,2,117,80,"Wiyung, Surabaya"
+950,3,1,96,60,"Jambangan, Surabaya"
+950,3,1,90,90,"Wiyung, Surabaya"
+950,3,1,96,96,"Wiyung, Surabaya"
+950,3,2,135,140,"Wiyung, Surabaya"
+950,3,2,100,90,Surabaya
+950,3,2,127,128,Surabaya
+950,2,1,84,55,Surabaya
+950,2,1,78,75,"Rungkut, Surabaya"
+950,4,2,144,110,Surabaya
+950,3,2,105,105,Surabaya
+950,3,2,78,60,"Tambaksari, Surabaya"
+950,3,2,50,70,"Kenjeran, Surabaya"
+950,2,1,75,75,"Tambaksari, Surabaya"
+950,2,1,75,50,"Sukolilo, Surabaya"
+950,3,1,112,112,Surabaya
+950,2,1,191,100,Sidoarjo
+950,2,1,70,60,"Rungkut, Surabaya"
+950,3,3,55,100,"Kenjeran, Surabaya"
+950,6,4,90,180,Surabaya
+950,3,1,120,120,Surabaya
+951,2,1,129,120,Surabaya
+954,3,2,59,100,Surabaya
+955,3,2,84,100,"Rungkut, Surabaya"
+960,2,1,60,45,Surabaya
+960,2,1,60,45,"Wiyung, Surabaya"
+960,2,1,60,45,Surabaya
+960,2,2,60,60,Surabaya
+963,1,1,98,80,Surabaya
+963,2,1,105,100,"Rungkut, Surabaya"
+965,4,2,72,156,Surabaya
+970,2,1,105,90,"Rungkut, Surabaya"
+970,3,2,200,245,"Rungkut, Surabaya"
+970,2,2,45,72,Surabaya
+970,3,2,120,100,Surabaya
+970,2,2,96,70,"Sambikerep, Surabaya"
+970,2,1,90,50,"Pakal, Surabaya"
+974,3,2,153,130,Sidoarjo
+974,4,3,120,120,"Waru, Sidoarjo"
+975,4,2,90,92,"Lakarsantri, Surabaya"
+975,2,1,96,59,"Sukolilo, Surabaya"
+975,2,2,63,70,"Kenjeran, Surabaya"
+975,3,2,89,75,"Wiyung, Surabaya"
+975,2,1,105,100,"Rungkut, Surabaya"
+975,3,1,114,60,Surabaya
+975,3,2,105,90,"Rungkut, Surabaya"
+975,3,2,84,60,Surabaya
+975,3,2,141,106,Surabaya
+975,3,2,90,115,"Wiyung, Surabaya"
+975,2,1,84,55,"Wiyung, Surabaya"
+975,3,1,96,96,"Wiyung, Surabaya"
+975,3,2,80,83,Surabaya
+975,3,2,90,80,Surabaya
+975,3,2,90,69,Surabaya
+975,2,1,90,77,Surabaya
+975,2,1,105,90,Surabaya
+975,2,2,90,60,Surabaya
+975,6,2,150,200,"Rungkut, Surabaya"
+975,2,2,112,75,Surabaya
+975,2,2,112,75,"Rungkut, Surabaya"
+975,4,3,200,150,Sidoarjo
+975,3,1,72,70,Surabaya
+975,2,1,78,78,"Rungkut, Surabaya"
+975,3,2,120,75,Surabaya
+975,3,2,80,83,"Rungkut, Surabaya"
+975,3,2,105,105,"Rungkut, Surabaya"
+976,2,1,142,195,"Rungkut, Surabaya"
+977,3,2,60,64,Surabaya
+980,2,1,117,110,"Wiyung, Surabaya"
+980,3,3,60,90,Surabaya
+980,3,3,150,150,"Waru, Sidoarjo"
+980,3,2,67,70,"Rungkut, Surabaya"
+980,3,2,60,82,Surabaya
+980,2,1,78,75,"Rungkut, Surabaya"
+985,3,1,120,120,"Wiyung, Surabaya"
+985,3,2,117,95,Surabaya
+985,3,2,90,120,"Rungkut, Surabaya"
+985,4,1,98,80,"Wiyung, Surabaya"
+985,2,1,84,55,"Gayungan, Surabaya"
+985,3,3,46,77,"Rungkut, Surabaya"
+985,3,1,112,112,"Rungkut, Surabaya"
+987,3,2,67,74,Surabaya
+989,2,2,150,100,"Waru, Sidoarjo"
+989,4,2,97,154,"Waru, Sidoarjo"
+990,2,2,72,80,"Wiyung, Surabaya"
+990,2,2,120,80,Surabaya
+990,2,2,148,70,"Waru, Sidoarjo"
+990,4,2,105,180,"Waru, Sidoarjo"
+990,4,2,96,96,Surabaya
+990,3,1,108,108,Surabaya
+990,2,1,90,90,Surabaya
+990,3,2,55,110,Surabaya
+990,2,1,90,70,"Kenjeran, Surabaya"
+990,3,2,55,60,Surabaya
+990,3,2,55,90,Surabaya
+990,3,2,55,75,"Pakal, Surabaya"
+990,2,1,112,60,Sidoarjo
+990,3,1,104,54,Sidoarjo
+990,3,2,135,120,"Lakarsantri, Surabaya"
+990,3,2,55,95,Surabaya
+990,3,2,112,112,Surabaya
+990,2,2,139,110,"Lakarsantri, Surabaya"
+990,3,2,112,90,"Rungkut, Surabaya"
+990,2,1,120,90,Surabaya
+990,3,2,50,80,"Rungkut, Surabaya"
+990,2,1,120,54,Surabaya
+990,3,2,50,82,"Rungkut, Surabaya"
+992,2,1,72,84,"Tandes, Surabaya"
+992,2,1,72,84,Surabaya
+994,3,2,60,57,Surabaya
+995,2,1,120,60,"Pakal, Surabaya"
+995,2,1,78,78,"Rungkut, Surabaya"
+995,2,1,105,90,"Rungkut, Surabaya"
+995,4,3,98,135,"Lakarsantri, Surabaya"
+995,2,2,55,95,Surabaya
+995,4,4,98,135,"Lakarsantri, Surabaya"
+995,2,3,55,95,Surabaya
+995,3,3,98,135,"Lakarsantri, Surabaya"
+995,3,2,107,107,"Kenjeran, Surabaya"
+995,2,1,120,70,Surabaya
+995,3,2,98,135,"Lakarsantri, Surabaya"
+995,3,2,105,90,"Rungkut, Surabaya"
+995,3,2,90,65,Surabaya
+995,3,2,120,150,Surabaya
+995,2,1,88,55,"Rungkut, Surabaya"
+998,3,2,128,100,Sidoarjo
+998,3,2,60,80,Surabaya
+999,3,2,50,82,"Rungkut, Surabaya"
+999,4,2,110,110,Surabaya
+999,4,3,78,120,"Kenjeran, Surabaya"
+999,2,1,60,50,"Rungkut, Surabaya"
+999,2,2,98,80,Surabaya
+999,2,1,135,54,Surabaya
+999,3,2,50,75,"Rungkut, Surabaya"
+999,3,2,90,100,Surabaya
+999,3,2,50,84,"Rungkut, Surabaya"
+999,3,1,50,75,"Rungkut, Surabaya"
+999,4,2,84,115,Surabaya
+999,2,1,84,58,Surabaya
+999,3,2,120,120,"Lakarsantri, Surabaya"
+1000,3,3,75,100,"Kenjeran, Surabaya"
+1000,4,2,105,105,"Tandes, Surabaya"
+1000,3,3,85,120,Surabaya
+1000,2,2,150,200,"Waru, Sidoarjo"
+1000,2,2,96,45,"Rungkut, Surabaya"
+1000,7,3,216,180,"Wiyung, Surabaya"
+1000,3,1,135,105,"Rungkut, Surabaya"
+1000,3,2,63,87,"Rungkut, Surabaya"
+1000,3,1,72,100,Surabaya
+1000,2,1,96,96,"Kenjeran, Surabaya"
+1000,3,2,96,160,Surabaya
+1000,2,1,84,80,"Jambangan, Surabaya"
+1000,2,1,90,60,Surabaya
+1000,3,1,84,100,Surabaya
+1000,4,2,90,180,"Rungkut, Surabaya"
+1000,4,2,88,200,"Jambangan, Surabaya"
+1000,2,2,47,75,Surabaya
+1000,2,1,72,50,Surabaya
+1000,2,1,124,154,Surabaya
+1000,2,1,108,84,Surabaya
+1000,2,2,60,80,"Sambikerep, Surabaya"
+1000,2,1,84,45,Sidoarjo
+1000,3,2,78,120,Surabaya
+1000,4,3,120,150,"Tambaksari, Surabaya"
+1000,4,3,120,100,"Tambaksari, Surabaya"
+1000,3,2,90,80,"Kenjeran, Surabaya"
+1000,3,2,72,144,"Rungkut, Surabaya"
+1000,5,3,96,96,Surabaya
+1000,2,1,96,64,"Rungkut, Surabaya"
+1000,3,1,112,86,Surabaya
+1000,3,2,150,100,"Rungkut, Surabaya"
+1000,2,1,105,100,"Rungkut, Surabaya"
+1000,3,2,72,90,"Rungkut, Surabaya"
+1000,3,2,73,72,Surabaya
+1000,5,3,65,120,"Dukuh Pakis, Surabaya"
+1000,2,2,60,80,Surabaya
+1000,3,2,60,87,"Rungkut, Surabaya"
+1000,2,1,90,90,"Kenjeran, Surabaya"
+1000,5,3,96,180,"Wiyung, Surabaya"
+1000,2,1,105,105,"Rungkut, Surabaya"
+1000,3,2,90,125,"Rungkut, Surabaya"
+1000,3,1,117,100,Surabaya
+1000,2,1,90,47,Surabaya
+1000,3,2,138,138,Surabaya
+1000,3,2,84,184,Surabaya
+1000,3,2,67,90,"Lakarsantri, Surabaya"
+1000,2,2,90,90,Surabaya
+1000,3,2,138,189,"Tambaksari, Surabaya"
+1000,3,2,72,84,"Sukolilo, Surabaya"
+1000,3,2,120,80,Surabaya
+1000,2,1,84,55,Surabaya
+1000,4,3,105,128,"Tambaksari, Surabaya"
+1000,3,2,102,156,Surabaya
+1000,3,2,72,72,Surabaya
+1000,3,2,110,132,"Sukolilo, Surabaya"
+1000,2,1,100,100,Surabaya
+1000,2,1,72,80,Surabaya
+1000,3,2,65,61,"Kenjeran, Surabaya"
+1000,3,2,72,85,"Rungkut, Surabaya"
+1000,3,2,120,60,Surabaya
+1000,3,2,72,80,Surabaya
+1000,4,2,90,90,Surabaya
+1000,2,1,141,141,"Rungkut, Surabaya"
+1000,3,2,80,95,"Kenjeran, Surabaya"
+1000,4,4,100,200,Surabaya
+1000,4,2,128,150,"Tambaksari, Surabaya"
+1000,2,1,96,66,"Rungkut, Surabaya"
+1000,3,2,128,128,Surabaya
+1000,2,2,182,136,"Lakarsantri, Surabaya"
+1000,4,2,135,100,Surabaya
+1000,2,1,72,72,"Jambangan, Surabaya"
+1000,2,1,100,75,"Sukolilo, Surabaya"
+1000,3,3,100,120,Surabaya
+1000,3,2,116,115,"Jambangan, Surabaya"
+1000,3,2,138,138,"Wiyung, Surabaya"
+1000,2,1,82,55,Surabaya
+1000,3,1,98,98,"Lakarsantri, Surabaya"
+1000,2,1,96,96,"Wiyung, Surabaya"
+1000,2,2,60,180,"Wiyung, Surabaya"
+1000,1,1,104,90,Surabaya
+1000,4,3,105,135,"Tambaksari, Surabaya"
+1000,2,2,157,150,Surabaya
+1000,2,2,45,72,Surabaya
+1010,2,2,45,59,Surabaya
+1010,1,1,70,140,"Tambaksari, Surabaya"
+1020,3,3,67,70,Surabaya
+1020,3,2,120,120,"Rungkut, Surabaya"
+1020,3,2,78,140,"Sambikerep, Surabaya"
+1020,3,3,70,70,Surabaya
+1030,3,1,105,90,"Pakal, Surabaya"
+1030,2,1,96,144,Surabaya
+1030,2,1,96,90,"Rungkut, Surabaya"
+1030,4,2,90,130,Surabaya
+1030,1,1,93,90,Surabaya
+1030,3,2,50,70,"Rungkut, Surabaya"
+1030,3,3,67,70,"Sukolilo, Surabaya"
+1050,4,2,46,67,Surabaya
+1050,3,2,63,80,"Rungkut, Surabaya"
+1050,3,2,96,90,Surabaya
+1050,2,1,102,48,Surabaya
+1050,3,2,77,150,Surabaya
+1050,3,2,72,80,Surabaya
+1050,2,2,72,70,"Tandes, Surabaya"
+1050,3,3,66,100,"Tambaksari, Surabaya"
+1050,2,1,72,46,Surabaya
+1050,2,2,87,87,Surabaya
+1050,3,2,63,87,"Rungkut, Surabaya"
+1050,3,2,60,72,"Rungkut, Surabaya"
+1050,2,2,91,65,Surabaya
+1050,4,2,102,102,Surabaya
+1050,2,1,84,75,"Wiyung, Surabaya"
+1050,3,2,120,120,"Wiyung, Surabaya"
+1050,2,2,72,72,"Pakal, Surabaya"
+1050,3,2,98,98,"Wiyung, Surabaya"
+1050,3,3,165,140,"Rungkut, Surabaya"
+1050,4,2,90,180,Sidoarjo
+1050,3,2,84,120,Surabaya
+1050,4,2,72,72,Surabaya
+1050,3,2,90,100,Surabaya
+1050,3,2,90,90,"Rungkut, Surabaya"
+1050,4,2,90,180,Surabaya
+1050,2,1,120,58,Surabaya
+1050,2,2,72,72,Surabaya
+1050,2,1,90,90,Surabaya
+1050,5,4,80,120,Surabaya
+1050,3,2,50,50,Surabaya
+1060,3,2,50,70,"Rungkut, Surabaya"
+1060,3,2,50,70,Surabaya
+1060,3,1,120,80,Surabaya
+1060,3,1,120,110,Surabaya
+1060,1,1,128,120,"Wiyung, Surabaya"
+1060,3,2,71,60,Surabaya
+1060,2,2,60,57,Surabaya
+1060,3,1,178,190,"Waru, Sidoarjo"
+1060,2,2,120,77,"Rungkut, Surabaya"
+1070,2,1,135,120,"Wiyung, Surabaya"
+1070,3,1,75,55,Gresik
+1070,3,2,50,90,"Lakarsantri, Surabaya"
+1070,3,2,96,59,Surabaya
+1070,2,2,45,75,Surabaya
+1070,2,2,46,75,Surabaya
+1070,2,2,50,75,Surabaya
+1070,2,1,90,69,"Sukolilo, Surabaya"
+1070,4,2,72,100,"Kenjeran, Surabaya"
+1070,3,2,54,80,Surabaya
+1070,2,1,50,75,"Rungkut, Surabaya"
+1070,2,2,108,108,Surabaya
+1080,4,2,135,160,"Waru, Sidoarjo"
+1080,3,1,144,144,"Rungkut, Surabaya"
+1090,2,1,105,59,"Sukolilo, Surabaya"
+1090,3,2,132,140,"Waru, Sidoarjo"
+1090,3,2,77,75,Surabaya
+1090,4,2,117,100,"Wiyung, Surabaya"
+1090,4,2,162,139,"Rungkut, Surabaya"
+1090,2,2,45,75,Surabaya
+1090,2,2,45,75,Surabaya
+1100,2,2,75,150,Surabaya
+1100,3,3,68,100,"Kenjeran, Surabaya"
+1100,2,2,60,80,"Sukolilo, Surabaya"
+1100,3,2,63,87,"Rungkut, Surabaya"
+1100,2,2,126,100,Surabaya
+1100,3,1,108,100,"Wiyung, Surabaya"
+1100,4,2,96,140,Surabaya
+1100,3,3,66,66,Surabaya
+1100,3,3,67,100,"Tambaksari, Surabaya"
+1100,3,3,67,120,"Rungkut, Surabaya"
+1100,3,2,91,80,Surabaya
+1100,3,2,72,85,Surabaya
+1100,3,3,70,110,"Sukolilo, Surabaya"
+1100,2,2,105,80,Surabaya
+1100,3,2,120,120,"Mulyorejo, Surabaya"
+1100,3,2,50,63,"Sukolilo, Surabaya"
+1100,2,2,75,100,Surabaya
+1100,2,1,96,70,"Sukolilo, Surabaya"
+1100,3,3,66,100,"Kenjeran, Surabaya"
+1100,2,2,116,70,"Tambaksari, Surabaya"
+1100,3,3,60,80,"Kenjeran, Surabaya"
+1100,3,1,121,70,Surabaya
+1100,3,3,70,55,Surabaya
+1100,2,1,100,75,"Sukolilo, Surabaya"
+1100,4,3,90,160,Surabaya
+1100,2,2,91,120,Surabaya
+1100,2,1,77,54,"Tenggilis Mejoyo, Surabaya"
+1100,4,3,150,185,Surabaya
+1100,3,1,98,78,"Sukolilo, Surabaya"
+1100,2,1,108,100,Surabaya
+1100,3,2,90,60,"Benowo, Surabaya"
+1100,3,2,100,125,"Rungkut, Surabaya"
+1100,3,2,60,120,Surabaya
+1100,4,2,120,120,Surabaya
+1100,3,2,55,95,Surabaya
+1100,3,2,108,100,Surabaya
+1100,2,1,104,50,"Rungkut, Surabaya"
+1100,4,4,120,120,"Dukuh Pakis, Surabaya"
+1100,3,3,67,100,Surabaya
+1100,3,3,119,112,"Wiyung, Surabaya"
+1100,2,1,78,70,Surabaya
+1100,3,2,90,150,Surabaya
+1100,2,1,50,63,Surabaya
+1100,3,2,90,90,Surabaya
+1100,3,2,90,110,Surabaya
+1100,2,1,96,45,"Rungkut, Surabaya"
+1100,3,1,72,108,"Benowo, Surabaya"
+1100,4,1,162,70,Surabaya
+1100,3,2,160,140,"Rungkut, Surabaya"
+1100,2,1,91,85,Surabaya
+1100,3,3,85,120,"Kenjeran, Surabaya"
+1100,3,2,85,70,"Rungkut, Surabaya"
+1100,2,1,105,70,Surabaya
+1100,2,3,35,72,Surabaya
+1100,3,2,60,87,"Rungkut, Surabaya"
+1100,3,2,72,90,"Rungkut, Surabaya"
+1100,3,2,90,90,"Rungkut, Surabaya"
+1100,3,3,85,110,"Kenjeran, Surabaya"
+1100,2,1,90,59,"Sukolilo, Surabaya"
+1100,3,2,120,130,"Rungkut, Surabaya"
+1100,3,2,84,100,"Sambikerep, Surabaya"
+1100,5,3,135,200,"Benowo, Surabaya"
+1100,3,2,150,150,"Sambikerep, Surabaya"
+1100,3,2,112,150,"Rungkut, Surabaya"
+1100,2,1,78,78,"Rungkut, Surabaya"
+1100,2,2,57,60,"Kenjeran, Surabaya"
+1100,3,2,90,140,Surabaya
+1100,2,1,90,90,Surabaya
+1100,3,2,50,70,"Rungkut, Surabaya"
+1100,3,2,72,140,Surabaya
+1100,3,2,78,100,"Sambikerep, Surabaya"
+1100,2,2,120,120,Surabaya
+1100,3,2,100,140,Surabaya
+1100,4,3,110,220,Surabaya
+1100,4,4,83,120,"Tambaksari, Surabaya"
+1100,2,2,72,80,Surabaya
+1100,2,2,72,80,"Wiyung, Surabaya"
+1100,3,1,105,95,"Pakal, Surabaya"
+1100,4,2,110,170,Surabaya
+1100,3,3,120,90,Surabaya
+1100,4,2,84,150,"Wiyung, Surabaya"
+1100,3,3,60,100,"Kenjeran, Surabaya"
+1100,3,2,65,61,"Mulyorejo, Surabaya"
+1100,2,2,124,100,Surabaya
+1100,4,3,135,125,"Wiyung, Surabaya"
+1100,4,2,160,110,"Rungkut, Surabaya"
+1100,3,2,120,100,"Pakal, Surabaya"
+1100,3,1,108,100,Surabaya
+1100,2,2,60,80,Surabaya
+1100,3,1,119,140,"Wiyung, Surabaya"
+1100,2,2,84,84,"Jambangan, Surabaya"
+1100,2,1,72,72,Surabaya
+1100,2,2,72,78,"Tandes, Surabaya"
+1100,2,1,90,59,Surabaya
+1100,3,2,120,70,"Sambikerep, Surabaya"
+1100,3,1,90,60,Surabaya
+1100,3,2,120,130,Surabaya
+1100,2,2,76,56,Surabaya
+1100,4,3,55,95,Surabaya
+1100,3,2,100,75,Surabaya
+1100,3,2,61,85,"Kenjeran, Surabaya"
+1100,2,1,96,105,Surabaya
+1100,2,2,107,200,Surabaya
+1100,3,2,64,65,"Rungkut, Surabaya"
+1100,2,1,90,90,"Rungkut, Surabaya"
+1100,3,2,112,112,"Lakarsantri, Surabaya"
+1100,6,2,50,70,"Rungkut, Surabaya"
+1100,3,1,105,105,"Wonocolo, Surabaya"
+1100,3,1,126,126,"Rungkut, Surabaya"
+1100,2,1,124,60,"Rungkut, Surabaya"
+1100,3,3,67,100,"Kenjeran, Surabaya"
+1100,1,1,200,200,Surabaya
+1100,2,1,90,68,Surabaya
+1100,3,3,78,90,"Kenjeran, Surabaya"
+1100,2,2,60,80,"Wiyung, Surabaya"
+1100,2,1,76,56,Surabaya
+1100,3,2,120,100,Surabaya
+1100,2,2,84,84,Surabaya
+1100,3,2,90,80,"Kenjeran, Surabaya"
+1100,3,2,80,100,"Sambikerep, Surabaya"
+1100,3,2,112,112,Surabaya
+1100,2,1,100,75,Surabaya
+1100,3,3,83,120,Surabaya
+1100,4,2,104,104,"Benowo, Surabaya"
+1100,3,2,72,64,"Rungkut, Surabaya"
+1100,2,2,77,75,Surabaya
+1110,3,2,50,70,"Rungkut, Surabaya"
+1110,6,2,50,70,"Rungkut, Surabaya"
+1110,2,2,60,59,Surabaya
+1120,2,1,180,100,"Sambikerep, Surabaya"
+1120,2,1,96,96,Surabaya
+1120,2,1,72,72,"Sukolilo, Surabaya"
+1130,2,2,57,80,Surabaya
+1140,5,3,200,259,"Rungkut, Surabaya"
+1150,3,3,103,150,Surabaya
+1150,3,2,190,150,"Kenjeran, Surabaya"
+1150,3,2,94,174,Surabaya
+1150,2,1,96,74,"Sukolilo, Surabaya"
+1150,3,2,66,80,"Tambaksari, Surabaya"
+1150,3,2,72,80,"Wiyung, Surabaya"
+1150,2,2,120,100,Surabaya
+1150,2,2,60,62,Surabaya
+1150,2,1,48,92,"Rungkut, Surabaya"
+1150,3,2,190,190,"Kenjeran, Surabaya"
+1150,3,2,96,96,"Sukolilo, Surabaya"
+1150,3,2,112,112,Surabaya
+1150,1,1,60,60,Surabaya
+1150,3,3,104,135,"Rungkut, Surabaya"
+1150,2,2,60,80,"Wiyung, Surabaya"
+1150,2,1,120,90,Surabaya
+1150,3,2,190,190,Surabaya
+1150,4,2,84,100,Surabaya
+1150,3,2,60,75,"Wiyung, Surabaya"
+1150,2,1,102,75,Surabaya
+1150,4,3,55,95,"Pakal, Surabaya"
+1150,3,2,141,100,Surabaya
+1150,3,2,190,190,"Tambaksari, Surabaya"
+1150,4,2,180,115,"Rungkut, Surabaya"
+1150,3,3,55,80,"Rungkut, Surabaya"
+1150,2,1,60,48,Surabaya
+1150,3,3,64,70,Surabaya
+1150,2,2,72,72,Surabaya
+1150,1,1,75,48,Surabaya
+1150,3,2,64,65,"Rungkut, Surabaya"
+1150,3,3,64,70,"Rungkut, Surabaya"
+1150,3,1,120,100,"Wiyung, Surabaya"
+1150,3,2,67,82,Surabaya
+1150,2,1,96,72,"Sukolilo, Surabaya"
+1150,2,1,112,112,"Kenjeran, Surabaya"
+1150,3,2,65,65,"Kenjeran, Surabaya"
+1150,3,2,220,150,"Wiyung, Surabaya"
+1150,2,1,150,100,"Waru, Sidoarjo"
+1150,2,2,77,150,"Gayungan, Surabaya"
+1150,3,2,190,150,Surabaya
+1150,3,2,82,120,Surabaya
+1150,2,1,80,60,Surabaya
+1150,3,2,144,105,Surabaya
+1150,3,2,97,90,"Kenjeran, Surabaya"
+1150,2,2,60,80,Surabaya
+1150,2,1,90,60,Surabaya
+1150,3,2,120,100,Surabaya
+1150,3,1,189,90,"Rungkut, Surabaya"
+1150,2,2,90,180,Surabaya
+1150,3,2,66,82,"Rungkut, Surabaya"
+1150,4,3,55,95,Surabaya
+1150,3,2,62,75,"Kenjeran, Surabaya"
+1160,3,2,80,100,"Sambikerep, Surabaya"
+1160,3,2,120,120,Surabaya
+1160,3,2,72,90,Sidoarjo
+1170,2,1,170,120,Surabaya
+1170,2,2,60,68,Surabaya
+1170,3,2,78,60,"Lakarsantri, Surabaya"
+1170,4,3,55,95,Surabaya
+1170,2,1,150,110,"Rungkut, Surabaya"
+1170,3,3,70,120,"Rungkut, Surabaya"
+1170,3,3,69,130,"Rungkut, Surabaya"
+1180,3,2,96,180,Surabaya
+1180,4,4,163,163,Sidoarjo
+1180,3,2,105,135,"Rungkut, Surabaya"
+1180,3,1,144,100,Sidoarjo
+1180,2,2,78,78,"Waru, Sidoarjo"
+1180,2,1,156,110,"Waru, Sidoarjo"
+1190,3,3,112,110,Surabaya
+1190,3,2,135,120,Sidoarjo
+1190,5,3,144,144,Sidoarjo
+1190,5,3,135,150,Sidoarjo
+1190,3,2,90,160,Surabaya
+1190,3,2,135,125,"Wiyung, Surabaya"
+1190,2,1,90,100,Surabaya
+1190,3,2,90,100,"Tandes, Surabaya"
+1190,2,1,84,56,"Mulyorejo, Surabaya"
+1190,3,2,78,90,"Rungkut, Surabaya"
+1190,3,3,78,90,"Rungkut, Surabaya"
+1200,3,2,50,70,"Kenjeran, Surabaya"
+1200,2,2,72,60,Surabaya
+1200,3,3,67,100,Surabaya
+1200,3,2,78,83,Surabaya
+1200,4,2,80,102,Surabaya
+1200,2,1,162,100,Surabaya
+1200,3,1,202,170,"Tambaksari, Surabaya"
+1200,3,2,112,100,"Sukolilo, Surabaya"
+1200,2,1,96,59,"Sukolilo, Surabaya"
+1200,3,2,78,60,"Tandes, Surabaya"
+1200,3,2,72,120,"Kenjeran, Surabaya"
+1200,3,1,66,90,"Lakarsantri, Surabaya"
+1200,4,2,135,190,"Pakal, Surabaya"
+1200,3,2,60,90,Surabaya
+1200,2,1,90,60,"Kenjeran, Surabaya"
+1200,5,2,108,108,Surabaya
+1200,2,2,96,96,"Wiyung, Surabaya"
+1200,3,1,125,130,"Tambaksari, Surabaya"
+1200,4,2,210,210,"Kenjeran, Surabaya"
+1200,3,2,78,96,Surabaya
+1200,4,3,65,110,"Rungkut, Surabaya"
+1200,2,2,120,100,Surabaya
+1200,2,2,90,80,"Rungkut, Surabaya"
+1200,3,1,119,140,"Wiyung, Surabaya"
+1200,3,3,120,130,"Wiyung, Surabaya"
+1200,3,2,144,100,Surabaya
+1200,4,2,110,170,Surabaya
+1200,2,2,120,130,"Wiyung, Surabaya"
+1200,3,2,120,80,"Wiyung, Surabaya"
+1200,3,2,78,92,Surabaya
+1200,3,2,84,78,"Rungkut, Surabaya"
+1200,2,2,165,192,Surabaya
+1200,2,2,90,76,Surabaya
+1200,3,3,65,110,"Rungkut, Surabaya"
+1200,2,1,105,36,Surabaya
+1200,3,1,180,180,Surabaya
+1200,2,1,135,100,Surabaya
+1200,4,3,96,150,"Rungkut, Surabaya"
+1200,3,2,84,120,"Pakal, Surabaya"
+1200,2,1,102,70,Surabaya
+1200,3,2,78,100,"Sambikerep, Surabaya"
+1200,2,1,90,36,"Benowo, Surabaya"
+1200,3,2,72,78,"Tandes, Surabaya"
+1200,2,1,108,112,Surabaya
+1200,3,2,60,80,Surabaya
+1200,2,2,57,60,"Kenjeran, Surabaya"
+1200,5,3,118,150,"Tambaksari, Surabaya"
+1200,2,2,60,60,"Mulyorejo, Surabaya"
+1200,2,1,90,90,Surabaya
+1200,3,2,50,63,Surabaya
+1200,3,2,72,126,"Rungkut, Surabaya"
+1200,3,2,120,100,Surabaya
+1200,2,2,90,75,Surabaya
+1200,2,1,120,105,Surabaya
+1200,3,1,144,144,"Rungkut, Surabaya"
+1200,2,1,81,81,"Kenjeran, Surabaya"
+1200,2,1,60,60,Surabaya
+1200,4,2,136,150,Surabaya
+1200,3,2,102,72,Surabaya
+1200,2,2,120,80,Surabaya
+1200,4,2,156,223,Surabaya
+1200,3,2,94,94,"Kenjeran, Surabaya"
+1200,4,2,138,101,Surabaya
+1200,4,2,138,101,Surabaya
+1200,3,1,108,80,"Wiyung, Surabaya"
+1200,2,1,108,60,"Wiyung, Surabaya"
+1200,3,2,236,200,"Tambaksari, Surabaya"
+1200,3,2,102,72,"Kenjeran, Surabaya"
+1200,3,2,108,108,Surabaya
+1200,3,2,91,120,Surabaya
+1200,3,2,81,60,"Kenjeran, Surabaya"
+1200,2,2,80,120,"Rungkut, Surabaya"
+1200,3,1,84,84,"Tambaksari, Surabaya"
+1200,2,2,90,72,"Sukolilo, Surabaya"
+1200,2,1,100,75,"Sukolilo, Surabaya"
+1200,3,2,91,135,Surabaya
+1200,3,2,108,100,Surabaya
+1200,3,2,84,70,Surabaya
+1200,3,2,84,75,Surabaya
+1200,3,2,200,160,"Rungkut, Surabaya"
+1200,2,2,60,95,"Gayungan, Surabaya"
+1200,5,2,112,105,Surabaya
+1200,4,3,93,160,"Rungkut, Surabaya"
+1200,3,2,84,120,Surabaya
+1200,3,2,104,90,"Rungkut, Surabaya"
+1200,2,1,100,75,Surabaya
+1200,3,2,150,110,"Rungkut, Surabaya"
+1200,2,2,174,110,Surabaya
+1200,2,1,104,125,"Rungkut, Surabaya"
+1200,2,1,100,72,"Sukolilo, Surabaya"
+1200,4,3,208,105,"Wiyung, Surabaya"
+1200,3,2,180,180,Surabaya
+1200,3,1,80,60,Surabaya
+1200,3,1,215,140,Surabaya
+1200,4,2,91,130,"Rungkut, Surabaya"
+1200,2,2,40,60,"Lakarsantri, Surabaya"
+1200,3,2,100,80,"Wiyung, Surabaya"
+1200,3,1,120,100,"Tandes, Surabaya"
+1200,4,2,80,150,"Mulyorejo, Surabaya"
+1200,2,2,105,100,"Waru, Sidoarjo"
+1200,3,1,120,80,"Rungkut, Surabaya"
+1200,2,1,90,56,"Sambikerep, Surabaya"
+1200,4,2,156,223,"Waru, Sidoarjo"
+1200,3,1,90,50,Surabaya
+1200,3,2,91,85,Surabaya
+1200,3,2,58,75,"Kenjeran, Surabaya"
+1200,2,1,111,100,"Kenjeran, Surabaya"
+1200,3,2,120,105,"Rungkut, Surabaya"
+1200,4,3,140,140,Surabaya
+1200,3,2,205,180,Surabaya
+1200,3,2,102,85,Surabaya
+1200,3,1,110,110,Surabaya
+1200,3,2,72,72,Surabaya
+1200,3,1,96,90,Surabaya
+1200,3,2,78,85,"Sambikerep, Surabaya"
+1200,2,2,90,90,"Sukolilo, Surabaya"
+1200,3,2,60,79,Surabaya
+1200,6,2,108,108,Surabaya
+1200,2,1,120,150,Surabaya
+1200,3,2,108,90,Surabaya
+1200,2,1,93,186,Surabaya
+1200,3,1,108,112,"Dukuh Pakis, Surabaya"
+1200,3,1,124,90,"Wiyung, Surabaya"
+1200,3,1,108,80,Surabaya
+1200,3,2,90,60,Surabaya
+1200,2,1,84,90,"Tambaksari, Surabaya"
+1200,4,2,72,108,"Kenjeran, Surabaya"
+1200,2,1,144,100,Surabaya
+1200,3,2,100,57,"Wiyung, Surabaya"
+1200,3,2,90,90,Surabaya
+1200,3,2,90,66,Surabaya
+1200,2,1,108,118,"Rungkut, Surabaya"
+1200,2,2,90,70,"Sukolilo, Surabaya"
+1200,2,1,120,100,"Tandes, Surabaya"
+1200,2,2,180,140,"Tambaksari, Surabaya"
+1200,2,1,156,223,"Rungkut, Surabaya"
+1200,3,2,100,65,Surabaya
+1200,2,1,86,86,"Rungkut, Surabaya"
+1200,3,2,112,85,"Rungkut, Surabaya"
+1200,2,2,50,53,Surabaya
+1220,3,2,60,73,"Sukolilo, Surabaya"
+1220,3,2,80,100,"Sambikerep, Surabaya"
+1230,4,2,140,140,"Wiyung, Surabaya"
+1240,3,3,98,104,Sidoarjo
+1240,3,3,98,104,Sidoarjo
+1250,3,2,82,120,"Lakarsantri, Surabaya"
+1250,3,2,135,140,"Wiyung, Surabaya"
+1250,2,1,84,45,Surabaya
+1250,3,2,177,130,"Tenggilis Mejoyo, Surabaya"
+1250,2,2,47,70,Surabaya
+1250,5,3,96,120,Surabaya
+1250,3,1,100,90,"Rungkut, Surabaya"
+1250,3,2,62,90,"Tenggilis Mejoyo, Surabaya"
+1250,4,4,111,150,"Kenjeran, Surabaya"
+1250,3,2,80,106,Surabaya
+1250,4,2,120,120,"Pakal, Surabaya"
+1250,6,2,105,105,Surabaya
+1250,3,2,80,100,"Rungkut, Surabaya"
+1250,4,4,115,150,Surabaya
+1250,3,4,82,120,"Lakarsantri, Surabaya"
+1250,3,2,120,120,Surabaya
+1250,3,2,60,60,"Tandes, Surabaya"
+1250,3,3,99,137,"Lakarsantri, Surabaya"
+1250,2,2,105,105,"Sukolilo, Surabaya"
+1250,2,2,105,100,Surabaya
+1250,2,1,102,49,Surabaya
+1250,6,2,105,80,Surabaya
+1250,3,2,60,120,Surabaya
+1250,3,1,153,120,"Rungkut, Surabaya"
+1250,2,2,106,106,"Wiyung, Surabaya"
+1250,3,2,50,110,"Mulyorejo, Surabaya"
+1250,3,2,120,100,Surabaya
+1250,2,1,120,80,Surabaya
+1250,3,2,135,135,"Wiyung, Surabaya"
+1250,6,2,105,77,Surabaya
+1250,3,2,76,82,Surabaya
+1250,3,3,85,104,"Kenjeran, Surabaya"
+1250,3,2,84,126,Surabaya
+1250,4,4,116,150,Surabaya
+1250,3,2,84,160,"Kenjeran, Surabaya"
+1250,2,1,102,49,"Wiyung, Surabaya"
+1250,3,2,51,68,"Rungkut, Surabaya"
+1250,3,2,51,90,"Wiyung, Surabaya"
+1250,3,2,51,90,Surabaya
+1250,3,2,120,104,Surabaya
+1250,3,2,50,68,Surabaya
+1250,4,2,136,150,"Tandes, Surabaya"
+1250,3,2,156,156,"Wiyung, Surabaya"
+1250,2,2,96,70,"Wiyung, Surabaya"
+1250,2,2,135,105,Surabaya
+1250,3,2,55,82,"Rungkut, Surabaya"
+1250,3,2,135,120,Surabaya
+1250,3,3,170,150,Surabaya
+1250,3,4,82,120,Surabaya
+1250,3,2,135,125,"Wiyung, Surabaya"
+1250,3,2,135,110,Surabaya
+1250,2,1,140,60,"Wiyung, Surabaya"
+1250,5,2,105,105,"Rungkut, Surabaya"
+1250,4,3,156,223,Surabaya
+1250,3,2,100,57,Surabaya
+1250,3,3,100,120,"Rungkut, Surabaya"
+1250,3,2,119,100,Surabaya
+1250,2,2,96,70,Surabaya
+1250,5,2,100,250,"Tambaksari, Surabaya"
+1250,3,2,84,70,"Rungkut, Surabaya"
+1250,3,1,105,105,Surabaya
+1250,6,2,105,75,Surabaya
+1250,3,2,60,105,Surabaya
+1250,5,4,100,100,"Tambaksari, Surabaya"
+1250,3,3,80,96,"Kenjeran, Surabaya"
+1250,3,3,55,82,"Rungkut, Surabaya"
+1250,2,1,115,80,"Rungkut, Surabaya"
+1250,3,2,119,92,"Wonocolo, Surabaya"
+1250,2,1,90,90,"Sukolilo, Surabaya"
+1250,3,1,100,95,"Wiyung, Surabaya"
+1250,3,3,135,110,"Tandes, Surabaya"
+1250,3,2,60,90,"Wiyung, Surabaya"
+1250,3,3,70,79,"Sukolilo, Surabaya"
+1250,3,2,198,150,Surabaya
+1250,3,2,78,106,"Rungkut, Surabaya"
+1250,3,1,148,125,Surabaya
+1250,3,2,72,80,Surabaya
+1250,3,3,84,152,"Kenjeran, Surabaya"
+1250,3,3,90,120,Surabaya
+1250,2,1,84,56,"Rungkut, Surabaya"
+1260,3,2,70,70,"Rungkut, Surabaya"
+1260,3,2,91,70,Surabaya
+1260,3,2,91,90,"Rungkut, Surabaya"
+1260,3,2,91,85,Surabaya
+1260,1,1,180,170,"Rungkut, Surabaya"
+1260,1,1,189,120,"Rungkut, Surabaya"
+1260,1,1,200,120,"Sukolilo, Surabaya"
+1260,3,2,91,110,Surabaya
+1260,3,2,91,110,"Rungkut, Surabaya"
+1270,4,3,55,95,"Pakal, Surabaya"
+1270,3,2,85,90,"Rungkut, Surabaya"
+1270,3,1,129,129,"Tambaksari, Surabaya"
+1270,3,2,60,82,"Lakarsantri, Surabaya"
+1270,2,3,60,78,"Lakarsantri, Surabaya"
+1270,3,3,70,105,"Rungkut, Surabaya"
+1270,3,2,60,120,Surabaya
+1270,2,2,90,120,"Wiyung, Surabaya"
+1270,4,3,130,130,Surabaya
+1270,1,1,101,120,Surabaya
+1280,2,3,48,92,"Rungkut, Surabaya"
+1280,2,1,120,100,"Pakal, Surabaya"
+1280,2,2,60,77,"Wiyung, Surabaya"
+1280,3,1,153,180,Surabaya
+1280,3,2,70,70,"Rungkut, Surabaya"
+1290,3,3,128,150,"Wiyung, Surabaya"
+1290,2,2,119,100,Surabaya
+1290,3,3,105,160,"Tambaksari, Surabaya"
+1290,5,2,105,180,"Rungkut, Surabaya"
+1290,3,2,66,105,"Wiyung, Surabaya"
+1290,3,3,78,92,"Rungkut, Surabaya"
+1290,3,2,150,150,Surabaya
+1290,3,2,105,95,"Wiyung, Surabaya"
+1290,2,1,90,50,Surabaya
+1290,3,2,60,90,Surabaya
+1290,3,2,75,120,"Rungkut, Surabaya"
+1290,3,3,75,96,Surabaya
+1290,3,1,90,50,Surabaya
+1290,3,1,139,94,Surabaya
+1300,3,2,120,170,Surabaya
+1300,3,2,96,80,"Kenjeran, Surabaya"
+1300,4,1,96,150,"Mulyorejo, Surabaya"
+1300,3,3,144,200,Surabaya
+1300,3,3,87,115,"Rungkut, Surabaya"
+1300,3,2,67,82,"Tenggilis Mejoyo, Surabaya"
+1300,3,2,90,90,"Sukolilo, Surabaya"
+1300,3,3,84,168,"Mulyorejo, Surabaya"
+1300,2,2,105,65,Surabaya
+1300,3,2,130,117,"Rungkut, Surabaya"
+1300,6,3,129,250,Surabaya
+1300,3,2,78,100,"Lakarsantri, Surabaya"
+1300,3,2,108,100,"Rungkut, Surabaya"
+1300,5,2,105,180,"Rungkut, Surabaya"
+1300,2,2,81,60,"Rungkut, Surabaya"
+1300,3,2,51,68,"Rungkut, Surabaya"
+1300,3,2,121,121,"Mulyorejo, Surabaya"
+1300,3,2,72,120,"Kenjeran, Surabaya"
+1300,2,1,81,81,"Kenjeran, Surabaya"
+1300,3,2,120,170,"Rungkut, Surabaya"
+1300,4,3,126,100,Surabaya
+1300,3,2,80,125,Surabaya
+1300,3,2,128,100,"Rungkut, Surabaya"
+1300,3,3,90,150,Surabaya
+1300,3,2,78,100,"Sambikerep, Surabaya"
+1300,3,3,157,157,"Waru, Sidoarjo"
+1300,3,1,90,90,Surabaya
+1300,2,1,117,90,Surabaya
+1300,3,3,90,150,"Rungkut, Surabaya"
+1300,3,1,120,150,"Wiyung, Surabaya"
+1300,3,1,120,120,"Wiyung, Surabaya"
+1300,2,2,101,63,Surabaya
+1300,2,1,105,45,"Benowo, Surabaya"
+1300,3,2,120,71,"Wiyung, Surabaya"
+1300,3,2,60,73,Surabaya
+1300,3,2,60,73,"Sukolilo, Surabaya"
+1300,3,1,96,98,Surabaya
+1300,2,1,180,54,"Benowo, Surabaya"
+1300,2,2,96,90,Surabaya
+1300,2,2,84,80,"Rungkut, Surabaya"
+1300,3,2,135,120,Surabaya
+1300,3,2,120,70,"Sambikerep, Surabaya"
+1300,2,1,105,84,"Benowo, Surabaya"
+1300,5,3,100,100,"Kenjeran, Surabaya"
+1300,4,2,104,170,Surabaya
+1300,3,2,56,71,"Sambikerep, Surabaya"
+1300,3,1,180,270,Surabaya
+1300,3,1,84,84,Surabaya
+1300,2,1,96,80,"Wiyung, Surabaya"
+1300,4,2,110,170,Surabaya
+1300,3,2,135,135,"Wiyung, Surabaya"
+1300,3,2,135,90,"Wiyung, Surabaya"
+1300,2,1,98,80,"Sambikerep, Surabaya"
+1300,3,2,104,90,"Rungkut, Surabaya"
+1300,3,3,65,120,"Rungkut, Surabaya"
+1300,2,2,90,110,Surabaya
+1300,5,3,96,120,"Rungkut, Surabaya"
+1300,3,3,79,112,Surabaya
+1300,2,1,90,78,Surabaya
+1300,4,2,120,120,"Rungkut, Surabaya"
+1300,2,2,60,62,"Sambikerep, Surabaya"
+1300,2,1,96,59,"Sukolilo, Surabaya"
+1300,2,2,108,90,"Tambaksari, Surabaya"
+1300,3,3,72,105,"Tambaksari, Surabaya"
+1300,5,3,128,200,"Kenjeran, Surabaya"
+1300,3,4,120,120,"Kenjeran, Surabaya"
+1300,3,1,90,90,"Sukolilo, Surabaya"
+1300,2,2,50,77,Surabaya
+1300,3,2,188,200,Surabaya
+1300,5,3,118,150,"Tambaksari, Surabaya"
+1300,4,2,135,100,"Wiyung, Surabaya"
+1300,4,1,120,100,Surabaya
+1300,3,2,120,120,"Sukolilo, Surabaya"
+1300,3,2,120,120,Surabaya
+1300,3,2,100,70,"Rungkut, Surabaya"
+1300,3,2,100,70,Surabaya
+1300,3,2,100,70,"Sukolilo, Surabaya"
+1300,3,1,170,140,"Wonocolo, Surabaya"
+1300,3,2,175,150,"Sukolilo, Surabaya"
+1300,3,2,50,80,"Rungkut, Surabaya"
+1300,3,2,83,100,"Kenjeran, Surabaya"
+1300,5,2,99,150,Surabaya
+1300,5,2,75,140,"Sukolilo, Surabaya"
+1300,3,2,72,105,"Mulyorejo, Surabaya"
+1300,5,2,84,235,"Jambangan, Surabaya"
+1300,4,3,120,100,"Rungkut, Surabaya"
+1300,3,2,90,150,"Wiyung, Surabaya"
+1300,4,2,78,100,"Jambangan, Surabaya"
+1300,5,3,96,190,"Wiyung, Surabaya"
+1300,4,3,120,160,Surabaya
+1300,3,1,125,76,Surabaya
+1300,2,1,156,84,Surabaya
+1300,3,1,120,80,"Rungkut, Surabaya"
+1300,3,2,100,120,"Kenjeran, Surabaya"
+1300,3,2,75,130,"Kenjeran, Surabaya"
+1300,3,2,91,161,"Kenjeran, Surabaya"
+1300,3,2,105,90,"Tandes, Surabaya"
+1300,2,1,180,54,Surabaya
+1300,3,3,65,110,"Rungkut, Surabaya"
+1300,3,2,150,100,Surabaya
+1300,3,2,180,107,"Sambikerep, Surabaya"
+1300,2,1,135,100,Surabaya
+1300,2,2,128,100,"Wiyung, Surabaya"
+1300,3,2,135,100,Surabaya
+1300,3,3,99,144,"Lakarsantri, Surabaya"
+1300,3,2,120,90,"Wiyung, Surabaya"
+1300,2,1,90,90,Surabaya
+1300,5,4,135,110,"Wiyung, Surabaya"
+1300,2,1,105,105,"Benowo, Surabaya"
+1300,5,2,120,120,Surabaya
+1300,3,2,90,68,"Rungkut, Surabaya"
+1300,3,1,125,76,"Wiyung, Surabaya"
+1300,4,1,120,120,"Rungkut, Surabaya"
+1300,3,1,117,90,"Tambaksari, Surabaya"
+1300,3,3,99,109,"Kenjeran, Surabaya"
+1300,2,2,120,100,"Wonocolo, Surabaya"
+1300,5,4,153,153,Surabaya
+1300,4,2,143,95,"Wonocolo, Surabaya"
+1300,2,1,102,61,Surabaya
+1300,2,1,81,66,Surabaya
+1300,3,1,90,90,"Rungkut, Surabaya"
+1300,3,2,60,75,Surabaya
+1300,2,2,90,80,"Kenjeran, Surabaya"
+1300,2,2,90,60,"Kenjeran, Surabaya"
+1300,3,2,105,120,"Kenjeran, Surabaya"
+1300,3,2,72,100,"Kenjeran, Surabaya"
+1300,3,3,112,112,Surabaya
+1300,3,2,126,150,"Wiyung, Surabaya"
+1300,3,1,90,60,Surabaya
+1300,4,2,90,120,Surabaya
+1300,3,2,67,82,Surabaya
+1300,4,2,96,96,"Tandes, Surabaya"
+1300,2,2,72,108,"Kenjeran, Surabaya"
+1300,2,1,96,52,Surabaya
+1300,2,2,90,70,Surabaya
+1300,2,1,144,70,Surabaya
+1300,2,1,120,100,Surabaya
+1300,3,2,144,144,"Rungkut, Surabaya"
+1300,3,1,94,174,Surabaya
+1300,3,2,50,67,"Mulyorejo, Surabaya"
+1300,3,3,79,112,"Mulyorejo, Surabaya"
+1300,4,4,77,120,Surabaya
+1300,6,2,136,192,Surabaya
+1300,3,2,65,120,"Rungkut, Surabaya"
+1300,3,2,118,110,"Rungkut, Surabaya"
+1300,3,1,161,150,"Rungkut, Surabaya"
+1300,3,2,90,100,"Wiyung, Surabaya"
+1300,3,1,126,90,Surabaya
+1300,4,2,84,60,Surabaya
+1300,4,4,135,135,Surabaya
+1310,3,2,70,70,"Rungkut, Surabaya"
+1310,3,2,85,70,"Rungkut, Surabaya"
+1320,2,2,69,95,Surabaya
+1320,3,3,84,85,Surabaya
+1320,3,2,84,85,Surabaya
+1340,5,3,120,240,"Waru, Sidoarjo"
+1340,3,2,75,130,Surabaya
+1350,3,3,85,120,"Kenjeran, Surabaya"
+1350,3,2,70,90,Surabaya
+1350,3,1,70,94,Surabaya
+1350,3,2,100,150,"Rungkut, Surabaya"
+1350,3,2,75,130,"Rungkut, Surabaya"
+1350,2,2,72,140,"Kenjeran, Surabaya"
+1350,3,3,90,125,"Rungkut, Surabaya"
+1350,4,2,150,185,"Rungkut, Surabaya"
+1350,3,2,189,100,"Rungkut, Surabaya"
+1350,2,2,90,90,Surabaya
+1350,2,2,90,90,"Sukolilo, Surabaya"
+1350,3,2,49,83,Surabaya
+1350,3,2,102,120,"Wonocolo, Surabaya"
+1350,3,3,85,120,"Tambaksari, Surabaya"
+1350,3,3,60,100,"Kenjeran, Surabaya"
+1350,3,2,60,100,Surabaya
+1350,2,1,90,65,Surabaya
+1350,3,3,90,150,Surabaya
+1350,3,3,70,90,"Rungkut, Surabaya"
+1350,3,2,60,82,Surabaya
+1350,3,3,87,110,"Tambaksari, Surabaya"
+1350,3,3,82,110,"Kenjeran, Surabaya"
+1350,4,2,117,160,Surabaya
+1350,3,1,70,98,Surabaya
+1350,3,2,55,105,Surabaya
+1350,4,3,132,200,Surabaya
+1350,4,2,135,160,"Waru, Sidoarjo"
+1350,3,2,70,90,"Sukolilo, Surabaya"
+1350,3,2,49,83,"Gayungan, Surabaya"
+1350,3,3,60,103,"Kenjeran, Surabaya"
+1350,3,2,80,100,Surabaya
+1350,3,2,120,105,"Rungkut, Surabaya"
+1350,2,2,72,70,"Tandes, Surabaya"
+1350,2,1,120,100,Surabaya
+1350,3,1,135,70,"Sukolilo, Surabaya"
+1350,2,1,90,60,"Kenjeran, Surabaya"
+1350,2,1,90,60,Surabaya
+1350,4,3,90,120,"Rungkut, Surabaya"
+1350,3,2,190,190,"Tambaksari, Surabaya"
+1350,3,2,75,130,Surabaya
+1350,3,3,70,125,"Wiyung, Surabaya"
+1350,3,3,70,124,"Wiyung, Surabaya"
+1350,3,3,98,98,"Rungkut, Surabaya"
+1350,4,1,80,100,Surabaya
+1350,4,3,90,180,Surabaya
+1350,3,2,94,150,"Tambaksari, Surabaya"
+1350,5,3,100,180,"Sukolilo, Surabaya"
+1350,3,3,75,110,Surabaya
+1350,4,3,73,103,"Kenjeran, Surabaya"
+1350,3,3,78,120,Surabaya
+1350,2,2,90,85,Surabaya
+1350,3,2,112,112,Surabaya
+1350,3,2,75,130,"Waru, Sidoarjo"
+1350,3,2,96,96,Surabaya
+1350,3,3,60,100,Surabaya
+1350,3,2,95,80,"Tenggilis Mejoyo, Surabaya"
+1350,3,2,50,83,Surabaya
+1350,3,2,100,160,"Kenjeran, Surabaya"
+1350,3,2,135,135,Surabaya
+1350,3,2,71,97,"Rungkut, Surabaya"
+1350,3,2,72,90,"Wiyung, Surabaya"
+1350,3,2,79,106,Surabaya
+1350,3,2,70,117,"Rungkut, Surabaya"
+1350,4,3,112,112,Surabaya
+1350,2,2,72,150,"Kenjeran, Surabaya"
+1350,3,2,76,130,"Kenjeran, Surabaya"
+1350,3,2,78,100,"Sambikerep, Surabaya"
+1350,3,2,190,190,"Kenjeran, Surabaya"
+1350,3,2,75,130,"Kenjeran, Surabaya"
+1350,3,2,135,160,"Rungkut, Surabaya"
+1350,4,3,100,150,"Gayungan, Surabaya"
+1350,3,2,49,85,Surabaya
+1350,3,2,112,80,"Rungkut, Surabaya"
+1350,2,2,180,100,"Rungkut, Surabaya"
+1350,3,2,90,120,"Rungkut, Surabaya"
+1350,1,1,96,54,"Sukolilo, Surabaya"
+1350,3,2,90,135,"Tambaksari, Surabaya"
+1350,3,2,150,150,Surabaya
+1350,3,2,84,75,Surabaya
+1350,3,2,57,100,Surabaya
+1350,3,3,100,110,Surabaya
+1350,3,3,70,90,"Sukolilo, Surabaya"
+1350,3,3,60,110,Surabaya
+1350,2,1,126,130,"Wiyung, Surabaya"
+1350,3,2,120,100,"Wiyung, Surabaya"
+1350,3,2,180,150,Surabaya
+1350,2,1,144,100,Surabaya
+1350,3,2,120,160,Surabaya
+1350,3,2,153,117,Surabaya
+1350,5,2,105,105,"Rungkut, Surabaya"
+1350,3,3,150,150,"Waru, Sidoarjo"
+1350,5,3,100,180,Surabaya
+1350,3,3,108,144,Surabaya
+1350,2,2,72,140,Surabaya
+1350,3,3,153,130,"Tandes, Surabaya"
+1350,3,3,74,120,Surabaya
+1350,3,3,77,120,Surabaya
+1350,3,2,81,140,"Waru, Sidoarjo"
+1350,3,2,60,100,"Mulyorejo, Surabaya"
+1350,3,1,150,185,"Rungkut, Surabaya"
+1350,3,3,86,120,"Kenjeran, Surabaya"
+1350,3,3,90,120,"Rungkut, Surabaya"
+1350,2,1,80,65,"Sukolilo, Surabaya"
+1350,4,2,120,120,Surabaya
+1350,3,3,62,94,"Rungkut, Surabaya"
+1350,3,2,72,75,Sidoarjo
+1350,3,3,100,110,"Rungkut, Surabaya"
+1350,4,4,211,211,"Mulyorejo, Surabaya"
+1360,3,2,50,74,"Sukolilo, Surabaya"
+1360,3,2,105,125,Surabaya
+1370,4,2,112,115,"Wiyung, Surabaya"
+1370,6,3,135,135,"Wiyung, Surabaya"
+1370,4,3,160,140,"Tambaksari, Surabaya"
+1370,4,4,70,70,"Rungkut, Surabaya"
+1370,4,2,128,128,"Tambaksari, Surabaya"
+1370,3,2,55,105,Surabaya
+1370,5,3,120,240,Surabaya
+1370,3,2,100,150,Surabaya
+1370,4,3,70,90,Surabaya
+1370,4,3,70,90,"Rungkut, Surabaya"
+1370,4,4,70,140,"Rungkut, Surabaya"
+1370,3,3,70,140,"Rungkut, Surabaya"
+1380,3,2,120,90,Surabaya
+1380,3,2,105,125,"Rungkut, Surabaya"
+1380,3,3,60,80,Surabaya
+1380,3,1,217,150,Sidoarjo
+1380,3,3,60,80,Surabaya
+1380,3,3,60,80,"Sukolilo, Surabaya"
+1380,3,2,74,140,"Kenjeran, Surabaya"
+1380,2,2,102,100,"Wiyung, Surabaya"
+1380,2,2,189,123,"Sambikerep, Surabaya"
+1380,3,2,72,75,Surabaya
+1390,3,2,60,105,"Mulyorejo, Surabaya"
+1390,3,2,72,140,"Rungkut, Surabaya"
+1390,3,2,105,150,"Sambikerep, Surabaya"
+1390,3,3,63,92,"Rungkut, Surabaya"
+1390,3,2,51,74,"Tenggilis Mejoyo, Surabaya"
+1390,3,2,105,150,Surabaya
+1390,3,2,132,140,Surabaya
+1390,4,2,72,140,"Rungkut, Surabaya"
+1390,3,2,198,120,"Waru, Sidoarjo"
+1390,3,2,72,140,Surabaya
+1390,3,3,120,100,"Waru, Sidoarjo"
+1390,3,2,105,125,Surabaya
+1390,3,2,91,160,Surabaya
+1390,2,1,117,100,"Sukolilo, Surabaya"
+1390,3,2,50,70,"Tenggilis Mejoyo, Surabaya"
+1390,3,2,50,74,"Tenggilis Mejoyo, Surabaya"
+1390,3,2,52,74,"Tenggilis Mejoyo, Surabaya"
+1390,3,3,63,97,"Rungkut, Surabaya"
+1390,3,2,50,74,"Rungkut, Surabaya"
+1390,3,2,63,97,"Rungkut, Surabaya"
+1390,3,3,120,150,Surabaya
+1390,2,2,105,80,Surabaya
+1390,2,1,96,80,"Sambikerep, Surabaya"
+1400,3,3,100,115,"Rungkut, Surabaya"
+1400,3,3,84,100,"Rungkut, Surabaya"
+1400,6,4,126,150,"Kenjeran, Surabaya"
+1400,3,2,96,80,Surabaya
+1400,3,2,122,122,Surabaya
+1400,3,3,75,90,"Rungkut, Surabaya"
+1400,4,3,90,180,"Rungkut, Surabaya"
+1400,5,3,135,100,"Wiyung, Surabaya"
+1400,2,1,102,102,Surabaya
+1400,3,2,77,86,"Kenjeran, Surabaya"
+1400,3,3,75,120,"Rungkut, Surabaya"
+1400,2,1,90,90,Surabaya
+1400,3,1,135,100,Surabaya
+1400,3,2,90,120,"Benowo, Surabaya"
+1400,2,2,72,150,"Kenjeran, Surabaya"
+1400,4,4,90,120,"Rungkut, Surabaya"
+1400,3,4,75,140,Surabaya
+1400,3,2,102,140,Sidoarjo
+1400,3,2,120,120,"Sukolilo, Surabaya"
+1400,3,3,75,110,Surabaya
+1400,3,2,100,150,"Rungkut, Surabaya"
+1400,3,3,100,115,Surabaya
+1400,3,2,75,75,Surabaya
+1400,3,3,105,150,Surabaya
+1400,3,2,120,90,"Kenjeran, Surabaya"
+1400,2,1,88,82,Surabaya
+1400,2,1,119,80,"Mulyorejo, Surabaya"
+1400,3,2,98,175,"Wonocolo, Surabaya"
+1400,4,2,157,150,"Wiyung, Surabaya"
+1400,4,3,140,150,Surabaya
+1400,2,2,112,100,Surabaya
+1400,2,1,180,100,"Sambikerep, Surabaya"
+1400,2,2,90,80,"Kenjeran, Surabaya"
+1400,4,3,110,170,Surabaya
+1400,4,3,72,72,Surabaya
+1400,4,3,110,170,Surabaya
+1400,2,2,122,122,"Rungkut, Surabaya"
+1400,3,2,72,80,"Lakarsantri, Surabaya"
+1400,2,1,120,80,Surabaya
+1400,3,1,120,120,Surabaya
+1400,2,2,90,60,Surabaya
+1400,3,2,84,65,Surabaya
+1400,4,2,210,150,Surabaya
+1400,6,3,120,240,Surabaya
+1400,3,2,120,120,Surabaya
+1400,4,2,100,200,Surabaya
+1400,2,2,72,72,"Kenjeran, Surabaya"
+1400,2,2,72,120,"Kenjeran, Surabaya"
+1400,3,3,117,250,"Dukuh Pakis, Surabaya"
+1400,5,2,120,120,"Wiyung, Surabaya"
+1400,3,2,72,140,Surabaya
+1400,3,2,120,54,Surabaya
+1400,3,2,96,56,"Mulyorejo, Surabaya"
+1400,3,2,70,70,"Sukolilo, Surabaya"
+1400,4,3,90,130,"Rungkut, Surabaya"
+1400,6,3,162,180,Surabaya
+1400,4,3,132,200,Surabaya
+1400,3,2,91,120,"Rungkut, Surabaya"
+1400,3,3,83,110,Surabaya
+1400,5,3,141,225,Surabaya
+1400,3,3,80,160,"Jambangan, Surabaya"
+1400,3,2,108,108,"Pakal, Surabaya"
+1400,2,1,121,100,"Tambaksari, Surabaya"
+1400,3,2,81,82,Surabaya
+1400,4,2,80,140,"Wiyung, Surabaya"
+1400,3,2,102,102,Surabaya
+1400,3,1,100,128,"Wonocolo, Surabaya"
+1400,2,2,198,120,Surabaya
+1400,3,2,100,75,"Rungkut, Surabaya"
+1400,3,2,56,95,"Tandes, Surabaya"
+1400,2,1,96,52,"Sambikerep, Surabaya"
+1400,4,2,110,110,Surabaya
+1400,2,2,120,100,"Wiyung, Surabaya"
+1400,3,3,105,65,Surabaya
+1400,2,1,96,75,"Sambikerep, Surabaya"
+1400,2,2,112,91,"Sambikerep, Surabaya"
+1400,3,2,90,150,"Wiyung, Surabaya"
+1400,2,1,105,63,Surabaya
+1400,3,3,98,160,Surabaya
+1400,2,1,119,80,Surabaya
+1400,3,3,165,148,"Rungkut, Surabaya"
+1400,3,2,57,82,"Rungkut, Surabaya"
+1400,3,1,120,120,"Kenjeran, Surabaya"
+1400,3,3,100,150,"Rungkut, Surabaya"
+1400,3,2,72,100,"Kenjeran, Surabaya"
+1400,2,1,108,200,Surabaya
+1400,2,2,72,100,Surabaya
+1400,3,3,75,90,Surabaya
+1400,3,2,70,70,"Rungkut, Surabaya"
+1400,4,3,140,120,"Wiyung, Surabaya"
+1400,4,3,135,72,Surabaya
+1400,3,2,102,120,"Wonocolo, Surabaya"
+1400,3,2,122,122,"Rungkut, Surabaya"
+1400,4,2,112,115,"Wiyung, Surabaya"
+1400,1,1,236,200,Surabaya
+1400,4,2,90,150,"Wiyung, Surabaya"
+1400,3,2,135,100,Surabaya
+1400,4,3,88,150,"Jambangan, Surabaya"
+1400,4,3,153,70,Surabaya
+1400,3,2,108,100,Surabaya
+1400,3,2,135,135,"Wiyung, Surabaya"
+1400,3,2,135,72,Surabaya
+1400,3,1,120,85,Surabaya
+1400,3,2,135,72,"Pakal, Surabaya"
+1400,4,3,184,184,Surabaya
+1400,4,3,162,162,Surabaya
+1400,3,2,128,179,"Rungkut, Surabaya"
+1400,3,3,72,110,Surabaya
+1410,1,1,136,180,"Tambaksari, Surabaya"
+1420,4,2,128,128,Surabaya
+1420,3,2,75,85,"Mulyorejo, Surabaya"
+1420,3,2,135,100,"Wiyung, Surabaya"
+1420,4,3,135,100,"Wiyung, Surabaya"
+1420,3,2,67,110,Surabaya
+1420,4,3,68,110,Surabaya
+1420,3,3,75,85,"Mulyorejo, Surabaya"
+1420,3,2,72,140,"Rungkut, Surabaya"
+1420,3,3,75,85,"Tambaksari, Surabaya"
+1420,3,2,60,72,"Sukolilo, Surabaya"
+1420,3,2,67,110,"Sukolilo, Surabaya"
+1420,3,1,128,140,"Rungkut, Surabaya"
+1420,3,2,75,85,"Tambaksari, Surabaya"
+1420,3,1,128,90,"Rungkut, Surabaya"
+1430,3,3,75,85,"Mulyorejo, Surabaya"
+1430,1,1,120,120,"Mulyorejo, Surabaya"
+1430,3,2,67,110,Surabaya
+1430,3,2,67,110,"Sukolilo, Surabaya"
+1430,3,3,75,85,Surabaya
+1440,3,2,150,110,"Waru, Sidoarjo"
+1440,4,2,102,150,Surabaya
+1440,1,1,120,100,"Sukolilo, Surabaya"
+1440,3,2,150,120,"Waru, Sidoarjo"
+1440,3,3,67,110,"Rungkut, Surabaya"
+1440,3,2,100,110,Surabaya
+1450,4,2,135,100,"Wiyung, Surabaya"
+1450,2,3,48,92,"Rungkut, Surabaya"
+1450,4,2,117,168,Surabaya
+1450,4,3,150,220,"Rungkut, Surabaya"
+1450,3,3,72,150,"Kenjeran, Surabaya"
+1450,3,3,78,80,Surabaya
+1450,3,2,90,120,"Rungkut, Surabaya"
+1450,2,1,119,85,"Sukolilo, Surabaya"
+1450,3,2,78,125,"Wonocolo, Surabaya"
+1450,3,2,109,100,Surabaya
+1450,4,3,120,140,"Rungkut, Surabaya"
+1450,2,4,201,150,Surabaya
+1450,4,2,200,170,"Rungkut, Surabaya"
+1450,4,3,120,200,"Rungkut, Surabaya"
+1450,3,2,108,100,Surabaya
+1450,3,2,75,150,"Rungkut, Surabaya"
+1450,4,3,73,103,"Kenjeran, Surabaya"
+1450,3,2,120,150,"Mulyorejo, Surabaya"
+1450,3,2,157,148,Surabaya
+1450,2,1,120,90,Surabaya
+1450,4,3,73,103,"Mulyorejo, Surabaya"
+1450,3,3,79,112,Surabaya
+1450,3,2,75,103,"Rungkut, Surabaya"
+1450,3,3,78,120,Surabaya
+1450,3,2,62,80,Surabaya
+1450,3,2,60,73,Surabaya
+1450,4,3,150,120,Surabaya
+1450,5,2,135,171,Surabaya
+1450,5,2,100,150,Surabaya
+1450,3,2,61,105,Surabaya
+1450,3,2,90,130,Surabaya
+1450,3,2,57,80,"Rungkut, Surabaya"
+1450,3,2,120,120,"Mulyorejo, Surabaya"
+1450,2,1,120,100,"Wiyung, Surabaya"
+1450,3,2,72,75,"Waru, Sidoarjo"
+1450,3,3,70,79,"Sukolilo, Surabaya"
+1450,3,2,100,150,Surabaya
+1450,2,1,160,160,Surabaya
+1450,3,2,75,110,Surabaya
+1450,3,2,102,95,"Wiyung, Surabaya"
+1450,2,2,95,65,"Rungkut, Surabaya"
+1450,2,2,100,70,"Tenggilis Mejoyo, Surabaya"
+1450,3,2,150,150,"Rungkut, Surabaya"
+1450,2,1,119,100,"Sukolilo, Surabaya"
+1450,4,2,102,150,"Kenjeran, Surabaya"
+1450,2,2,92,120,Surabaya
+1450,3,2,100,75,"Rungkut, Surabaya"
+1450,4,3,72,105,"Kenjeran, Surabaya"
+1450,4,3,150,220,Surabaya
+1450,4,3,150,165,Surabaya
+1450,3,3,78,135,Surabaya
+1450,1,1,150,90,Surabaya
+1450,4,2,102,150,Surabaya
+1450,3,2,100,165,"Tambaksari, Surabaya"
+1450,3,2,60,72,"Sukolilo, Surabaya"
+1450,4,3,75,150,"Sukolilo, Surabaya"
+1450,5,4,100,200,"Gayungan, Surabaya"
+1450,3,2,69,85,"Rungkut, Surabaya"
+1450,4,3,72,103,"Tambaksari, Surabaya"
+1450,5,2,180,135,"Rungkut, Surabaya"
+1450,4,2,200,200,"Tenggilis Mejoyo, Surabaya"
+1450,3,2,90,72,"Mulyorejo, Surabaya"
+1450,2,2,60,70,Surabaya
+1450,3,3,72,130,"Kenjeran, Surabaya"
+1450,4,2,200,170,Surabaya
+1450,3,2,180,120,"Rungkut, Surabaya"
+1450,3,2,102,90,Surabaya
+1450,3,2,81,82,Surabaya
+1450,3,3,122,122,Surabaya
+1450,5,4,153,153,Surabaya
+1450,4,2,105,135,Sidoarjo
+1450,3,2,100,150,"Rungkut, Surabaya"
+1450,3,2,126,90,Surabaya
+1450,3,2,150,150,Surabaya
+1450,6,4,170,230,"Rungkut, Surabaya"
+1450,1,1,135,120,"Sukolilo, Surabaya"
+1460,5,4,120,200,Surabaya
+1460,3,2,75,105,"Rungkut, Surabaya"
+1470,4,3,65,110,Surabaya
+1470,3,3,100,115,Surabaya
+1470,3,2,75,110,Surabaya
+1470,3,2,128,174,"Rungkut, Surabaya"
+1470,2,1,150,225,"Rungkut, Surabaya"
+1470,3,3,75,105,Surabaya
+1470,3,2,56,85,Surabaya
+1470,3,3,75,105,"Tenggilis Mejoyo, Surabaya"
+1470,3,2,68,110,Surabaya
+1470,3,2,56,85,"Gayungan, Surabaya"
+1470,3,2,112,105,Surabaya
+1470,3,2,158,158,Surabaya
+1470,3,3,65,110,"Rungkut, Surabaya"
+1470,3,3,62,110,"Rungkut, Surabaya"
+1470,3,3,75,105,"Rungkut, Surabaya"
+1470,4,4,75,105,"Rungkut, Surabaya"
+1470,4,4,75,105,Surabaya
+1480,3,3,57,100,"Rungkut, Surabaya"
+1480,4,2,189,160,"Waru, Sidoarjo"
+1480,4,4,91,170,"Rungkut, Surabaya"
+1480,4,3,162,162,Surabaya
+1480,1,1,189,99,"Rungkut, Surabaya"
+1490,3,2,90,120,"Rungkut, Surabaya"
+1490,3,2,78,82,"Rungkut, Surabaya"
+1490,4,3,120,180,"Rungkut, Surabaya"
+1490,2,1,135,135,Sidoarjo
+1490,3,2,102,160,"Mulyorejo, Surabaya"
+1490,3,3,102,160,"Tambaksari, Surabaya"
+1490,3,1,98,98,Surabaya
+1490,4,3,112,175,"Wiyung, Surabaya"
+1490,3,2,139,100,"Wiyung, Surabaya"
+1500,3,3,70,115,Surabaya
+1500,3,3,115,90,"Kenjeran, Surabaya"
+1500,4,2,207,207,Sidoarjo
+1500,4,4,192,190,Surabaya
+1500,4,3,145,200,"Kenjeran, Surabaya"
+1500,5,2,35,171,"Tandes, Surabaya"
+1500,4,2,162,225,Surabaya
+1500,4,2,157,157,"Mulyorejo, Surabaya"
+1500,3,2,84,100,"Rungkut, Surabaya"
+1500,4,3,94,160,"Tenggilis Mejoyo, Surabaya"
+1500,3,3,78,78,Surabaya
+1500,6,2,220,250,"Kenjeran, Surabaya"
+1500,3,2,96,106,Surabaya
+1500,3,3,180,150,"Kenjeran, Surabaya"
+1500,4,2,120,100,Sidoarjo
+1500,3,2,165,180,"Benowo, Surabaya"
+1500,3,2,128,160,"Wiyung, Surabaya"
+1500,4,2,199,100,"Wonocolo, Surabaya"
+1500,3,2,162,90,Surabaya
+1500,3,3,136,136,Surabaya
+1500,2,2,150,90,"Rungkut, Surabaya"
+1500,3,3,119,130,"Sukolilo, Surabaya"
+1500,4,3,122,250,Surabaya
+1500,2,1,217,110,"Waru, Sidoarjo"
+1500,3,2,104,100,"Rungkut, Surabaya"
+1500,2,1,160,112,"Rungkut, Surabaya"
+1500,3,2,135,135,"Wiyung, Surabaya"
+1500,4,2,120,120,"Rungkut, Surabaya"
+1500,5,2,96,96,Surabaya
+1500,3,2,128,154,Surabaya
+1500,2,1,158,72,Surabaya
+1500,4,3,75,140,"Rungkut, Surabaya"
+1500,3,2,67,110,Surabaya
+1500,3,2,72,162,Surabaya
+1500,2,2,72,73,"Pakal, Surabaya"
+1500,3,3,100,115,"Waru, Sidoarjo"
+1500,3,2,91,120,"Rungkut, Surabaya"
+1500,3,2,72,100,Surabaya
+1500,6,1,83,140,"Tambaksari, Surabaya"
+1500,3,2,137,170,"Wonocolo, Surabaya"
+1500,3,3,70,130,Surabaya
+1500,3,1,140,140,Surabaya
+1500,4,2,135,135,"Rungkut, Surabaya"
+1500,4,3,72,144,Surabaya
+1500,3,2,77,105,Surabaya
+1500,3,3,136,135,Surabaya
+1500,2,2,90,76,"Pakal, Surabaya"
+1500,3,2,207,170,Surabaya
+1500,2,2,120,120,Surabaya
+1500,5,3,66,264,Surabaya
+1500,3,3,70,115,"Rungkut, Surabaya"
+1500,3,3,100,115,"Rungkut, Surabaya"
+1500,4,2,120,160,"Kenjeran, Surabaya"
+1500,3,3,70,118,"Rungkut, Surabaya"
+1500,3,2,96,150,Surabaya
+1500,3,2,60,100,Surabaya
+1500,3,2,127,100,"Benowo, Surabaya"
+1500,4,3,67,110,"Sukolilo, Surabaya"
+1500,3,2,180,100,Surabaya
+1500,3,2,135,100,"Wiyung, Surabaya"
+1500,4,2,96,192,"Kenjeran, Surabaya"
+1500,3,1,223,170,Surabaya
+1500,3,1,128,144,"Wiyung, Surabaya"
+1500,4,2,98,100,"Wiyung, Surabaya"
+1500,3,3,75,83,"Sukolilo, Surabaya"
+1500,3,1,91,80,Surabaya
+1500,7,3,102,226,"Kenjeran, Surabaya"
+1500,3,1,102,90,"Kenjeran, Surabaya"
+1500,3,2,98,140,"Sambikerep, Surabaya"
+1500,2,2,72,80,Surabaya
+1500,2,1,105,90,Surabaya
+1500,5,3,157,158,"Wiyung, Surabaya"
+1500,3,2,200,136,Surabaya
+1500,4,2,120,160,Surabaya
+1500,3,1,200,130,"Rungkut, Surabaya"
+1500,2,2,72,70,"Tandes, Surabaya"
+1500,2,2,72,70,Surabaya
+1500,4,4,120,200,Surabaya
+1500,4,3,72,103,Surabaya
+1500,3,2,185,185,Surabaya
+1500,3,2,132,120,Surabaya
+1500,2,1,112,160,"Rungkut, Surabaya"
+1500,3,1,123,98,Surabaya
+1500,3,1,126,90,Surabaya
+1500,3,3,78,110,"Mulyorejo, Surabaya"
+1500,3,2,140,210,"Kenjeran, Surabaya"
+1500,7,3,217,216,"Wiyung, Surabaya"
+1500,3,4,100,100,"Tambaksari, Surabaya"
+1500,4,2,120,160,"Tambaksari, Surabaya"
+1500,3,2,108,108,Surabaya
+1500,1,1,122,250,"Kenjeran, Surabaya"
+1500,3,3,78,150,Surabaya
+1500,3,2,50,50,"Kenjeran, Surabaya"
+1500,3,2,75,110,"Rungkut, Surabaya"
+1500,6,2,67,85,"Rungkut, Surabaya"
+1500,3,2,205,130,Surabaya
+1500,4,3,128,100,Surabaya
+1500,3,2,72,98,"Wiyung, Surabaya"
+1500,3,2,72,121,"Rungkut, Surabaya"
+1500,4,1,159,135,Surabaya
+1500,4,3,180,160,"Tambaksari, Surabaya"
+1500,2,2,135,95,"Jambangan, Surabaya"
+1500,2,2,90,74,Surabaya
+1500,3,3,75,106,Surabaya
+1500,3,2,105,82,"Rungkut, Surabaya"
+1500,4,2,200,170,Surabaya
+1500,3,2,115,109,Surabaya
+1500,2,2,90,90,"Pakal, Surabaya"
+1500,3,1,135,110,"Wiyung, Surabaya"
+1500,3,2,140,150,Sidoarjo
+1500,2,2,122,122,"Rungkut, Surabaya"
+1500,2,1,120,100,Surabaya
+1500,5,2,135,135,"Tambaksari, Surabaya"
+1500,4,3,93,160,Surabaya
+1500,4,4,90,120,Surabaya
+1500,1,1,96,85,Surabaya
+1500,4,2,88,104,Surabaya
+1500,3,2,120,77,"Rungkut, Surabaya"
+1500,4,3,135,100,"Wiyung, Surabaya"
+1500,4,2,135,100,"Wiyung, Surabaya"
+1500,3,2,135,234,"Rungkut, Surabaya"
+1500,3,2,109,100,"Jambangan, Surabaya"
+1500,5,2,160,230,"Wiyung, Surabaya"
+1500,4,2,135,135,"Wiyung, Surabaya"
+1500,2,2,140,135,"Wiyung, Surabaya"
+1500,4,2,96,144,"Kenjeran, Surabaya"
+1500,3,2,121,110,Surabaya
+1500,2,1,122,122,Surabaya
+1500,5,2,220,100,"Tambaksari, Surabaya"
+1500,4,2,220,175,"Tambaksari, Surabaya"
+1500,2,1,135,135,Surabaya
+1500,2,1,105,80,"Rungkut, Surabaya"
+1500,5,3,150,127,Surabaya
+1500,3,3,144,167,Sidoarjo
+1500,2,2,90,73,Surabaya
+1500,3,2,90,180,Surabaya
+1500,2,1,90,72,"Tandes, Surabaya"
+1500,3,2,120,136,"Wiyung, Surabaya"
+1500,2,1,160,112,Surabaya
+1500,3,2,138,108,"Jambangan, Surabaya"
+1500,3,2,102,120,"Wonocolo, Surabaya"
+1500,3,2,96,110,Surabaya
+1500,3,2,90,90,Surabaya
+1500,4,3,110,110,Surabaya
+1500,3,3,82,120,"Tenggilis Mejoyo, Surabaya"
+1500,3,3,99,150,"Tenggilis Mejoyo, Surabaya"
+1500,2,1,200,100,Surabaya
+1500,2,2,72,69,Surabaya
+1500,4,2,117,195,"Wiyung, Surabaya"
+1500,3,1,135,72,"Rungkut, Surabaya"
+1500,3,2,75,100,"Rungkut, Surabaya"
+1500,3,3,100,120,"Rungkut, Surabaya"
+1500,4,3,180,150,"Tambaksari, Surabaya"
+1500,4,3,74,140,"Rungkut, Surabaya"
+1500,3,3,75,83,"Wiyung, Surabaya"
+1500,3,3,90,120,"Rungkut, Surabaya"
+1500,2,2,90,60,Surabaya
+1500,2,1,208,90,"Rungkut, Surabaya"
+1500,3,3,77,140,"Rungkut, Surabaya"
+1500,4,2,96,176,"Rungkut, Surabaya"
+1500,4,2,136,185,"Gayungan, Surabaya"
+1500,3,3,90,125,Surabaya
+1500,3,2,120,100,"Kenjeran, Surabaya"
+1500,4,3,95,130,"Tenggilis Mejoyo, Surabaya"
+1500,3,3,120,100,"Tambaksari, Surabaya"
+1500,3,3,90,125,"Sukolilo, Surabaya"
+1500,4,1,120,200,Surabaya
+1500,3,2,150,150,Surabaya
+1500,3,3,119,200,Surabaya
+1500,3,2,122,250,"Kenjeran, Surabaya"
+1500,3,2,120,120,"Sukolilo, Surabaya"
+1500,4,4,105,170,Surabaya
+1500,5,2,220,220,"Tambaksari, Surabaya"
+1500,5,2,170,220,Surabaya
+1500,2,2,90,120,"Wiyung, Surabaya"
+1500,4,2,126,200,Surabaya
+1500,2,2,90,132,Surabaya
+1500,3,2,144,103,Surabaya
+1500,5,3,112,200,Surabaya
+1500,2,2,120,90,Surabaya
+1500,5,4,140,200,"Kenjeran, Surabaya"
+1500,4,3,100,110,"Rungkut, Surabaya"
+1500,3,1,109,65,Surabaya
+1500,3,2,96,96,Surabaya
+1500,4,3,144,200,"Rungkut, Surabaya"
+1500,3,1,120,120,Surabaya
+1500,3,2,195,201,"Sukolilo, Surabaya"
+1500,4,3,180,180,"Benowo, Surabaya"
+1500,4,2,96,96,"Tambaksari, Surabaya"
+1500,3,3,128,128,"Wiyung, Surabaya"
+1500,4,3,153,100,"Rungkut, Surabaya"
+1500,3,3,180,100,"Waru, Sidoarjo"
+1500,3,3,105,170,"Benowo, Surabaya"
+1500,3,3,72,102,"Wiyung, Surabaya"
+1510,6,2,67,85,"Rungkut, Surabaya"
+1510,3,2,50,61,"Tenggilis Mejoyo, Surabaya"
+1520,4,2,144,160,Surabaya
+1520,3,3,91,120,Sidoarjo
+1520,3,2,91,72,"Mulyorejo, Surabaya"
+1520,3,3,80,160,"Rungkut, Surabaya"
+1520,3,2,104,125,"Rungkut, Surabaya"
+1520,3,2,75,100,Surabaya
+1530,1,1,193,120,"Gayungan, Surabaya"
+1540,2,2,60,77,Surabaya
+1540,2,1,205,180,Surabaya
+1550,3,2,162,135,"Sambikerep, Surabaya"
+1550,3,3,72,150,"Kenjeran, Surabaya"
+1550,3,3,108,200,Surabaya
+1550,3,3,100,155,"Rungkut, Surabaya"
+1550,3,2,126,68,"Jambangan, Surabaya"
+1550,2,1,72,80,Surabaya
+1550,3,3,72,130,"Mulyorejo, Surabaya"
+1550,3,3,100,120,"Tambaksari, Surabaya"
+1550,3,3,63,105,Surabaya
+1550,4,3,225,235,Surabaya
+1550,3,2,128,106,"Mulyorejo, Surabaya"
+1550,3,2,112,100,Surabaya
+1550,3,2,62,80,"Kenjeran, Surabaya"
+1550,3,2,60,64,"Sambikerep, Surabaya"
+1550,3,2,60,73,Surabaya
+1550,3,2,105,200,Surabaya
+1550,3,2,180,250,"Rungkut, Surabaya"
+1550,3,2,105,90,Surabaya
+1550,3,2,75,110,Surabaya
+1550,3,2,75,100,Surabaya
+1550,3,2,105,120,Surabaya
+1550,4,4,148,162,"Tambaksari, Surabaya"
+1550,3,3,60,100,"Tenggilis Mejoyo, Surabaya"
+1550,3,3,72,130,"Kenjeran, Surabaya"
+1550,4,3,150,220,Surabaya
+1550,3,3,75,200,Surabaya
+1550,3,2,102,90,"Wiyung, Surabaya"
+1550,3,3,86,120,Surabaya
+1550,3,3,100,120,"Rungkut, Surabaya"
+1550,3,3,72,150,"Mulyorejo, Surabaya"
+1550,4,3,175,120,Surabaya
+1550,2,1,96,75,Surabaya
+1550,4,4,86,120,"Tenggilis Mejoyo, Surabaya"
+1550,3,2,200,120,"Rungkut, Surabaya"
+1550,2,1,126,100,Surabaya
+1550,3,1,86,120,"Wonocolo, Surabaya"
+1550,3,2,60,72,Surabaya
+1550,3,3,72,130,Surabaya
+1550,3,3,65,115,Surabaya
+1550,5,3,189,200,Surabaya
+1550,5,3,100,180,Surabaya
+1550,5,2,184,184,Surabaya
+1550,3,2,79,106,Surabaya
+1550,3,2,102,130,"Wiyung, Surabaya"
+1550,3,2,105,105,Surabaya
+1550,3,2,155,150,Surabaya
+1550,3,2,188,201,"Rungkut, Surabaya"
+1550,3,2,90,110,"Kenjeran, Surabaya"
+1550,5,2,112,200,"Rungkut, Surabaya"
+1550,3,2,90,150,"Wiyung, Surabaya"
+1550,3,2,105,150,Surabaya
+1550,2,2,122,122,Surabaya
+1550,3,2,77,86,Surabaya
+1560,2,2,152,140,Surabaya
+1570,4,4,100,180,"Rungkut, Surabaya"
+1570,4,3,73,103,"Tambaksari, Surabaya"
+1570,4,4,100,120,Surabaya
+1570,4,3,73,103,"Kenjeran, Surabaya"
+1570,4,4,100,120,"Rungkut, Surabaya"
+1570,3,3,75,115,Surabaya
+1570,4,3,72,103,"Tambaksari, Surabaya"
+1570,3,2,60,74,"Wonocolo, Surabaya"
+1570,3,3,100,120,"Rungkut, Surabaya"
+1570,3,3,75,120,Surabaya
+1570,3,3,72,85,Surabaya
+1570,3,2,105,70,"Kenjeran, Surabaya"
+1580,3,3,90,90,"Rungkut, Surabaya"
+1580,3,1,135,120,"Wiyung, Surabaya"
+1580,4,3,160,140,"Tambaksari, Surabaya"
+1580,3,3,90,100,"Rungkut, Surabaya"
+1580,3,3,75,115,Surabaya
+1580,1,1,120,100,"Lakarsantri, Surabaya"
+1580,2,1,176,176,Surabaya
+1580,3,3,90,115,Surabaya
+1580,3,3,90,90,Surabaya
+1580,3,3,90,120,"Rungkut, Surabaya"
+1590,4,3,120,180,Surabaya
+1590,4,3,112,190,Surabaya
+1590,4,3,100,110,"Rungkut, Surabaya"
+1590,4,3,150,250,"Waru, Sidoarjo"
+1590,3,2,150,120,"Waru, Sidoarjo"
+1590,2,1,213,50,"Waru, Sidoarjo"
+1590,2,1,96,75,"Sambikerep, Surabaya"
+1590,3,3,144,105,"Wiyung, Surabaya"
+1600,3,3,75,135,Surabaya
+1600,3,2,120,160,"Tambaksari, Surabaya"
+1600,3,1,100,175,Surabaya
+1600,4,1,92,160,Surabaya
+1600,3,2,171,135,"Sukolilo, Surabaya"
+1600,3,4,168,252,Surabaya
+1600,4,3,108,160,Surabaya
+1600,3,2,136,150,"Tambaksari, Surabaya"
+1600,4,4,100,120,"Kenjeran, Surabaya"
+1600,3,3,100,120,"Kenjeran, Surabaya"
+1600,3,2,130,80,Surabaya
+1600,3,3,75,140,"Rungkut, Surabaya"
+1600,3,3,75,150,Surabaya
+1600,3,3,90,150,Surabaya
+1600,4,3,75,150,Surabaya
+1600,3,2,120,114,"Mulyorejo, Surabaya"
+1600,3,2,120,140,Surabaya
+1600,3,3,90,160,"Rungkut, Surabaya"
+1600,4,2,49,198,"Sukolilo, Surabaya"
+1600,3,2,60,79,"Benowo, Surabaya"
+1600,3,4,75,120,Surabaya
+1600,3,2,105,190,Surabaya
+1600,3,2,90,100,"Tandes, Surabaya"
+1600,3,2,77,77,Surabaya
+1600,3,4,84,84,Surabaya
+1600,4,2,92,160,Surabaya
+1600,5,3,120,240,"Mulyorejo, Surabaya"
+1600,3,3,100,120,Surabaya
+1600,4,3,74,129,Surabaya
+1600,3,3,66,135,"Wiyung, Surabaya"
+1600,3,3,114,130,"Rungkut, Surabaya"
+1600,3,2,135,135,"Mulyorejo, Surabaya"
+1600,3,3,72,125,Surabaya
+1600,3,3,75,120,Surabaya
+1600,3,3,136,136,Surabaya
+1600,2,2,90,72,Surabaya
+1600,3,2,120,180,Surabaya
+1600,2,1,144,100,"Sambikerep, Surabaya"
+1600,3,1,135,95,Surabaya
+1600,3,2,108,216,Surabaya
+1600,5,2,135,220,Surabaya
+1600,3,2,135,110,Surabaya
+1600,3,3,90,135,Surabaya
+1600,5,2,120,135,"Kenjeran, Surabaya"
+1600,3,2,200,120,"Rungkut, Surabaya"
+1600,4,3,74,129,"Wonocolo, Surabaya"
+1600,3,2,120,140,"Mulyorejo, Surabaya"
+1600,4,3,90,180,"Kenjeran, Surabaya"
+1600,3,2,160,160,Surabaya
+1600,4,2,96,150,"Tambaksari, Surabaya"
+1600,4,3,82,110,Surabaya
+1600,4,3,99,125,"Rungkut, Surabaya"
+1600,3,2,90,120,Surabaya
+1600,3,1,78,150,Surabaya
+1600,4,4,102,200,"Wonocolo, Surabaya"
+1600,2,1,135,70,Surabaya
+1600,3,4,108,105,Surabaya
+1600,3,3,72,150,"Kenjeran, Surabaya"
+1600,4,3,180,120,Surabaya
+1600,3,2,156,156,"Kenjeran, Surabaya"
+1600,3,3,100,120,"Tambaksari, Surabaya"
+1600,7,3,200,225,"Rungkut, Surabaya"
+1600,3,2,67,110,"Sukolilo, Surabaya"
+1600,3,3,112,150,"Tambaksari, Surabaya"
+1600,2,2,119,90,"Sukolilo, Surabaya"
+1600,3,2,108,70,Surabaya
+1600,3,2,72,100,"Pakal, Surabaya"
+1600,3,2,75,150,Surabaya
+1600,3,3,119,85,Surabaya
+1600,3,2,144,100,"Wiyung, Surabaya"
+1600,3,2,75,73,Surabaya
+1600,3,1,78,130,"Tandes, Surabaya"
+1600,3,3,112,150,"Kenjeran, Surabaya"
+1600,3,3,94,150,"Pakal, Surabaya"
+1600,3,3,96,80,Surabaya
+1600,3,3,176,206,Sidoarjo
+1600,3,3,100,115,"Rungkut, Surabaya"
+1600,4,2,157,157,"Waru, Sidoarjo"
+1600,3,2,68,110,Surabaya
+1600,3,3,100,150,"Rungkut, Surabaya"
+1600,3,2,200,100,Surabaya
+1600,3,3,90,120,"Tambaksari, Surabaya"
+1600,4,4,72,125,Surabaya
+1600,2,1,200,100,Surabaya
+1600,3,2,97,97,"Tambaksari, Surabaya"
+1600,3,1,162,108,Surabaya
+1600,3,2,160,160,"Tambaksari, Surabaya"
+1600,3,2,75,100,"Rungkut, Surabaya"
+1600,4,4,67,165,"Mulyorejo, Surabaya"
+1600,2,4,100,200,"Rungkut, Surabaya"
+1600,6,3,150,150,Surabaya
+1600,3,2,120,114,Surabaya
+1600,3,2,105,15,"Wiyung, Surabaya"
+1600,3,3,108,120,Surabaya
+1600,4,3,160,250,Surabaya
+1600,4,4,75,120,Surabaya
+1600,3,2,105,100,"Wonocolo, Surabaya"
+1600,3,2,108,108,Surabaya
+1600,3,2,135,210,"Tenggilis Mejoyo, Surabaya"
+1600,2,1,135,100,"Wiyung, Surabaya"
+1600,4,2,135,117,Surabaya
+1600,3,2,151,200,"Wiyung, Surabaya"
+1600,3,3,90,130,Surabaya
+1600,3,2,200,200,"Tambaksari, Surabaya"
+1600,3,3,87,120,"Rungkut, Surabaya"
+1600,3,3,100,155,"Rungkut, Surabaya"
+1600,3,4,75,120,"Mulyorejo, Surabaya"
+1600,5,3,160,148,"Mulyorejo, Surabaya"
+1600,4,3,104,125,"Gayungan, Surabaya"
+1600,3,2,135,135,Surabaya
+1600,3,3,114,130,Surabaya
+1600,5,4,142,180,Surabaya
+1600,3,1,129,100,Surabaya
+1600,3,2,125,80,"Sambikerep, Surabaya"
+1600,3,3,120,200,Surabaya
+1600,4,3,180,207,"Wiyung, Surabaya"
+1600,4,3,201,190,"Rungkut, Surabaya"
+1600,3,2,144,100,Surabaya
+1600,2,2,119,77,Surabaya
+1600,3,3,75,90,"Rungkut, Surabaya"
+1600,2,2,119,119,Surabaya
+1600,2,2,85,150,Surabaya
+1600,3,3,75,135,"Dukuh Pakis, Surabaya"
+1600,3,2,180,160,"Rungkut, Surabaya"
+1600,3,2,200,135,Surabaya
+1600,3,2,90,170,"Mulyorejo, Surabaya"
+1600,4,2,200,150,"Kenjeran, Surabaya"
+1600,3,3,160,155,Sidoarjo
+1600,5,3,192,165,"Tenggilis Mejoyo, Surabaya"
+1600,3,1,220,150,Surabaya
+1600,4,3,72,129,"Wonocolo, Surabaya"
+1600,3,2,72,80,"Lakarsantri, Surabaya"
+1600,6,3,136,272,"Wonocolo, Surabaya"
+1600,4,4,68,165,Surabaya
+1600,3,3,95,150,"Pakal, Surabaya"
+1600,2,1,105,70,"Rungkut, Surabaya"
+1600,4,3,83,110,Surabaya
+1600,3,2,150,150,Surabaya
+1600,3,2,200,150,Surabaya
+1600,3,2,140,140,Sidoarjo
+1600,3,3,66,135,Surabaya
+1600,3,2,78,200,"Mulyorejo, Surabaya"
+1600,3,3,70,115,Surabaya
+1600,4,3,96,180,Surabaya
+1600,4,2,160,230,Surabaya
+1600,3,3,96,150,"Rungkut, Surabaya"
+1600,3,2,128,190,Surabaya
+1600,2,1,120,80,"Rungkut, Surabaya"
+1600,3,3,81,120,Surabaya
+1600,3,2,90,150,"Wiyung, Surabaya"
+1600,4,2,96,176,"Rungkut, Surabaya"
+1600,3,2,104,120,"Rungkut, Surabaya"
+1600,4,3,140,200,Surabaya
+1600,2,1,200,100,"Rungkut, Surabaya"
+1600,3,2,98,140,"Dukuh Pakis, Surabaya"
+1600,4,2,200,130,"Rungkut, Surabaya"
+1600,6,2,160,240,"Rungkut, Surabaya"
+1600,2,1,119,125,"Kenjeran, Surabaya"
+1600,6,3,135,120,Surabaya
+1600,4,3,114,150,Surabaya
+1600,3,3,72,110,Surabaya
+1600,4,2,156,120,"Kenjeran, Surabaya"
+1600,2,2,120,114,"Mulyorejo, Surabaya"
+1600,3,2,72,72,"Lakarsantri, Surabaya"
+1600,3,3,94,153,Surabaya
+1600,4,3,120,114,Surabaya
+1600,3,3,75,130,Surabaya
+1600,3,3,120,140,"Lakarsantri, Surabaya"
+1600,3,2,160,122,Surabaya
+1600,4,3,112,190,"Wiyung, Surabaya"
+1600,2,2,119,119,"Sukolilo, Surabaya"
+1600,3,3,72,125,"Rungkut, Surabaya"
+1600,3,2,200,150,"Rungkut, Surabaya"
+1600,3,2,180,150,"Rungkut, Surabaya"
+1600,2,1,150,180,Surabaya
+1600,2,2,119,125,"Kenjeran, Surabaya"
+1600,5,2,180,162,Surabaya
+1600,3,2,117,150,Surabaya
+1600,2,1,198,60,"Rungkut, Surabaya"
+1600,4,4,90,120,"Kenjeran, Surabaya"
+1600,3,3,72,125,"Wonocolo, Surabaya"
+1600,3,3,100,138,"Rungkut, Surabaya"
+1600,3,2,72,98,"Wiyung, Surabaya"
+1600,6,3,171,171,"Mulyorejo, Surabaya"
+1600,4,1,135,180,"Rungkut, Surabaya"
+1600,4,3,200,140,Surabaya
+1600,2,2,135,85,"Rungkut, Surabaya"
+1600,4,2,120,140,"Mulyorejo, Surabaya"
+1600,3,3,112,150,Surabaya
+1600,2,1,119,100,Surabaya
+1600,4,3,75,140,Surabaya
+1600,4,4,75,90,"Rungkut, Surabaya"
+1600,3,3,184,184,"Benowo, Surabaya"
+1600,4,2,163,163,"Mulyorejo, Surabaya"
+1600,3,4,75,115,Surabaya
+1610,5,1,72,137,"Benowo, Surabaya"
+1620,4,3,105,140,"Rungkut, Surabaya"
+1620,3,2,120,88,Surabaya
+1620,3,3,84,125,Surabaya
+1620,3,3,80,120,Surabaya
+1620,4,3,180,150,Surabaya
+1620,3,4,75,115,Surabaya
+1620,3,3,84,130,Surabaya
+1630,3,2,81,69,Surabaya
+1640,3,2,140,150,"Waru, Sidoarjo"
+1640,6,1,168,140,"Rungkut, Surabaya"
+1640,5,3,198,198,"Waru, Sidoarjo"
+1640,1,1,200,180,"Rungkut, Surabaya"
+1640,2,1,153,120,"Wonocolo, Surabaya"
+1650,5,4,224,250,Surabaya
+1650,3,3,100,155,"Rungkut, Surabaya"
+1650,3,3,90,150,Surabaya
+1650,3,3,87,120,"Rungkut, Surabaya"
+1650,4,3,99,160,"Rungkut, Surabaya"
+1650,3,3,80,140,Surabaya
+1650,3,4,75,115,Surabaya
+1650,3,1,180,110,Surabaya
+1650,6,2,180,170,Surabaya
+1650,2,1,200,100,"Rungkut, Surabaya"
+1650,4,3,180,180,"Rungkut, Surabaya"
+1650,3,3,90,130,Surabaya
+1650,3,3,90,145,"Tenggilis Mejoyo, Surabaya"
+1650,3,2,176,160,Surabaya
+1650,3,3,80,104,Surabaya
+1650,3,3,84,130,Surabaya
+1650,3,3,66,135,Surabaya
+1650,4,3,105,175,Surabaya
+1650,3,2,66,135,Surabaya
+1650,2,1,140,150,Surabaya
+1650,3,4,108,140,Surabaya
+1650,4,3,108,180,Surabaya
+1650,3,2,108,189,"Kenjeran, Surabaya"
+1650,2,1,88,84,Surabaya
+1650,3,2,90,160,Surabaya
+1650,4,2,96,192,Surabaya
+1650,2,2,135,85,Surabaya
+1650,4,2,158,150,Surabaya
+1650,3,2,132,140,Surabaya
+1650,3,2,150,185,"Rungkut, Surabaya"
+1650,3,2,154,154,"Tambaksari, Surabaya"
+1650,3,2,108,125,Surabaya
+1650,3,2,60,79,"Tandes, Surabaya"
+1650,3,3,100,200,"Jambangan, Surabaya"
+1650,3,3,87,120,Surabaya
+1650,3,3,90,140,Surabaya
+1650,3,2,135,100,"Rungkut, Surabaya"
+1650,4,3,135,120,Surabaya
+1650,3,3,72,110,"Tenggilis Mejoyo, Surabaya"
+1650,3,3,80,102,"Wiyung, Surabaya"
+1650,3,1,153,140,"Wonocolo, Surabaya"
+1650,3,3,79,134,Surabaya
+1650,3,4,108,120,"Wiyung, Surabaya"
+1650,3,3,68,110,"Tenggilis Mejoyo, Surabaya"
+1650,2,2,72,96,Surabaya
+1650,3,3,69,115,Surabaya
+1650,2,3,84,130,Surabaya
+1650,4,4,90,145,Surabaya
+1650,4,2,200,112,"Tenggilis Mejoyo, Surabaya"
+1650,4,3,139,129,"Wiyung, Surabaya"
+1650,3,2,200,130,"Wiyung, Surabaya"
+1650,3,3,80,105,"Wiyung, Surabaya"
+1650,3,3,68,110,Surabaya
+1650,3,3,79,134,"Kenjeran, Surabaya"
+1650,5,3,112,159,"Wiyung, Surabaya"
+1650,5,3,128,150,"Wiyung, Surabaya"
+1650,4,4,87,120,"Rungkut, Surabaya"
+1650,3,3,91,150,"Mulyorejo, Surabaya"
+1650,3,2,135,135,"Sukolilo, Surabaya"
+1650,3,1,90,90,Surabaya
+1650,4,3,99,160,Surabaya
+1650,3,2,180,165,Surabaya
+1650,3,3,79,134,"Mulyorejo, Surabaya"
+1650,3,3,84,130,"Mulyorejo, Surabaya"
+1650,3,3,110,180,"Tambaksari, Surabaya"
+1650,3,3,90,145,"Rungkut, Surabaya"
+1650,3,2,158,158,Surabaya
+1650,4,4,90,145,"Rungkut, Surabaya"
+1650,3,3,110,190,Surabaya
+1650,3,3,84,140,Surabaya
+1650,2,1,128,192,"Lakarsantri, Surabaya"
+1650,5,4,220,240,"Rungkut, Surabaya"
+1650,4,3,105,105,Surabaya
+1650,3,2,112,112,"Mulyorejo, Surabaya"
+1650,4,3,105,120,"Rungkut, Surabaya"
+1650,2,1,88,84,"Sukolilo, Surabaya"
+1650,3,2,91,120,Surabaya
+1650,2,1,96,62,"Jambangan, Surabaya"
+1650,3,3,112,150,"Kenjeran, Surabaya"
+1650,4,3,100,165,"Tenggilis Mejoyo, Surabaya"
+1650,2,1,90,65,Surabaya
+1650,4,3,150,251,Surabaya
+1650,3,3,82,130,"Mulyorejo, Surabaya"
+1650,2,2,95,80,"Rungkut, Surabaya"
+1650,4,4,84,130,"Mulyorejo, Surabaya"
+1650,1,1,168,117,"Mulyorejo, Surabaya"
+1650,3,2,112,82,"Rungkut, Surabaya"
+1650,3,2,55,77,"Lakarsantri, Surabaya"
+1660,3,2,102,120,"Sukolilo, Surabaya"
+1670,3,2,180,150,Surabaya
+1670,3,2,72,84,"Mulyorejo, Surabaya"
+1670,3,2,72,84,Surabaya
+1670,3,3,90,130,Surabaya
+1670,3,3,82,147,"Mulyorejo, Surabaya"
+1670,3,3,90,135,Surabaya
+1670,3,3,82,147,Surabaya
+1670,3,3,87,120,Surabaya
+1670,3,2,165,121,"Mulyorejo, Surabaya"
+1670,3,3,87,120,"Rungkut, Surabaya"
+1670,3,3,165,121,Surabaya
+1670,4,2,150,120,"Tambaksari, Surabaya"
+1670,3,2,120,140,Surabaya
+1670,3,2,150,120,Surabaya
+1670,2,2,90,80,"Wiyung, Surabaya"
+1670,3,1,144,120,"Kenjeran, Surabaya"
+1680,4,3,100,110,"Rungkut, Surabaya"
+1680,4,3,100,110,Surabaya
+1680,4,3,100,140,"Sukolilo, Surabaya"
+1680,3,3,80,140,"Mulyorejo, Surabaya"
+1680,3,3,80,140,Surabaya
+1680,3,3,67,120,"Rungkut, Surabaya"
+1680,3,2,75,80,"Rungkut, Surabaya"
+1680,4,3,100,140,Surabaya
+1680,3,2,72,84,Surabaya
+1680,5,4,100,140,Surabaya
+1680,4,3,100,140,Surabaya
+1680,4,3,83,147,"Mulyorejo, Surabaya"
+1680,3,3,87,120,"Rungkut, Surabaya"
+1680,3,3,83,123,"Rungkut, Surabaya"
+1680,3,2,83,123,"Rungkut, Surabaya"
+1690,3,3,90,145,"Tenggilis Mejoyo, Surabaya"
+1690,4,4,90,145,"Tenggilis Mejoyo, Surabaya"
+1690,4,3,120,150,"Rungkut, Surabaya"
+1690,2,2,136,120,Surabaya
+1690,4,3,205,160,"Rungkut, Surabaya"
+1690,3,2,72,84,Surabaya
+1690,4,4,90,145,"Rungkut, Surabaya"
+1690,3,3,88,120,"Rungkut, Surabaya"
+1690,3,3,102,124,"Tambaksari, Surabaya"
+1690,3,3,87,120,"Rungkut, Surabaya"
+1690,3,3,90,90,"Rungkut, Surabaya"
+1690,3,3,102,124,"Mulyorejo, Surabaya"
+1690,3,2,102,120,"Sukolilo, Surabaya"
+1690,3,3,87,120,Surabaya
+1690,3,2,84,110,"Rungkut, Surabaya"
+1690,3,3,87,122,Surabaya
+1690,3,3,87,122,"Rungkut, Surabaya"
+1690,3,2,108,150,Surabaya
+1690,3,2,72,84,"Mulyorejo, Surabaya"
+1700,3,3,77,120,"Sukolilo, Surabaya"
+1700,4,2,112,150,"Rungkut, Surabaya"
+1700,3,3,80,104,Surabaya
+1700,3,3,165,165,Surabaya
+1700,4,3,82,110,"Mulyorejo, Surabaya"
+1700,4,3,85,130,"Mulyorejo, Surabaya"
+1700,4,2,178,135,Surabaya
+1700,3,3,100,140,"Rungkut, Surabaya"
+1700,4,2,80,160,"Mulyorejo, Surabaya"
+1700,5,4,108,180,"Wiyung, Surabaya"
+1700,5,3,200,230,Surabaya
+1700,3,3,205,160,"Rungkut, Surabaya"
+1700,2,2,80,104,Surabaya
+1700,4,3,198,110,"Benowo, Surabaya"
+1700,4,3,126,126,Surabaya
+1700,5,3,207,264,Surabaya
+1700,3,2,150,102,Surabaya
+1700,3,2,180,150,Surabaya
+1700,3,3,85,128,Surabaya
+1700,4,2,144,180,"Rungkut, Surabaya"
+1700,4,2,165,160,"Sukolilo, Surabaya"
+1700,4,3,120,100,"Mulyorejo, Surabaya"
+1700,4,3,120,90,"Mulyorejo, Surabaya"
+1700,2,1,180,116,"Rungkut, Surabaya"
+1700,2,2,128,100,"Sambikerep, Surabaya"
+1700,3,3,87,120,"Rungkut, Surabaya"
+1700,5,2,162,162,"Dukuh Pakis, Surabaya"
+1700,5,4,180,108,"Wiyung, Surabaya"
+1700,4,2,194,153,Surabaya
+1700,5,3,180,250,"Mulyorejo, Surabaya"
+1700,4,2,150,125,"Kenjeran, Surabaya"
+1700,4,3,136,136,"Dukuh Pakis, Surabaya"
+1700,2,2,72,102,Surabaya
+1700,3,2,84,110,Surabaya
+1700,4,4,90,150,Surabaya
+1700,4,2,160,250,Surabaya
+1700,3,3,92,125,"Rungkut, Surabaya"
+1700,4,3,119,199,"Mulyorejo, Surabaya"
+1700,3,2,100,119,"Rungkut, Surabaya"
+1700,3,3,100,130,"Rungkut, Surabaya"
+1700,3,2,150,100,Surabaya
+1700,5,3,120,170,Surabaya
+1700,3,2,72,84,Surabaya
+1700,5,2,180,140,Surabaya
+1700,4,3,94,160,"Tenggilis Mejoyo, Surabaya"
+1700,4,3,144,180,Surabaya
+1700,3,2,144,100,Surabaya
+1700,3,2,96,160,"Rungkut, Surabaya"
+1700,2,1,119,100,Surabaya
+1700,3,2,60,79,"Tandes, Surabaya"
+1700,3,2,90,150,Surabaya
+1700,2,2,136,120,Surabaya
+1700,3,1,200,70,Surabaya
+1700,4,2,120,144,Surabaya
+1700,4,2,120,144,"Wonocolo, Surabaya"
+1700,3,2,150,125,"Tambaksari, Surabaya"
+1700,3,3,90,130,Surabaya
+1700,3,3,90,160,Sidoarjo
+1700,3,2,180,220,"Rungkut, Surabaya"
+1700,3,3,81,130,Surabaya
+1700,4,4,85,135,Surabaya
+1700,3,2,100,119,Surabaya
+1700,2,1,220,240,"Rungkut, Surabaya"
+1700,4,4,90,150,"Sambikerep, Surabaya"
+1700,3,2,96,132,"Sukolilo, Surabaya"
+1700,3,3,84,130,Surabaya
+1700,3,3,100,128,"Wonocolo, Surabaya"
+1700,3,3,90,180,"Rungkut, Surabaya"
+1700,4,3,180,220,"Wiyung, Surabaya"
+1700,6,2,150,175,Surabaya
+1700,4,3,126,186,"Rungkut, Surabaya"
+1700,2,1,194,194,"Tambaksari, Surabaya"
+1700,3,3,91,130,Surabaya
+1700,3,3,90,120,"Rungkut, Surabaya"
+1700,3,3,75,130,"Rungkut, Surabaya"
+1700,3,3,75,100,"Rungkut, Surabaya"
+1700,3,2,150,102,"Rungkut, Surabaya"
+1700,2,2,147,84,Surabaya
+1700,4,4,67,165,Surabaya
+1700,4,4,77,120,"Sukolilo, Surabaya"
+1700,3,3,77,120,Surabaya
+1700,3,2,120,160,Surabaya
+1700,4,4,67,165,"Mulyorejo, Surabaya"
+1700,3,3,110,195,"Kenjeran, Surabaya"
+1700,4,3,180,220,Surabaya
+1700,3,3,200,150,"Rungkut, Surabaya"
+1700,3,3,120,120,Surabaya
+1700,4,3,90,130,"Rungkut, Surabaya"
+1700,3,3,90,144,"Rungkut, Surabaya"
+1700,3,3,136,175,"Kenjeran, Surabaya"
+1700,4,2,144,160,"Rungkut, Surabaya"
+1700,3,2,120,110,Surabaya
+1700,3,2,150,100,"Rungkut, Surabaya"
+1700,6,3,180,150,Surabaya
+1700,4,3,96,162,"Rungkut, Surabaya"
+1700,3,2,157,100,"Wiyung, Surabaya"
+1700,4,3,108,180,"Wiyung, Surabaya"
+1700,3,3,90,140,"Rungkut, Surabaya"
+1700,4,2,234,160,Surabaya
+1700,3,1,200,70,"Wiyung, Surabaya"
+1700,3,2,162,120,"Jambangan, Surabaya"
+1700,4,3,96,180,"Wiyung, Surabaya"
+1700,3,3,88,125,"Rungkut, Surabaya"
+1700,3,2,140,100,"Rungkut, Surabaya"
+1700,4,2,194,250,"Rungkut, Surabaya"
+1700,2,3,84,110,Surabaya
+1700,3,4,100,150,"Rungkut, Surabaya"
+1700,3,2,200,150,"Rungkut, Surabaya"
+1700,3,2,153,150,Surabaya
+1700,3,3,100,138,"Rungkut, Surabaya"
+1700,4,4,120,160,Surabaya
+1700,3,2,144,130,"Sukolilo, Surabaya"
+1700,3,2,200,200,"Rungkut, Surabaya"
+1700,3,1,135,90,Surabaya
+1700,2,1,200,130,"Wiyung, Surabaya"
+1700,6,2,160,240,"Rungkut, Surabaya"
+1700,4,3,150,160,Surabaya
+1700,2,1,128,128,Surabaya
+1700,3,2,100,110,"Rungkut, Surabaya"
+1700,3,2,120,90,"Sukolilo, Surabaya"
+1700,3,2,60,93,Surabaya
+1700,4,3,180,250,"Mulyorejo, Surabaya"
+1700,3,2,90,90,Surabaya
+1700,3,3,90,160,"Rungkut, Surabaya"
+1700,3,2,72,140,Surabaya
+1700,3,2,75,130,Surabaya
+1700,3,3,92,92,"Rungkut, Surabaya"
+1700,4,4,95,130,"Tambaksari, Surabaya"
+1700,4,4,95,130,"Kenjeran, Surabaya"
+1700,3,2,205,175,"Rungkut, Surabaya"
+1700,3,3,60,100,Surabaya
+1700,2,1,180,116,Surabaya
+1700,3,3,90,98,"Rungkut, Surabaya"
+1700,4,3,180,180,Surabaya
+1700,3,3,60,100,"Tandes, Surabaya"
+1700,3,3,80,112,"Rungkut, Surabaya"
+1700,3,2,150,150,Surabaya
+1700,3,2,154,81,Surabaya
+1700,3,2,87,125,"Rungkut, Surabaya"
+1710,3,3,99,138,"Rungkut, Surabaya"
+1710,3,3,84,116,"Rungkut, Surabaya"
+1710,1,1,165,120,"Mulyorejo, Surabaya"
+1710,1,1,162,120,Surabaya
+1720,3,3,120,200,"Mulyorejo, Surabaya"
+1720,3,3,102,124,Surabaya
+1730,3,3,140,135,"Wiyung, Surabaya"
+1730,4,2,150,125,"Tambaksari, Surabaya"
+1730,3,3,102,124,"Mulyorejo, Surabaya"
+1740,1,1,113,100,"Sukolilo, Surabaya"
+1740,1,1,122,100,Surabaya
+1750,3,2,75,120,Surabaya
+1750,2,1,157,90,"Rungkut, Surabaya"
+1750,4,3,165,225,Surabaya
+1750,4,3,105,175,"Wiyung, Surabaya"
+1750,3,3,105,105,Surabaya
+1750,3,2,135,126,Surabaya
+1750,3,3,82,147,Surabaya
+1750,3,2,135,126,"Mulyorejo, Surabaya"
+1750,3,3,200,145,"Sukolilo, Surabaya"
+1750,4,3,200,145,Surabaya
+1750,3,2,102,120,Surabaya
+1750,3,2,128,143,"Sukolilo, Surabaya"
+1750,3,3,75,115,Surabaya
+1750,3,3,75,100,Surabaya
+1750,4,4,87,120,Surabaya
+1750,4,2,203,200,"Rungkut, Surabaya"
+1750,4,4,90,108,"Wiyung, Surabaya"
+1750,4,2,200,150,Surabaya
+1750,4,2,150,150,"Kenjeran, Surabaya"
+1750,4,4,102,129,"Sukolilo, Surabaya"
+1750,3,3,75,100,"Rungkut, Surabaya"
+1750,4,3,108,160,"Mulyorejo, Surabaya"
+1750,4,2,200,200,"Rungkut, Surabaya"
+1750,5,2,120,180,"Rungkut, Surabaya"
+1750,2,1,157,90,Surabaya
+1750,3,2,126,126,"Mulyorejo, Surabaya"
+1750,3,2,72,84,Surabaya
+1750,3,3,148,162,"Tambaksari, Surabaya"
+1750,4,3,108,160,Surabaya
+1750,4,3,50,115,"Wiyung, Surabaya"
+1750,3,1,135,126,Surabaya
+1750,3,2,114,105,Surabaya
+1750,4,3,83,147,"Mulyorejo, Surabaya"
+1750,3,3,150,200,Surabaya
+1750,5,3,150,130,"Kenjeran, Surabaya"
+1750,3,2,72,84,"Mulyorejo, Surabaya"
+1750,5,3,100,180,"Sukolilo, Surabaya"
+1750,3,3,108,160,Surabaya
+1750,3,3,75,120,Surabaya
+1750,3,1,135,70,"Wiyung, Surabaya"
+1750,3,3,82,160,"Rungkut, Surabaya"
+1750,3,3,112,120,"Tambaksari, Surabaya"
+1750,3,2,120,180,"Tambaksari, Surabaya"
+1750,4,3,100,150,Surabaya
+1750,3,3,75,100,"Sukolilo, Surabaya"
+1750,3,2,114,105,"Sukolilo, Surabaya"
+1750,3,1,114,105,"Sukolilo, Surabaya"
+1750,3,3,75,115,"Rungkut, Surabaya"
+1750,3,2,190,190,Surabaya
+1750,3,3,84,102,"Wiyung, Surabaya"
+1750,3,2,200,125,Surabaya
+1750,3,3,87,120,"Rungkut, Surabaya"
+1750,3,3,112,120,"Kenjeran, Surabaya"
+1750,4,2,196,130,"Rungkut, Surabaya"
+1750,3,3,100,128,Surabaya
+1750,3,3,100,120,Surabaya
+1750,5,3,100,180,Surabaya
+1750,3,1,114,120,"Sukolilo, Surabaya"
+1750,4,3,105,150,"Wiyung, Surabaya"
+1750,4,2,135,120,"Wiyung, Surabaya"
+1750,3,2,135,100,"Sukolilo, Surabaya"
+1750,6,2,112,210,"Wiyung, Surabaya"
+1750,4,4,90,150,Surabaya
+1750,4,3,135,126,Surabaya
+1750,2,1,180,180,"Rungkut, Surabaya"
+1750,3,3,75,125,Surabaya
+1750,3,2,135,135,"Tandes, Surabaya"
+1750,3,3,82,120,"Rungkut, Surabaya"
+1750,3,3,112,120,Surabaya
+1750,3,2,115,105,Surabaya
+1750,4,4,90,200,Surabaya
+1750,4,3,94,140,"Wonocolo, Surabaya"
+1750,3,2,122,120,"Rungkut, Surabaya"
+1750,2,1,184,120,Surabaya
+1750,3,3,90,120,"Rungkut, Surabaya"
+1750,2,1,144,90,"Sambikerep, Surabaya"
+1750,3,2,119,200,Surabaya
+1750,4,3,135,150,Surabaya
+1750,4,2,218,180,"Rungkut, Surabaya"
+1750,2,2,200,150,"Rungkut, Surabaya"
+1750,5,2,120,140,"Rungkut, Surabaya"
+1750,3,2,139,130,"Rungkut, Surabaya"
+1750,3,2,180,220,"Rungkut, Surabaya"
+1750,3,3,84,125,Surabaya
+1750,3,3,75,120,"Rungkut, Surabaya"
+1750,2,1,120,80,Surabaya
+1750,4,3,91,150,Surabaya
+1750,2,1,47,57,Surabaya
+1750,3,2,108,125,"Tandes, Surabaya"
+1750,3,2,139,150,"Wiyung, Surabaya"
+1750,4,2,150,100,Surabaya
+1750,3,3,75,115,"Tenggilis Mejoyo, Surabaya"
+1750,4,4,105,100,Surabaya
+1760,3,2,60,82,"Jambangan, Surabaya"
+1760,1,1,130,120,"Sukolilo, Surabaya"
+1770,4,3,73,120,Surabaya
+1770,3,2,72,84,Surabaya
+1770,2,2,136,120,Surabaya
+1770,3,3,87,122,Surabaya
+1770,3,2,135,125,Surabaya
+1770,3,2,70,95,Surabaya
+1770,3,3,75,100,Surabaya
+1770,3,2,72,84,"Mulyorejo, Surabaya"
+1770,3,3,100,145,"Rungkut, Surabaya"
+1770,3,2,90,120,Surabaya
+1770,4,3,139,150,Surabaya
+1770,1,1,173,120,Surabaya
+1780,4,2,219,130,"Waru, Sidoarjo"
+1780,3,2,67,110,Surabaya
+1780,3,2,87,125,Surabaya
+1780,3,3,100,155,"Rungkut, Surabaya"
+1790,3,3,76,125,Surabaya
+1790,3,2,76,125,Surabaya
+1790,3,2,120,110,"Rungkut, Surabaya"
+1790,3,2,76,125,"Mulyorejo, Surabaya"
+1790,4,2,208,208,"Waru, Sidoarjo"
+1790,4,3,175,120,Surabaya
+1790,4,2,200,250,"Waru, Sidoarjo"
+1790,3,1,202,202,"Waru, Sidoarjo"
+1790,5,3,192,192,"Waru, Sidoarjo"
+1790,4,3,76,125,Surabaya
+1790,3,3,128,235,"Wiyung, Surabaya"
+1790,3,2,108,160,"Mulyorejo, Surabaya"
+1790,3,2,120,120,"Wiyung, Surabaya"
+1790,3,3,105,140,Surabaya
+1800,3,3,75,115,Surabaya
+1800,3,3,75,80,"Mulyorejo, Surabaya"
+1800,4,2,108,187,Surabaya
+1800,4,3,148,120,Surabaya
+1800,5,2,200,200,"Rungkut, Surabaya"
+1800,3,1,200,130,"Wiyung, Surabaya"
+1800,3,3,82,142,"Mulyorejo, Surabaya"
+1800,3,3,82,142,"Sukolilo, Surabaya"
+1800,7,3,200,220,"Rungkut, Surabaya"
+1800,3,3,100,140,Surabaya
+1800,4,2,180,140,Surabaya
+1800,3,2,84,89,"Kenjeran, Surabaya"
+1800,3,3,82,120,Surabaya
+1800,3,2,180,200,"Rungkut, Surabaya"
+1800,3,3,175,150,"Sukolilo, Surabaya"
+1800,2,2,200,200,"Tenggilis Mejoyo, Surabaya"
+1800,2,2,180,180,Surabaya
+1800,3,3,80,104,Surabaya
+1800,3,2,135,100,Surabaya
+1800,5,2,209,233,Surabaya
+1800,4,3,210,175,Surabaya
+1800,3,3,107,140,Surabaya
+1800,3,3,90,120,"Kenjeran, Surabaya"
+1800,3,2,180,220,"Rungkut, Surabaya"
+1800,4,3,180,240,Surabaya
+1800,3,3,127,140,"Kenjeran, Surabaya"
+1800,5,4,230,250,"Tenggilis Mejoyo, Surabaya"
+1800,5,4,228,228,Surabaya
+1800,3,3,90,120,"Mulyorejo, Surabaya"
+1800,3,2,162,200,Surabaya
+1800,3,2,91,91,"Rungkut, Surabaya"
+1800,3,3,82,115,Surabaya
+1800,3,2,135,75,"Jambangan, Surabaya"
+1800,4,3,96,162,"Rungkut, Surabaya"
+1800,3,2,135,135,"Rungkut, Surabaya"
+1800,4,2,201,170,"Rungkut, Surabaya"
+1800,4,3,96,140,"Mulyorejo, Surabaya"
+1800,3,3,78,120,Surabaya
+1800,2,1,144,150,Surabaya
+1800,4,2,150,120,Surabaya
+1800,4,3,128,172,Surabaya
+1800,6,1,225,200,"Rungkut, Surabaya"
+1800,3,2,200,136,"Rungkut, Surabaya"
+1800,3,3,100,155,"Rungkut, Surabaya"
+1800,4,4,90,120,"Kenjeran, Surabaya"
+1800,3,3,104,150,"Sukolilo, Surabaya"
+1800,4,4,90,185,Surabaya
+1800,4,2,225,200,Surabaya
+1800,3,2,98,150,Surabaya
+1800,3,2,90,100,"Tandes, Surabaya"
+1800,2,1,100,200,Surabaya
+1800,4,2,112,160,Surabaya
+1800,5,4,119,119,"Benowo, Surabaya"
+1800,5,3,120,200,"Rungkut, Surabaya"
+1800,3,3,98,150,Surabaya
+1800,4,3,128,150,"Gayungan, Surabaya"
+1800,4,4,214,200,"Tambaksari, Surabaya"
+1800,3,3,90,130,"Mulyorejo, Surabaya"
+1800,3,2,135,75,Surabaya
+1800,5,2,84,235,"Jambangan, Surabaya"
+1800,3,3,90,97,"Sambikerep, Surabaya"
+1800,4,2,184,151,"Tandes, Surabaya"
+1800,3,2,118,120,Surabaya
+1800,4,3,210,175,"Kenjeran, Surabaya"
+1800,3,3,90,145,Surabaya
+1800,3,2,72,78,Surabaya
+1800,4,2,165,160,"Sukolilo, Surabaya"
+1800,3,1,144,140,"Mulyorejo, Surabaya"
+1800,4,3,94,140,"Kenjeran, Surabaya"
+1800,3,3,100,150,Surabaya
+1800,3,3,126,135,"Kenjeran, Surabaya"
+1800,3,3,90,145,"Tenggilis Mejoyo, Surabaya"
+1800,3,2,200,200,"Rungkut, Surabaya"
+1800,4,4,200,200,"Gayungan, Surabaya"
+1800,3,2,105,105,Surabaya
+1800,3,2,72,80,"Tandes, Surabaya"
+1800,4,2,120,160,Surabaya
+1800,3,4,77,120,Surabaya
+1800,3,3,175,100,"Sukolilo, Surabaya"
+1800,6,2,188,176,"Tambaksari, Surabaya"
+1800,3,3,82,120,"Sukolilo, Surabaya"
+1800,3,2,108,108,"Benowo, Surabaya"
+1800,3,2,200,136,Surabaya
+1800,4,3,90,130,"Sukolilo, Surabaya"
+1800,3,3,102,129,"Sukolilo, Surabaya"
+1800,3,1,200,136,"Rungkut, Surabaya"
+1800,6,4,210,250,Surabaya
+1800,3,2,150,100,"Rungkut, Surabaya"
+1800,6,3,200,263,"Rungkut, Surabaya"
+1800,2,1,135,101,Surabaya
+1800,3,3,96,130,"Wiyung, Surabaya"
+1800,3,2,90,90,Surabaya
+1800,2,2,136,120,Surabaya
+1800,4,4,78,120,Surabaya
+1800,3,2,118,120,"Kenjeran, Surabaya"
+1800,3,2,162,135,"Sambikerep, Surabaya"
+1800,5,3,180,243,"Tandes, Surabaya"
+1800,4,2,120,120,"Rungkut, Surabaya"
+1800,3,3,76,135,"Wiyung, Surabaya"
+1800,4,4,90,130,Surabaya
+1800,3,2,102,190,"Mulyorejo, Surabaya"
+1800,3,3,98,150,"Sukolilo, Surabaya"
+1800,4,4,90,97,Surabaya
+1800,3,2,200,180,"Rungkut, Surabaya"
+1800,4,3,108,187,Surabaya
+1800,3,3,200,180,Surabaya
+1800,3,2,200,70,Surabaya
+1800,3,1,164,150,Surabaya
+1800,3,1,164,130,Surabaya
+1800,4,3,100,200,"Jambangan, Surabaya"
+1800,6,3,144,250,Surabaya
+1800,3,2,186,90,Surabaya
+1800,2,1,120,80,Surabaya
+1800,5,4,165,160,"Jambangan, Surabaya"
+1800,3,2,105,140,Surabaya
+1800,4,3,200,136,"Rungkut, Surabaya"
+1800,3,3,82,100,Surabaya
+1800,3,2,84,100,Surabaya
+1800,3,3,127,140,Surabaya
+1800,3,4,133,200,Surabaya
+1800,4,2,150,120,"Rungkut, Surabaya"
+1800,4,4,90,145,"Tenggilis Mejoyo, Surabaya"
+1800,2,1,150,180,Surabaya
+1800,4,3,128,200,"Rungkut, Surabaya"
+1800,4,3,91,180,"Mulyorejo, Surabaya"
+1800,3,3,98,150,"Rungkut, Surabaya"
+1800,4,4,128,158,"Wiyung, Surabaya"
+1800,4,2,198,198,Surabaya
+1800,4,3,100,200,Surabaya
+1800,2,1,140,150,"Waru, Sidoarjo"
+1800,3,2,118,120,Surabaya
+1800,3,3,102,120,"Kenjeran, Surabaya"
+1800,4,3,125,175,"Tambaksari, Surabaya"
+1800,4,3,175,225,"Wiyung, Surabaya"
+1800,3,1,165,120,"Wiyung, Surabaya"
+1800,3,2,135,77,Surabaya
+1800,3,1,165,165,"Wiyung, Surabaya"
+1800,2,1,107,103,Surabaya
+1800,3,3,150,98,Surabaya
+1800,2,2,200,160,"Rungkut, Surabaya"
+1800,4,4,90,120,Surabaya
+1800,5,2,209,233,Surabaya
+1800,2,1,96,112,"Sukolilo, Surabaya"
+1800,2,1,77,231,Surabaya
+1800,3,3,90,180,"Tambaksari, Surabaya"
+1800,3,3,82,150,Surabaya
+1800,4,3,94,188,Surabaya
+1800,4,4,90,185,"Sambikerep, Surabaya"
+1800,2,2,120,90,"Tambaksari, Surabaya"
+1800,3,3,90,120,Surabaya
+1800,3,2,208,208,"Rungkut, Surabaya"
+1800,3,3,119,110,"Benowo, Surabaya"
+1800,2,2,200,120,"Rungkut, Surabaya"
+1800,3,2,128,128,"Wiyung, Surabaya"
+1800,4,3,190,270,"Benowo, Surabaya"
+1820,3,3,90,180,"Sukolilo, Surabaya"
+1820,2,1,96,112,"Sukolilo, Surabaya"
+1820,3,3,91,140,"Rungkut, Surabaya"
+1820,3,2,67,110,"Sukolilo, Surabaya"
+1820,3,2,78,120,Surabaya
+1820,3,2,73,120,"Mulyorejo, Surabaya"
+1820,4,2,114,200,"Gayungan, Surabaya"
+1830,3,1,200,170,"Rungkut, Surabaya"
+1840,3,1,200,170,"Rungkut, Surabaya"
+1840,1,1,136,120,"Mulyorejo, Surabaya"
+1850,4,2,120,150,Surabaya
+1850,3,3,84,115,"Rungkut, Surabaya"
+1850,4,3,90,130,"Kenjeran, Surabaya"
+1850,3,3,102,156,Surabaya
+1850,3,3,77,120,Surabaya
+1850,4,4,102,156,Surabaya
+1850,4,3,82,130,Surabaya
+1850,4,3,150,251,Surabaya
+1850,3,2,72,80,"Tandes, Surabaya"
+1850,4,3,82,130,"Mulyorejo, Surabaya"
+1850,3,2,96,132,"Sukolilo, Surabaya"
+1850,4,2,108,103,"Tandes, Surabaya"
+1850,4,3,90,130,"Rungkut, Surabaya"
+1850,3,2,120,200,"Rungkut, Surabaya"
+1850,3,2,210,210,"Rungkut, Surabaya"
+1850,3,3,90,140,Surabaya
+1850,3,2,162,100,"Wiyung, Surabaya"
+1850,5,3,200,200,"Tenggilis Mejoyo, Surabaya"
+1850,4,3,237,150,"Rungkut, Surabaya"
+1850,3,2,237,150,Surabaya
+1850,2,1,120,80,Surabaya
+1850,5,2,144,200,"Mulyorejo, Surabaya"
+1850,3,4,102,156,Surabaya
+1850,4,3,204,210,"Sambikerep, Surabaya"
+1850,3,2,210,150,"Rungkut, Surabaya"
+1850,3,2,120,90,Surabaya
+1850,2,2,200,169,Surabaya
+1850,3,2,72,84,"Tandes, Surabaya"
+1850,3,2,144,138,Surabaya
+1850,3,2,108,90,Surabaya
+1850,4,2,200,160,Surabaya
+1850,5,2,144,180,Surabaya
+1850,3,2,210,160,"Rungkut, Surabaya"
+1850,3,1,135,100,"Sukolilo, Surabaya"
+1850,3,3,102,150,"Tandes, Surabaya"
+1850,3,3,78,90,"Sambikerep, Surabaya"
+1850,3,2,90,120,"Kenjeran, Surabaya"
+1850,4,2,165,120,"Mulyorejo, Surabaya"
+1850,3,2,104,180,"Mulyorejo, Surabaya"
+1850,4,4,102,156,"Mulyorejo, Surabaya"
+1850,3,2,84,120,Surabaya
+1850,4,2,157,150,"Wiyung, Surabaya"
+1850,3,2,200,136,Surabaya
+1850,3,2,90,100,Surabaya
+1850,2,1,184,120,Surabaya
+1850,3,3,83,135,"Mulyorejo, Surabaya"
+1850,3,2,150,120,Surabaya
+1850,3,2,165,250,"Mulyorejo, Surabaya"
+1850,4,3,90,130,Surabaya
+1850,3,3,112,110,"Rungkut, Surabaya"
+1850,4,3,130,130,"Kenjeran, Surabaya"
+1850,3,3,102,156,"Mulyorejo, Surabaya"
+1850,3,3,97,97,Surabaya
+1850,3,1,114,105,"Sukolilo, Surabaya"
+1850,3,3,90,130,Surabaya
+1850,3,2,128,256,"Kenjeran, Surabaya"
+1850,4,3,105,128,"Tambaksari, Surabaya"
+1850,4,2,200,160,"Dukuh Pakis, Surabaya"
+1850,4,4,74,115,"Mulyorejo, Surabaya"
+1850,5,4,82,130,Surabaya
+1850,3,3,85,115,"Rungkut, Surabaya"
+1850,3,2,114,95,"Sukolilo, Surabaya"
+1850,3,3,74,115,Surabaya
+1850,4,3,135,235,"Mulyorejo, Surabaya"
+1850,4,3,180,160,"Wiyung, Surabaya"
+1850,3,2,153,180,Surabaya
+1850,4,3,96,130,"Kenjeran, Surabaya"
+1850,4,3,90,120,"Kenjeran, Surabaya"
+1850,4,2,112,160,Surabaya
+1850,3,3,82,130,"Mulyorejo, Surabaya"
+1850,4,3,128,172,Surabaya
+1850,3,3,90,120,"Rungkut, Surabaya"
+1850,3,4,102,156,"Mulyorejo, Surabaya"
+1850,4,2,144,120,"Mulyorejo, Surabaya"
+1850,4,3,102,130,Surabaya
+1850,5,4,90,130,"Kenjeran, Surabaya"
+1850,3,3,120,180,"Rungkut, Surabaya"
+1850,4,3,83,130,Surabaya
+1850,3,2,210,160,Surabaya
+1850,4,3,90,130,Surabaya
+1850,4,1,144,115,"Sambikerep, Surabaya"
+1850,3,2,160,100,Surabaya
+1850,3,2,120,100,Surabaya
+1850,5,4,153,153,"Wonocolo, Surabaya"
+1850,6,3,120,125,Surabaya
+1850,3,3,85,115,Surabaya
+1850,4,3,105,128,Surabaya
+1850,4,3,90,130,"Mulyorejo, Surabaya"
+1850,3,3,90,120,"Kenjeran, Surabaya"
+1850,3,2,210,140,"Rungkut, Surabaya"
+1850,5,2,180,150,Surabaya
+1850,4,4,82,135,Surabaya
+1850,5,4,90,130,Surabaya
+1850,3,3,100,147,"Tenggilis Mejoyo, Surabaya"
+1850,3,3,82,135,Surabaya
+1850,3,2,162,150,Surabaya
+1850,3,3,84,125,Surabaya
+1850,4,3,135,120,Surabaya
+1850,3,2,180,165,"Wiyung, Surabaya"
+1850,3,2,108,108,Surabaya
+1850,4,1,158,120,Surabaya
+1850,3,4,90,130,Surabaya
+1860,4,3,116,130,"Waru, Sidoarjo"
+1860,2,2,112,136,Surabaya
+1870,3,3,90,150,"Mulyorejo, Surabaya"
+1870,3,4,90,150,"Mulyorejo, Surabaya"
+1870,3,4,90,150,Surabaya
+1870,3,3,90,142,Surabaya
+1870,4,3,122,144,"Mulyorejo, Surabaya"
+1870,4,3,135,120,"Wiyung, Surabaya"
+1870,3,2,72,84,Surabaya
+1870,3,2,76,125,"Mulyorejo, Surabaya"
+1870,3,2,160,110,Surabaya
+1870,4,3,138,220,"Mulyorejo, Surabaya"
+1880,3,2,175,120,Surabaya
+1880,4,3,120,170,Surabaya
+1880,4,3,175,120,"Mulyorejo, Surabaya"
+1880,4,3,175,120,Surabaya
+1880,3,3,110,150,Surabaya
+1880,3,3,110,180,"Gayungan, Surabaya"
+1880,3,3,160,160,Surabaya
+1880,3,2,180,120,"Mulyorejo, Surabaya"
+1880,3,2,175,120,"Mulyorejo, Surabaya"
+1880,3,4,90,150,Surabaya
+1880,4,4,98,115,Surabaya
+1880,3,2,200,180,"Rungkut, Surabaya"
+1880,5,3,210,230,"Waru, Sidoarjo"
+1890,2,1,163,80,Surabaya
+1890,3,3,135,240,"Wiyung, Surabaya"
+1890,3,2,144,190,"Rungkut, Surabaya"
+1890,3,2,171,250,"Lakarsantri, Surabaya"
+1890,4,4,120,200,Surabaya
+1890,3,3,120,200,Surabaya
+1890,4,3,135,240,Surabaya
+1890,3,2,105,90,Surabaya
+1890,3,2,180,160,"Rungkut, Surabaya"
+1890,2,1,156,120,Surabaya
+1890,2,2,156,150,Surabaya
+1900,3,3,120,200,Surabaya
+1900,3,2,111,140,Surabaya
+1900,1,2,192,192,Surabaya
+1900,3,2,160,120,"Rungkut, Surabaya"
+1900,4,1,135,200,"Wonocolo, Surabaya"
+1900,3,3,100,120,Surabaya
+1900,4,3,136,178,Surabaya
+1900,5,2,200,150,"Tenggilis Mejoyo, Surabaya"
+1900,3,2,108,150,"Mulyorejo, Surabaya"
+1900,3,3,120,160,"Mulyorejo, Surabaya"
+1900,3,3,158,100,"Mulyorejo, Surabaya"
+1900,4,4,120,200,"Mulyorejo, Surabaya"
+1900,2,2,112,100,Surabaya
+1900,3,3,87,100,Surabaya
+1900,3,3,81,115,Surabaya
+1900,3,2,120,100,Surabaya
+1900,3,1,200,150,"Tenggilis Mejoyo, Surabaya"
+1900,3,2,133,140,"Wiyung, Surabaya"
+1900,3,2,153,200,Surabaya
+1900,3,3,102,129,Surabaya
+1900,4,4,110,150,"Gayungan, Surabaya"
+1900,4,4,110,150,Surabaya
+1900,4,4,120,160,Surabaya
+1900,5,2,200,200,"Rungkut, Surabaya"
+1900,3,2,187,200,"Rungkut, Surabaya"
+1900,5,3,96,120,Surabaya
+1900,5,3,135,200,"Wiyung, Surabaya"
+1900,4,4,120,200,Surabaya
+1900,2,1,120,127,Surabaya
+1900,3,3,90,120,"Kenjeran, Surabaya"
+1900,3,3,72,100,Surabaya
+1900,3,3,78,90,Surabaya
+1900,3,3,120,160,Surabaya
+1900,3,3,82,120,"Sukolilo, Surabaya"
+1900,3,2,104,180,Surabaya
+1900,3,2,136,240,Surabaya
+1900,4,3,200,170,Surabaya
+1900,4,3,81,130,Surabaya
+1900,4,3,225,235,Surabaya
+1900,3,2,104,132,Surabaya
+1900,3,2,128,158,"Wiyung, Surabaya"
+1900,2,1,200,160,"Rungkut, Surabaya"
+1900,3,1,195,150,Surabaya
+1900,3,2,140,144,"Benowo, Surabaya"
+1900,2,1,135,100,Surabaya
+1900,3,2,150,180,Surabaya
+1900,4,3,120,220,Surabaya
+1900,3,2,153,153,"Kenjeran, Surabaya"
+1900,3,2,90,100,"Tandes, Surabaya"
+1900,4,3,210,175,"Mulyorejo, Surabaya"
+1900,3,4,120,200,Surabaya
+1900,3,1,160,160,Surabaya
+1900,3,3,87,100,"Tandes, Surabaya"
+1900,3,3,103,160,Surabaya
+1900,3,1,178,170,Surabaya
+1900,3,2,193,109,"Wiyung, Surabaya"
+1900,3,2,182,160,Surabaya
+1900,3,3,103,160,"Rungkut, Surabaya"
+1900,3,2,162,160,Surabaya
+1900,3,2,120,200,Surabaya
+1900,3,3,84,100,"Tandes, Surabaya"
+1900,4,3,105,153,"Lakarsantri, Surabaya"
+1900,4,2,161,250,"Wiyung, Surabaya"
+1900,3,3,120,200,"Mulyorejo, Surabaya"
+1900,3,3,84,100,Surabaya
+1900,3,2,135,135,Surabaya
+1900,3,1,160,116,Surabaya
+1900,3,3,105,96,Surabaya
+1900,2,2,98,125,"Wiyung, Surabaya"
+1900,3,3,75,110,"Sukolilo, Surabaya"
+1900,4,3,95,120,"Sukolilo, Surabaya"
+1900,4,4,120,160,"Mulyorejo, Surabaya"
+1900,3,3,120,160,Surabaya
+1900,3,3,72,144,"Mulyorejo, Surabaya"
+1900,4,4,125,140,"Kenjeran, Surabaya"
+1900,3,3,72,130,Surabaya
+1900,3,2,90,90,"Mulyorejo, Surabaya"
+1900,5,3,120,160,"Pakal, Surabaya"
+1900,3,3,78,90,"Sambikerep, Surabaya"
+1900,3,3,72,144,Surabaya
+1900,3,3,100,100,"Tenggilis Mejoyo, Surabaya"
+1900,4,3,102,129,"Sukolilo, Surabaya"
+1900,3,2,100,150,"Mulyorejo, Surabaya"
+1900,3,3,125,140,"Mulyorejo, Surabaya"
+1900,6,2,200,150,"Tenggilis Mejoyo, Surabaya"
+1900,3,2,104,132,"Sambikerep, Surabaya"
+1900,3,3,102,129,"Sukolilo, Surabaya"
+1900,3,2,160,120,Surabaya
+1900,3,3,96,96,"Mulyorejo, Surabaya"
+1900,3,2,157,200,Surabaya
+1900,6,3,190,250,Surabaya
+1900,3,2,90,120,Surabaya
+1900,3,2,90,140,Surabaya
+1900,2,2,206,200,"Rungkut, Surabaya"
+1900,3,1,200,200,"Tenggilis Mejoyo, Surabaya"
+1900,4,4,200,200,"Rungkut, Surabaya"
+1900,4,2,95,120,Surabaya
+1900,4,4,110,180,Surabaya
+1900,2,2,145,140,"Wonocolo, Surabaya"
+1900,3,2,78,90,"Sambikerep, Surabaya"
+1900,3,3,160,120,Surabaya
+1900,3,3,91,135,Surabaya
+1900,2,3,57,150,"Kenjeran, Surabaya"
+1900,2,2,90,90,Surabaya
+1900,3,2,162,120,Surabaya
+1900,3,2,72,84,Surabaya
+1900,4,3,105,153,Surabaya
+1900,3,2,136,110,"Mulyorejo, Surabaya"
+1900,3,3,107,109,"Tenggilis Mejoyo, Surabaya"
+1900,3,2,81,90,Surabaya
+1900,3,1,180,140,Surabaya
+1900,3,2,135,105,Surabaya
+1900,2,1,144,70,Surabaya
+1900,6,2,160,240,"Rungkut, Surabaya"
+1900,4,1,207,130,Surabaya
+1900,4,3,150,200,"Mulyorejo, Surabaya"
+1900,4,3,95,120,Surabaya
+1900,3,2,177,100,"Wiyung, Surabaya"
+1900,3,4,140,260,Surabaya
+1900,5,3,135,200,Sidoarjo
+1900,3,2,73,120,Surabaya
+1900,2,1,100,150,Surabaya
+1900,3,2,105,120,Surabaya
+1900,5,3,190,159,"Lakarsantri, Surabaya"
+1900,2,3,108,150,"Sambikerep, Surabaya"
+1900,3,3,105,140,Surabaya
+1900,3,2,180,160,Surabaya
+1900,3,2,78,90,Surabaya
+1900,4,3,210,175,"Tambaksari, Surabaya"
+1900,3,2,94,150,"Mulyorejo, Surabaya"
+1900,3,2,90,90,Surabaya
+1900,3,2,176,140,Surabaya
+1900,1,1,78,60,Surabaya
+1900,2,2,180,180,Surabaya
+1900,3,4,103,160,Surabaya
+1900,4,2,200,200,"Tenggilis Mejoyo, Surabaya"
+1900,3,3,190,200,"Mulyorejo, Surabaya"
+1910,3,3,96,104,Surabaya
+1910,3,2,96,104,"Rungkut, Surabaya"
+1920,4,2,150,100,Surabaya
+1920,4,4,120,120,"Rungkut, Surabaya"
+1920,3,4,90,130,Surabaya
+1920,3,2,72,84,Surabaya
+1930,4,2,150,100,Surabaya
+1930,4,1,231,150,"Rungkut, Surabaya"
+1940,3,2,55,77,"Lakarsantri, Surabaya"
+1950,3,3,82,120,"Sukolilo, Surabaya"
+1950,4,3,88,125,"Sukolilo, Surabaya"
+1950,4,3,84,125,Surabaya
+1950,3,3,96,144,Surabaya
+1950,3,1,233,143,Surabaya
+1950,3,3,100,166,Surabaya
+1950,3,2,76,125,Surabaya
+1950,3,3,79,200,Surabaya
+1950,3,2,180,150,"Dukuh Pakis, Surabaya"
+1950,4,3,120,126,Surabaya
+1950,5,4,120,180,Surabaya
+1950,1,1,78,60,Surabaya
+1950,2,1,78,60,Surabaya
+1950,3,3,98,129,Surabaya
+1950,3,3,82,120,Surabaya
+1950,3,2,105,110,Surabaya
+1950,5,3,150,250,Surabaya
+1950,4,2,100,166,Surabaya
+1950,4,2,180,250,Surabaya
+1950,3,2,96,135,Surabaya
+1950,3,1,98,98,"Wiyung, Surabaya"
+1950,2,2,78,60,Surabaya
+1950,3,3,165,225,Surabaya
+1950,4,3,84,125,"Wonocolo, Surabaya"
+1950,1,1,78,60,"Mulyorejo, Surabaya"
+1950,3,3,77,120,Surabaya
+1950,3,3,75,110,Surabaya
+1950,3,3,205,160,"Rungkut, Surabaya"
+1950,3,2,128,140,"Sambikerep, Surabaya"
+1950,4,3,120,140,Surabaya
+1950,3,2,96,165,Surabaya
+1950,4,2,90,100,Surabaya
+1950,3,2,180,120,Surabaya
+1950,2,2,128,106,"Wiyung, Surabaya"
+1950,2,3,108,150,"Sambikerep, Surabaya"
+1950,4,4,120,200,Surabaya
+1950,5,4,84,125,Surabaya
+1950,4,4,83,120,Surabaya
+1950,4,2,135,150,Surabaya
+1950,3,3,90,120,Surabaya
+1950,1,1,78,60,"Kenjeran, Surabaya"
+1950,3,3,96,144,"Sambikerep, Surabaya"
+1950,4,4,136,140,"Kenjeran, Surabaya"
+1950,4,4,83,125,Surabaya
+1950,3,3,102,140,"Rungkut, Surabaya"
+1950,3,2,72,84,Surabaya
+1950,3,2,200,200,"Rungkut, Surabaya"
+1950,4,3,100,166,Surabaya
+1950,3,3,117,160,"Mulyorejo, Surabaya"
+1950,3,3,75,110,"Mulyorejo, Surabaya"
+1950,3,2,180,150,"Tandes, Surabaya"
+1950,3,1,180,140,"Tandes, Surabaya"
+1950,4,3,84,125,"Tenggilis Mejoyo, Surabaya"
+1950,4,3,88,125,Surabaya
+1950,4,2,144,160,"Rungkut, Surabaya"
+1950,2,2,115,135,Surabaya
+1950,4,2,157,200,"Wiyung, Surabaya"
+1950,4,3,128,200,Surabaya
+1950,3,3,120,134,"Mulyorejo, Surabaya"
+1960,5,2,231,150,"Rungkut, Surabaya"
+1960,3,3,115,120,Surabaya
+1960,4,1,231,150,"Rungkut, Surabaya"
+1960,1,1,161,120,"Dukuh Pakis, Surabaya"
+1970,4,4,100,160,Surabaya
+1970,3,3,100,160,"Mulyorejo, Surabaya"
+1970,4,4,100,160,"Kenjeran, Surabaya"
+1970,3,3,100,160,"Tambaksari, Surabaya"
+1970,4,3,128,172,Surabaya
+1970,4,4,100,160,"Mulyorejo, Surabaya"
+1970,4,4,100,150,Surabaya
+1970,3,3,100,160,Surabaya
+1970,3,2,105,110,"Wiyung, Surabaya"
+1970,3,3,88,151,Surabaya
+1970,3,4,90,130,Surabaya
+1970,4,3,105,153,Surabaya
+1970,2,1,128,98,Surabaya
+1970,3,2,88,151,"Dukuh Pakis, Surabaya"
+1970,4,3,105,153,"Wiyung, Surabaya"
+1970,2,1,128,96,Surabaya
+1970,3,3,88,151,"Wiyung, Surabaya"
+1970,3,3,86,125,Surabaya
+1970,3,3,66,135,Surabaya
+1980,4,2,165,225,Surabaya
+1980,4,3,120,170,Surabaya
+1980,3,3,100,160,"Tambaksari, Surabaya"
+1980,4,3,120,180,"Sukolilo, Surabaya"
+1980,4,3,120,140,Surabaya
+1980,3,3,120,140,"Lakarsantri, Surabaya"
+1980,3,3,200,250,Surabaya
+1980,2,3,95,112,Surabaya
+1980,3,3,97,97,Surabaya
+1980,2,2,108,135,"Wiyung, Surabaya"
+1980,3,2,180,150,"Rungkut, Surabaya"
+1980,5,3,120,170,Surabaya
+1980,4,3,120,170,"Sukolilo, Surabaya"
+1980,4,3,120,170,Surabaya
+1980,4,3,128,200,Surabaya
+1980,1,1,196,196,"Kenjeran, Surabaya"
+1980,4,4,178,220,Sidoarjo
+1980,4,3,88,158,Surabaya
+1990,4,3,96,160,"Kenjeran, Surabaya"
+1990,3,3,105,130,Surabaya
+1990,5,2,177,200,"Kenjeran, Surabaya"
+1990,2,1,120,120,Surabaya
+1990,3,3,78,90,"Sambikerep, Surabaya"
+1990,4,2,150,200,Sidoarjo
+1990,5,3,200,250,"Rungkut, Surabaya"
+1990,2,2,91,90,"Mulyorejo, Surabaya"
+1990,3,3,105,130,"Rungkut, Surabaya"
+1990,3,2,137,250,Surabaya
+1990,2,1,107,160,Surabaya
+1990,3,2,78,90,"Sambikerep, Surabaya"
+1990,2,2,72,84,"Sambikerep, Surabaya"
+1990,3,3,90,145,"Mulyorejo, Surabaya"
+1990,2,2,104,91,Surabaya
+1990,2,2,105,110,Surabaya
+1990,3,3,101,150,"Rungkut, Surabaya"
+1990,4,4,120,250,"Sambikerep, Surabaya"
+1990,3,2,144,142,"Sambikerep, Surabaya"
+1990,5,2,138,225,Surabaya
+2000,3,2,200,200,"Sukolilo, Surabaya"
+2000,3,3,175,150,"Sukolilo, Surabaya"
+2000,4,3,96,160,Surabaya
+2000,4,3,105,150,"Wiyung, Surabaya"
+2000,4,2,166,140,Surabaya
+2000,5,3,165,200,"Sukolilo, Surabaya"
+2000,4,3,91,135,Surabaya
+2000,3,1,105,190,Surabaya
+2000,3,2,168,220,"Rungkut, Surabaya"
+2000,3,2,144,128,Surabaya
+2000,2,1,120,120,"Sambikerep, Surabaya"
+2000,4,3,144,220,Surabaya
+2000,1,1,200,160,"Mulyorejo, Surabaya"
+2000,4,3,90,150,Surabaya
+2000,4,2,96,135,Surabaya
+2000,3,4,105,150,"Lakarsantri, Surabaya"
+2000,3,2,120,130,"Mulyorejo, Surabaya"
+2000,7,3,149,220,"Rungkut, Surabaya"
+2000,4,3,225,235,Surabaya
+2000,5,2,200,200,"Tenggilis Mejoyo, Surabaya"
+2000,5,3,135,160,"Mulyorejo, Surabaya"
+2000,2,2,180,150,"Wiyung, Surabaya"
+2000,6,2,180,260,"Rungkut, Surabaya"
+2000,3,2,126,115,"Wiyung, Surabaya"
+2000,4,2,232,160,"Benowo, Surabaya"
+2000,2,2,105,120,Surabaya
+2000,2,2,60,78,Surabaya
+2000,3,2,198,170,"Wiyung, Surabaya"
+2000,4,3,102,145,"Tandes, Surabaya"
+2000,3,2,200,160,"Sukolilo, Surabaya"
+2000,3,2,194,180,Surabaya
+2000,3,2,200,100,"Rungkut, Surabaya"
+2000,3,2,120,180,"Mulyorejo, Surabaya"
+2000,3,3,168,144,Surabaya
+2000,5,3,180,250,Surabaya
+2000,3,2,160,96,"Rungkut, Surabaya"
+2000,3,3,78,100,"Sambikerep, Surabaya"
+2000,4,1,200,150,Surabaya
+2000,3,3,85,110,Surabaya
+2000,4,2,200,200,"Gayungan, Surabaya"
+2000,3,1,177,105,"Rungkut, Surabaya"
+2000,4,2,120,180,Surabaya
+2000,3,2,84,135,Surabaya
+2000,4,3,96,180,"Mulyorejo, Surabaya"
+2000,3,2,93,140,Surabaya
+2000,4,3,135,120,"Wiyung, Surabaya"
+2000,3,1,235,160,Surabaya
+2000,3,2,120,120,"Sambikerep, Surabaya"
+2000,3,3,200,200,"Sukolilo, Surabaya"
+2000,3,2,96,125,Surabaya
+2000,5,2,136,270,"Wiyung, Surabaya"
+2000,4,4,105,180,"Rungkut, Surabaya"
+2000,3,3,84,110,Surabaya
+2000,3,3,104,145,Surabaya
+2000,3,3,160,96,"Rungkut, Surabaya"
+2000,3,3,110,120,"Rungkut, Surabaya"
+2000,4,1,198,100,"Wiyung, Surabaya"
+2000,3,3,78,90,Surabaya
+2000,3,3,75,110,Surabaya
+2000,4,3,96,160,"Kenjeran, Surabaya"
+2000,4,2,200,106,"Tenggilis Mejoyo, Surabaya"
+2000,3,3,200,170,"Rungkut, Surabaya"
+2000,3,4,189,200,Surabaya
+2000,5,3,127,157,Surabaya
+2000,2,2,150,100,"Rungkut, Surabaya"
+2000,4,3,119,199,Surabaya
+2000,4,4,135,180,"Wiyung, Surabaya"
+2000,3,2,120,135,Surabaya
+2000,5,3,180,240,Surabaya
+2000,3,3,234,150,"Kenjeran, Surabaya"
+2000,4,2,127,157,Surabaya
+2000,3,2,84,150,Surabaya
+2000,5,3,180,150,Surabaya
+2000,5,2,200,150,Surabaya
+2000,2,1,120,120,Surabaya
+2000,3,2,126,105,Surabaya
+2000,4,3,180,270,"Wiyung, Surabaya"
+2000,3,1,78,130,"Tandes, Surabaya"
+2000,3,2,167,171,Surabaya
+2000,6,4,105,200,"Rungkut, Surabaya"
+2000,4,3,196,196,Surabaya
+2000,3,3,102,156,Surabaya
+2000,3,2,120,135,"Mulyorejo, Surabaya"
+2000,3,2,96,135,Surabaya
+2000,2,1,135,105,"Mulyorejo, Surabaya"
+2000,2,2,90,85,Surabaya
+2000,2,1,162,90,"Rungkut, Surabaya"
+2000,2,1,175,100,"Wiyung, Surabaya"
+2000,2,2,154,150,Surabaya
+2000,2,3,112,95,Surabaya
+2000,3,2,120,135,Surabaya
+2000,3,1,165,150,"Tambaksari, Surabaya"
+2000,4,3,96,75,Surabaya
+2000,3,1,200,200,"Tenggilis Mejoyo, Surabaya"
+2000,4,3,201,150,Surabaya
+2000,4,2,126,130,Surabaya
+2000,5,3,200,120,Surabaya
+2000,2,2,112,136,Surabaya
+2000,4,2,120,180,"Mulyorejo, Surabaya"
+2000,3,3,84,110,"Mulyorejo, Surabaya"
+2000,3,3,75,100,Surabaya
+2000,3,2,120,130,Surabaya
+2000,3,3,102,120,"Kenjeran, Surabaya"
+2000,2,1,200,200,"Rungkut, Surabaya"
+2000,5,3,136,260,"Dukuh Pakis, Surabaya"
+2000,3,3,198,195,Surabaya
+2000,3,2,135,77,Surabaya
+2000,3,2,112,95,Surabaya
+2000,3,2,108,138,"Wiyung, Surabaya"
+2000,3,2,90,110,Surabaya
+2000,3,2,197,150,Surabaya
+2000,3,3,112,125,"Wiyung, Surabaya"
+2000,3,2,180,120,Surabaya
+2000,3,2,162,120,Surabaya
+2000,2,2,102,102,"Kenjeran, Surabaya"
+2000,3,2,180,250,Surabaya
+2000,4,2,78,207,Surabaya
+2000,6,2,135,200,Surabaya
+2000,4,3,120,160,Surabaya
+2000,3,2,200,150,Surabaya
+2000,3,2,161,100,"Wiyung, Surabaya"
+2000,4,3,135,180,"Wiyung, Surabaya"
+2000,3,2,200,150,"Sukolilo, Surabaya"
+2000,5,3,200,150,"Tenggilis Mejoyo, Surabaya"
+2000,3,2,228,180,Surabaya
+2000,3,3,119,140,Surabaya
+2000,4,2,220,180,Surabaya
+2000,3,2,161,200,"Rungkut, Surabaya"
+2000,1,1,192,192,Surabaya
+2000,4,3,120,180,Surabaya
+2000,3,3,96,135,Surabaya
+2000,4,3,150,250,"Wiyung, Surabaya"
+2000,3,2,91,80,Surabaya
+2000,3,3,139,150,Surabaya
+2000,3,3,108,120,Surabaya
+2000,4,3,100,128,"Wonocolo, Surabaya"
+2000,3,3,84,110,"Sukolilo, Surabaya"
+2000,3,2,126,168,"Mulyorejo, Surabaya"
+2000,5,2,155,189,Surabaya
+2000,4,3,200,160,"Rungkut, Surabaya"
+2000,6,4,150,150,Surabaya
+2000,3,2,150,145,Surabaya
+2000,3,2,150,160,"Wiyung, Surabaya"
+2000,3,2,102,80,"Kenjeran, Surabaya"
+2000,2,1,230,150,"Sukolilo, Surabaya"
+2000,5,2,135,135,"Dukuh Pakis, Surabaya"
+2000,5,2,120,180,Surabaya
+2000,3,2,108,108,"Lakarsantri, Surabaya"
+2000,3,2,126,115,Surabaya
+2000,3,3,119,119,Surabaya
+2000,4,2,165,150,Surabaya
+2000,3,3,70,84,"Sukolilo, Surabaya"
+2000,2,2,102,80,"Kenjeran, Surabaya"
+2000,3,3,72,105,Surabaya
+2000,4,3,150,260,Surabaya
+2000,4,3,102,145,"Kenjeran, Surabaya"
+2000,4,3,120,135,Surabaya
+2000,3,2,91,91,"Mulyorejo, Surabaya"
+2020,2,2,225,200,"Wiyung, Surabaya"
+2050,3,2,112,95,Surabaya
+2050,2,2,180,150,"Wiyung, Surabaya"
+2050,4,3,222,200,"Rungkut, Surabaya"
+2050,3,2,180,150,Surabaya
+2050,3,3,200,160,"Rungkut, Surabaya"
+2050,4,3,91,130,Surabaya
+2050,3,3,120,120,Surabaya
+2050,3,2,112,95,"Lakarsantri, Surabaya"
+2050,3,2,112,95,"Sambikerep, Surabaya"
+2050,4,3,105,185,Surabaya
+2050,3,3,82,82,"Sukolilo, Surabaya"
+2050,4,3,105,180,"Tenggilis Mejoyo, Surabaya"
+2050,3,3,136,136,Surabaya
+2050,3,2,222,200,Surabaya
+2050,4,3,235,170,Surabaya
+2060,2,1,96,116,"Wiyung, Surabaya"
+2060,1,1,190,120,"Tandes, Surabaya"
+2080,5,4,180,250,Surabaya
+2080,1,1,120,120,"Mulyorejo, Surabaya"
+2080,3,1,153,180,Surabaya
+2090,4,2,120,160,"Rungkut, Surabaya"
+2090,5,3,157,180,"Wiyung, Surabaya"
+2090,3,3,105,150,Surabaya
+2090,3,3,97,96,Surabaya
+2090,3,2,183,190,"Rungkut, Surabaya"
+2090,3,2,135,100,Surabaya
+2090,3,3,135,100,Surabaya
+2100,3,2,112,110,Surabaya
+2100,3,3,144,140,Surabaya
+2100,3,2,171,110,Surabaya
+2100,3,3,112,189,"Wiyung, Surabaya"
+2100,3,2,128,135,"Wiyung, Surabaya"
+2100,4,2,198,100,"Wiyung, Surabaya"
+2100,3,2,105,138,"Rungkut, Surabaya"
+2100,3,2,72,115,Surabaya
+2100,3,2,192,120,"Rungkut, Surabaya"
+2100,4,3,115,180,"Kenjeran, Surabaya"
+2100,4,3,90,150,Surabaya
+2100,2,2,102,170,"Kenjeran, Surabaya"
+2100,4,3,120,200,Surabaya
+2100,5,3,150,260,"Lakarsantri, Surabaya"
+2100,3,2,236,150,"Tenggilis Mejoyo, Surabaya"
+2100,3,2,128,144,"Sukolilo, Surabaya"
+2100,3,2,161,150,"Wiyung, Surabaya"
+2100,3,2,175,200,"Wiyung, Surabaya"
+2100,5,4,122,180,"Rungkut, Surabaya"
+2100,3,2,90,170,"Wiyung, Surabaya"
+2100,2,2,180,150,"Wiyung, Surabaya"
+2100,3,3,104,170,Surabaya
+2100,3,3,102,15,Surabaya
+2100,4,4,120,165,"Rungkut, Surabaya"
+2100,6,3,200,190,"Rungkut, Surabaya"
+2100,3,3,105,96,Surabaya
+2100,4,3,160,180,Surabaya
+2100,3,2,108,160,Surabaya
+2100,6,4,200,160,Surabaya
+2100,4,2,120,120,Surabaya
+2100,4,3,205,205,"Tambaksari, Surabaya"
+2100,5,3,150,260,Surabaya
+2100,4,3,102,175,Surabaya
+2100,5,2,200,200,"Mulyorejo, Surabaya"
+2100,3,1,150,91,Surabaya
+2100,3,2,72,140,Surabaya
+2100,3,2,96,125,Surabaya
+2100,3,2,120,125,"Kenjeran, Surabaya"
+2100,2,2,105,150,"Wiyung, Surabaya"
+2100,3,2,175,175,"Rungkut, Surabaya"
+2100,3,2,105,138,"Sukolilo, Surabaya"
+2100,3,3,104,170,"Gayungan, Surabaya"
+2100,4,2,144,160,"Mulyorejo, Surabaya"
+2100,3,2,200,180,"Rungkut, Surabaya"
+2100,4,3,210,250,Surabaya
+2100,3,2,136,190,Surabaya
+2100,3,3,91,150,Surabaya
+2100,4,1,231,150,"Rungkut, Surabaya"
+2100,3,1,200,150,"Kenjeran, Surabaya"
+2100,4,3,165,180,"Mulyorejo, Surabaya"
+2100,3,2,120,180,"Mulyorejo, Surabaya"
+2100,3,3,105,150,Surabaya
+2100,5,4,90,150,Surabaya
+2100,4,3,122,180,"Rungkut, Surabaya"
+2100,3,2,105,145,"Dukuh Pakis, Surabaya"
+2100,3,1,194,150,"Mulyorejo, Surabaya"
+2100,3,2,130,105,Surabaya
+2100,4,2,195,160,"Jambangan, Surabaya"
+2100,3,2,183,160,"Tandes, Surabaya"
+2100,5,2,200,180,"Tenggilis Mejoyo, Surabaya"
+2100,4,3,180,200,"Wiyung, Surabaya"
+2100,3,1,194,150,Surabaya
+2100,3,3,91,140,Surabaya
+2100,3,3,112,165,Surabaya
+2100,3,2,150,120,Surabaya
+2100,3,1,180,150,Surabaya
+2100,4,4,135,160,Surabaya
+2100,3,2,136,220,"Sukolilo, Surabaya"
+2100,5,4,120,200,"Mulyorejo, Surabaya"
+2100,5,2,231,150,"Rungkut, Surabaya"
+2100,4,3,120,180,"Tenggilis Mejoyo, Surabaya"
+2100,3,3,112,146,"Wiyung, Surabaya"
+2100,3,3,88,151,"Dukuh Pakis, Surabaya"
+2100,2,1,180,150,"Wiyung, Surabaya"
+2100,3,1,202,160,Surabaya
+2100,3,3,102,150,Surabaya
+2100,4,3,120,180,Surabaya
+2100,5,3,180,200,"Rungkut, Surabaya"
+2100,5,4,115,180,Surabaya
+2100,4,4,105,116,Surabaya
+2100,4,4,229,200,"Rungkut, Surabaya"
+2100,3,3,171,110,Surabaya
+2100,3,2,171,100,Surabaya
+2100,3,2,200,100,Surabaya
+2100,3,2,96,120,"Rungkut, Surabaya"
+2100,3,2,161,160,Surabaya
+2100,4,3,200,210,"Tenggilis Mejoyo, Surabaya"
+2100,3,1,212,110,"Kenjeran, Surabaya"
+2100,3,3,150,91,"Mulyorejo, Surabaya"
+2100,3,3,100,150,"Rungkut, Surabaya"
+2100,4,3,102,130,"Kenjeran, Surabaya"
+2100,2,2,115,135,Surabaya
+2100,4,3,122,120,"Rungkut, Surabaya"
+2100,4,2,72,97,Surabaya
+2100,3,2,105,138,Surabaya
+2100,4,3,108,170,Surabaya
+2100,3,3,99,150,"Dukuh Pakis, Surabaya"
+2100,2,2,112,135,Surabaya
+2100,3,3,96,150,"Kenjeran, Surabaya"
+2100,4,4,104,170,"Gayungan, Surabaya"
+2100,3,3,120,164,"Rungkut, Surabaya"
+2100,3,3,96,135,Surabaya
+2100,3,3,120,165,"Rungkut, Surabaya"
+2100,3,2,136,240,Surabaya
+2100,3,2,144,120,"Rungkut, Surabaya"
+2100,3,2,66,135,Surabaya
+2100,3,4,96,135,Surabaya
+2100,3,4,105,150,Surabaya
+2100,4,4,104,170,Surabaya
+2100,4,3,180,210,"Wiyung, Surabaya"
+2100,3,2,130,210,Surabaya
+2100,3,3,90,130,Surabaya
+2100,4,3,235,180,"Wiyung, Surabaya"
+2100,3,3,104,170,"Wonocolo, Surabaya"
+2100,3,3,135,160,Surabaya
+2100,3,2,150,150,"Jambangan, Surabaya"
+2100,6,2,200,190,"Rungkut, Surabaya"
+2100,5,4,90,140,Surabaya
+2100,4,3,105,138,"Rungkut, Surabaya"
+2100,3,3,91,120,Surabaya
+2100,3,3,102,150,"Rungkut, Surabaya"
+2100,3,2,84,110,Surabaya
+2100,4,3,200,160,"Sukolilo, Surabaya"
+2100,3,2,128,200,"Tandes, Surabaya"
+2100,3,2,135,75,"Gayungan, Surabaya"
+2100,4,4,200,200,Sidoarjo
+2100,4,3,88,120,"Sukolilo, Surabaya"
+2100,4,3,102,130,Surabaya
+2100,3,4,105,144,Surabaya
+2130,3,3,105,150,Surabaya
+2140,2,1,168,128,"Mulyorejo, Surabaya"
+2150,4,1,102,175,Surabaya
+2150,5,4,105,185,"Tenggilis Mejoyo, Surabaya"
+2150,4,3,88,120,Surabaya
+2150,4,3,102,175,Surabaya
+2150,4,3,87,120,"Sukolilo, Surabaya"
+2150,3,3,125,140,Surabaya
+2150,1,1,105,185,Surabaya
+2150,3,3,125,140,"Wonocolo, Surabaya"
+2150,3,2,200,200,"Tenggilis Mejoyo, Surabaya"
+2150,3,2,180,160,"Rungkut, Surabaya"
+2150,4,4,104,135,"Tenggilis Mejoyo, Surabaya"
+2150,3,3,105,185,Surabaya
+2150,3,3,104,135,"Tenggilis Mejoyo, Surabaya"
+2150,3,3,108,128,Surabaya
+2150,3,2,134,213,"Kenjeran, Surabaya"
+2150,5,4,105,185,Surabaya
+2150,4,3,105,185,Surabaya
+2150,4,3,102,175,"Tenggilis Mejoyo, Surabaya"
+2150,4,3,87,130,"Mulyorejo, Surabaya"
+2150,4,3,128,160,"Wiyung, Surabaya"
+2150,3,3,108,125,Surabaya
+2150,4,2,105,155,"Rungkut, Surabaya"
+2150,3,3,84,130,"Mulyorejo, Surabaya"
+2150,4,3,105,185,"Wonocolo, Surabaya"
+2150,5,4,102,175,"Tenggilis Mejoyo, Surabaya"
+2150,5,4,102,175,Surabaya
+2150,4,3,105,155,Surabaya
+2150,4,3,105,185,"Tenggilis Mejoyo, Surabaya"
+2150,5,4,102,175,"Sukolilo, Surabaya"
+2150,4,4,108,135,"Tenggilis Mejoyo, Surabaya"
+2150,2,2,60,95,"Wiyung, Surabaya"
+2150,3,2,125,140,Surabaya
+2150,3,1,200,180,Surabaya
+2150,4,3,112,175,Surabaya
+2150,4,3,88,120,"Sukolilo, Surabaya"
+2150,4,3,105,185,"Rungkut, Surabaya"
+2150,3,1,104,135,"Tenggilis Mejoyo, Surabaya"
+2150,5,4,102,175,"Rungkut, Surabaya"
+2160,3,3,57,100,"Wiyung, Surabaya"
+2170,3,3,122,250,Surabaya
+2170,2,2,122,250,"Kenjeran, Surabaya"
+2170,3,2,183,180,"Rungkut, Surabaya"
+2170,5,4,85,135,Surabaya
+2170,5,4,84,135,Surabaya
+2170,4,3,84,135,Surabaya
+2170,3,2,183,183,Surabaya
+2180,4,4,82,138,"Rungkut, Surabaya"
+2180,3,2,108,125,Surabaya
+2180,2,2,172,172,"Kenjeran, Surabaya"
+2180,3,2,108,125,Surabaya
+2180,3,3,108,120,Surabaya
+2180,3,3,108,125,Surabaya
+2180,4,3,84,135,Surabaya
+2180,3,3,108,125,"Rungkut, Surabaya"
+2190,2,1,218,105,Surabaya
+2200,3,3,96,150,"Kenjeran, Surabaya"
+2200,4,3,90,135,"Mulyorejo, Surabaya"
+2200,3,2,99,175,Surabaya
+2200,5,2,209,250,Surabaya
+2200,3,2,128,135,"Wiyung, Surabaya"
+2200,4,3,105,150,Surabaya
+2200,5,3,180,254,"Tambaksari, Surabaya"
+2200,4,3,90,140,"Mulyorejo, Surabaya"
+2200,2,1,135,135,"Sukolilo, Surabaya"
+2200,3,3,102,156,Surabaya
+2200,3,2,120,105,Surabaya
+2200,2,1,135,110,Surabaya
+2200,4,3,135,150,Surabaya
+2200,3,1,154,130,Surabaya
+2200,3,2,135,125,"Sukolilo, Surabaya"
+2200,4,2,176,205,Surabaya
+2200,4,3,105,150,"Rungkut, Surabaya"
+2200,3,2,162,100,"Sukolilo, Surabaya"
+2200,5,4,90,135,"Mulyorejo, Surabaya"
+2200,4,4,98,196,Surabaya
+2200,2,2,162,110,Surabaya
+2200,3,2,144,70,Surabaya
+2200,4,3,100,175,Surabaya
+2200,4,3,135,135,Surabaya
+2200,3,3,81,170,Surabaya
+2200,4,3,120,200,"Wiyung, Surabaya"
+2200,5,4,120,200,Surabaya
+2200,3,2,200,150,"Tenggilis Mejoyo, Surabaya"
+2200,3,2,180,200,"Rungkut, Surabaya"
+2200,3,3,96,150,"Mulyorejo, Surabaya"
+2200,4,4,102,156,"Kenjeran, Surabaya"
+2200,3,3,102,156,"Kenjeran, Surabaya"
+2200,4,2,165,105,"Sukolilo, Surabaya"
+2200,2,1,200,150,Surabaya
+2200,4,3,120,200,"Wonocolo, Surabaya"
+2200,2,1,200,120,"Rungkut, Surabaya"
+2200,3,2,200,150,"Rungkut, Surabaya"
+2200,4,3,135,135,"Wiyung, Surabaya"
+2200,3,2,177,158,"Wiyung, Surabaya"
+2200,4,3,135,155,Surabaya
+2200,4,3,115,180,Surabaya
+2200,4,3,94,135,Surabaya
+2200,4,3,96,180,"Kenjeran, Surabaya"
+2200,4,3,90,135,Surabaya
+2200,3,3,110,170,"Jambangan, Surabaya"
+2200,5,4,120,200,"Tenggilis Mejoyo, Surabaya"
+2200,4,3,105,150,"Sukolilo, Surabaya"
+2200,3,3,112,100,"Wiyung, Surabaya"
+2200,4,2,135,240,Surabaya
+2200,4,4,120,240,Surabaya
+2200,5,3,200,200,"Tenggilis Mejoyo, Surabaya"
+2200,3,2,135,95,"Sukolilo, Surabaya"
+2200,5,4,105,150,Surabaya
+2200,4,3,153,250,"Wiyung, Surabaya"
+2200,4,2,200,265,"Tambaksari, Surabaya"
+2200,2,1,120,120,Surabaya
+2200,4,3,115,180,"Rungkut, Surabaya"
+2200,4,3,144,230,"Tambaksari, Surabaya"
+2200,5,4,105,150,"Rungkut, Surabaya"
+2200,4,2,120,160,Surabaya
+2200,3,3,108,176,"Wiyung, Surabaya"
+2200,3,2,112,95,Surabaya
+2200,3,2,120,100,Surabaya
+2200,3,2,153,150,Surabaya
+2200,4,2,120,200,"Wiyung, Surabaya"
+2200,3,2,135,145,"Sukolilo, Surabaya"
+2200,3,2,194,125,Surabaya
+2200,2,2,200,150,"Tenggilis Mejoyo, Surabaya"
+2200,2,2,105,96,Surabaya
+2200,4,3,162,204,"Sukolilo, Surabaya"
+2200,4,3,94,135,"Wonocolo, Surabaya"
+2200,4,3,120,190,Surabaya
+2200,4,3,120,200,Surabaya
+2200,3,2,110,150,Surabaya
+2200,4,3,120,180,"Rungkut, Surabaya"
+2200,5,4,135,160,Surabaya
+2200,4,3,96,160,"Kenjeran, Surabaya"
+2200,4,3,136,146,"Kenjeran, Surabaya"
+2200,3,3,198,200,Surabaya
+2200,4,3,94,135,"Tenggilis Mejoyo, Surabaya"
+2200,4,3,84,135,"Sukolilo, Surabaya"
+2200,5,2,200,190,Surabaya
+2200,4,3,96,180,Surabaya
+2200,5,4,94,135,Surabaya
+2200,5,4,115,185,"Rungkut, Surabaya"
+2200,3,2,164,200,Surabaya
+2200,3,4,90,270,"Benowo, Surabaya"
+2200,2,1,135,100,"Mulyorejo, Surabaya"
+2200,5,3,180,254,"Mulyorejo, Surabaya"
+2200,3,3,120,200,"Wonocolo, Surabaya"
+2200,3,2,144,92,Surabaya
+2200,3,2,120,180,"Lakarsantri, Surabaya"
+2200,3,2,176,150,"Rungkut, Surabaya"
+2200,3,2,176,110,"Rungkut, Surabaya"
+2200,4,2,160,160,"Wiyung, Surabaya"
+2200,7,1,204,150,"Wonocolo, Surabaya"
+2200,4,4,120,180,Surabaya
+2200,5,4,84,135,Surabaya
+2200,5,3,86,160,"Wonocolo, Surabaya"
+2200,5,4,120,240,Surabaya
+2200,3,2,115,150,"Rungkut, Surabaya"
+2200,5,2,190,250,Surabaya
+2200,4,3,140,140,Surabaya
+2200,4,3,120,180,"Tenggilis Mejoyo, Surabaya"
+2200,5,4,128,132,"Jambangan, Surabaya"
+2200,4,4,90,97,Surabaya
+2200,5,3,162,240,"Wiyung, Surabaya"
+2200,3,2,150,120,Surabaya
+2200,3,2,220,160,Surabaya
+2200,5,3,135,270,"Mulyorejo, Surabaya"
+2200,7,4,180,180,Surabaya
+2200,4,3,200,150,Surabaya
+2200,4,2,225,150,Surabaya
+2200,5,2,135,150,"Mulyorejo, Surabaya"
+2200,4,3,100,150,"Sukolilo, Surabaya"
+2200,3,2,165,150,Surabaya
+2200,3,3,112,100,"Lakarsantri, Surabaya"
+2200,4,4,102,156,Surabaya
+2200,3,2,167,202,Surabaya
+2200,3,2,135,128,"Wiyung, Surabaya"
+2200,2,2,60,70,Surabaya
+2200,3,3,135,170,"Dukuh Pakis, Surabaya"
+2200,3,2,112,165,Surabaya
+2200,3,2,204,160,Surabaya
+2200,4,3,100,117,Surabaya
+2200,3,2,105,105,Surabaya
+2200,4,3,120,160,Surabaya
+2200,3,3,102,156,"Mulyorejo, Surabaya"
+2200,4,2,144,237,"Mulyorejo, Surabaya"
+2200,4,4,105,180,"Rungkut, Surabaya"
+2200,2,1,132,100,Surabaya
+2200,3,2,90,100,"Tandes, Surabaya"
+2200,3,2,208,208,Surabaya
+2200,4,3,136,218,"Gayungan, Surabaya"
+2200,2,1,84,84,Surabaya
+2200,3,2,105,138,Surabaya
+2200,4,3,96,180,"Mulyorejo, Surabaya"
+2200,3,3,200,200,Surabaya
+2200,4,4,112,100,"Wiyung, Surabaya"
+2200,3,2,135,95,"Mulyorejo, Surabaya"
+2200,3,2,135,150,"Wiyung, Surabaya"
+2200,3,2,180,180,Surabaya
+2200,3,1,96,150,"Wiyung, Surabaya"
+2200,5,2,219,145,Surabaya
+2220,5,4,123,132,"Jambangan, Surabaya"
+2250,4,3,120,200,Surabaya
+2250,4,3,120,200,"Wonocolo, Surabaya"
+2250,4,4,90,135,Surabaya
+2250,6,3,160,200,"Dukuh Pakis, Surabaya"
+2250,4,3,120,180,"Sukolilo, Surabaya"
+2250,4,3,112,150,"Rungkut, Surabaya"
+2250,3,2,183,183,Surabaya
+2250,4,4,112,190,"Wiyung, Surabaya"
+2250,3,2,91,128,"Mulyorejo, Surabaya"
+2250,3,3,98,176,Surabaya
+2250,3,3,80,125,"Mulyorejo, Surabaya"
+2250,3,2,100,140,"Rungkut, Surabaya"
+2250,3,3,80,125,Surabaya
+2250,5,3,161,250,"Rungkut, Surabaya"
+2250,4,3,135,180,Surabaya
+2250,4,3,90,135,"Mulyorejo, Surabaya"
+2250,4,3,117,140,Surabaya
+2250,4,4,140,180,Surabaya
+2250,4,3,162,200,Surabaya
+2250,4,3,128,200,Surabaya
+2250,3,3,138,145,"Kenjeran, Surabaya"
+2250,3,3,91,135,Surabaya
+2250,3,3,84,137,Surabaya
+2250,5,3,228,250,Surabaya
+2250,4,3,90,135,Surabaya
+2250,4,3,153,150,"Mulyorejo, Surabaya"
+2250,4,2,162,150,Surabaya
+2250,2,2,165,100,Surabaya
+2250,5,4,180,260,"Rungkut, Surabaya"
+2250,2,2,105,96,Surabaya
+2250,3,2,112,180,Surabaya
+2250,3,2,200,180,"Tenggilis Mejoyo, Surabaya"
+2250,4,3,135,135,Surabaya
+2250,3,3,138,145,Surabaya
+2250,3,2,200,180,"Rungkut, Surabaya"
+2250,3,2,171,120,Surabaya
+2250,2,1,180,100,Surabaya
+2250,4,3,120,200,"Tenggilis Mejoyo, Surabaya"
+2250,4,3,105,150,Surabaya
+2250,4,1,180,150,Surabaya
+2250,2,2,90,120,Surabaya
+2250,2,1,157,90,"Rungkut, Surabaya"
+2250,3,3,87,110,"Rungkut, Surabaya"
+2250,7,2,120,240,"Sambikerep, Surabaya"
+2250,4,3,96,180,"Kenjeran, Surabaya"
+2250,3,3,128,125,"Wiyung, Surabaya"
+2250,4,4,105,154,Surabaya
+2250,3,4,138,145,"Kenjeran, Surabaya"
+2250,3,2,144,128,Surabaya
+2250,5,3,135,220,Surabaya
+2250,3,2,180,130,"Rungkut, Surabaya"
+2250,3,2,160,122,Surabaya
+2250,3,2,160,140,Surabaya
+2250,4,1,198,100,"Dukuh Pakis, Surabaya"
+2270,3,2,204,160,Surabaya
+2270,3,3,84,135,Surabaya
+2270,1,1,166,120,"Tambaksari, Surabaya"
+2280,4,4,91,170,"Rungkut, Surabaya"
+2290,3,3,105,100,Surabaya
+2290,4,1,207,120,"Rungkut, Surabaya"
+2290,3,2,167,202,Surabaya
+2290,3,2,136,221,Surabaya
+2290,4,3,120,200,"Wonocolo, Surabaya"
+2290,4,3,135,135,Surabaya
+2300,3,3,110,145,"Sukolilo, Surabaya"
+2300,4,4,168,135,"Sukolilo, Surabaya"
+2300,3,3,136,150,Surabaya
+2300,3,2,84,150,Surabaya
+2300,3,3,104,135,Surabaya
+2300,3,2,136,221,Surabaya
+2300,3,1,198,150,"Dukuh Pakis, Surabaya"
+2300,6,2,180,261,Surabaya
+2300,3,3,72,101,"Tandes, Surabaya"
+2300,4,3,100,150,"Sukolilo, Surabaya"
+2300,3,2,136,221,"Sukolilo, Surabaya"
+2300,3,2,210,123,Surabaya
+2300,3,3,75,75,Surabaya
+2300,3,3,120,160,Surabaya
+2300,4,4,116,143,Surabaya
+2300,3,3,104,135,"Tenggilis Mejoyo, Surabaya"
+2300,3,2,105,138,Surabaya
+2300,4,1,168,135,"Sukolilo, Surabaya"
+2300,3,2,200,140,Surabaya
+2300,3,3,115,120,"Tambaksari, Surabaya"
+2300,3,3,150,200,"Sambikerep, Surabaya"
+2300,3,2,150,150,Surabaya
+2300,4,3,175,225,Surabaya
+2300,4,2,200,200,Surabaya
+2300,4,2,165,220,Surabaya
+2300,2,1,120,120,Surabaya
+2300,5,4,90,140,Surabaya
+2300,4,4,104,135,"Tenggilis Mejoyo, Surabaya"
+2300,3,2,150,100,Surabaya
+2300,4,2,200,200,"Rungkut, Surabaya"
+2300,4,2,189,250,"Sukolilo, Surabaya"
+2300,5,3,189,250,"Mulyorejo, Surabaya"
+2300,3,2,180,120,Surabaya
+2300,4,3,90,135,Surabaya
+2300,4,3,98,150,Surabaya
+2300,3,2,150,200,Surabaya
+2300,3,2,135,135,"Mulyorejo, Surabaya"
+2300,3,3,145,167,"Rungkut, Surabaya"
+2300,4,3,162,140,Surabaya
+2300,4,3,162,150,Surabaya
+2300,3,3,162,100,Surabaya
+2300,3,2,105,138,"Rungkut, Surabaya"
+2300,4,2,126,180,Surabaya
+2300,3,2,113,180,"Sukolilo, Surabaya"
+2300,3,3,105,130,Surabaya
+2300,3,2,175,240,"Wiyung, Surabaya"
+2300,4,4,104,170,"Gayungan, Surabaya"
+2300,4,3,114,170,"Tenggilis Mejoyo, Surabaya"
+2300,3,3,108,135,"Rungkut, Surabaya"
+2300,4,4,135,200,"Wiyung, Surabaya"
+2300,2,2,105,96,"Pakal, Surabaya"
+2300,3,2,136,240,Surabaya
+2300,4,4,160,240,Surabaya
+2300,3,2,210,120,Surabaya
+2300,4,2,182,175,Surabaya
+2300,4,3,120,160,Surabaya
+2300,3,2,114,180,Surabaya
+2300,3,2,200,150,"Rungkut, Surabaya"
+2300,3,1,198,140,"Rungkut, Surabaya"
+2300,3,2,210,132,Surabaya
+2300,3,3,205,130,"Rungkut, Surabaya"
+2300,6,3,195,250,"Rungkut, Surabaya"
+2300,5,4,90,135,Surabaya
+2300,4,3,120,200,Surabaya
+2300,3,2,166,130,Surabaya
+2300,4,2,192,126,Surabaya
+2300,5,4,114,176,"Tenggilis Mejoyo, Surabaya"
+2300,4,2,136,136,Surabaya
+2300,4,3,120,125,Surabaya
+2300,4,3,162,130,Surabaya
+2300,6,3,200,180,Surabaya
+2300,3,3,102,128,"Tambaksari, Surabaya"
+2300,3,3,107,140,"Tenggilis Mejoyo, Surabaya"
+2300,4,2,234,230,Surabaya
+2300,3,2,144,61,Surabaya
+2300,5,4,162,150,Surabaya
+2300,3,3,120,125,Surabaya
+2300,3,2,175,160,Surabaya
+2300,3,2,200,200,Surabaya
+2300,3,2,160,130,Surabaya
+2300,3,2,200,118,Surabaya
+2300,3,2,135,200,Surabaya
+2300,3,2,72,110,Surabaya
+2300,4,1,231,150,"Rungkut, Surabaya"
+2300,4,2,166,130,Surabaya
+2300,3,2,105,160,Surabaya
+2300,3,3,110,145,Surabaya
+2300,4,3,157,187,"Wiyung, Surabaya"
+2300,3,2,160,140,Surabaya
+2300,4,2,200,240,"Rungkut, Surabaya"
+2300,3,2,180,183,Surabaya
+2300,3,2,135,90,"Mulyorejo, Surabaya"
+2300,2,1,135,100,"Sukolilo, Surabaya"
+2300,3,2,225,160,"Wiyung, Surabaya"
+2300,3,1,204,102,"Wiyung, Surabaya"
+2300,4,3,105,160,Surabaya
+2300,3,1,180,120,Surabaya
+2300,5,2,144,270,Surabaya
+2300,3,2,150,100,"Sukolilo, Surabaya"
+2300,3,1,190,150,Surabaya
+2300,3,2,153,260,Surabaya
+2300,3,2,153,200,Surabaya
+2300,3,3,140,140,Surabaya
+2300,4,2,88,140,"Wiyung, Surabaya"
+2300,3,2,90,115,Surabaya
+2300,4,1,200,180,Surabaya
+2300,3,4,112,160,Surabaya
+2300,3,3,164,200,Surabaya
+2300,3,2,105,138,"Sukolilo, Surabaya"
+2300,5,3,165,200,"Gayungan, Surabaya"
+2300,4,3,225,160,Surabaya
+2300,3,2,136,200,Surabaya
+2300,3,2,204,160,"Rungkut, Surabaya"
+2300,3,2,150,124,Surabaya
+2300,3,1,180,120,"Wiyung, Surabaya"
+2300,2,1,190,140,Surabaya
+2300,3,3,136,224,"Sukolilo, Surabaya"
+2300,3,1,135,130,Surabaya
+2300,4,3,210,132,Surabaya
+2300,4,3,114,126,"Rungkut, Surabaya"
+2300,4,3,153,250,Surabaya
+2300,3,3,200,115,Surabaya
+2300,4,4,205,130,"Rungkut, Surabaya"
+2300,4,4,160,230,Surabaya
+2300,3,2,135,115,"Sukolilo, Surabaya"
+2300,4,2,90,100,"Tandes, Surabaya"
+2300,4,2,120,230,Surabaya
+2300,3,3,98,140,Surabaya
+2300,3,3,81,146,"Sambikerep, Surabaya"
+2300,4,3,100,150,Surabaya
+2320,3,3,160,250,Surabaya
+2340,1,1,168,120,Surabaya
+2340,3,3,140,180,Surabaya
+2350,4,3,120,170,"Sukolilo, Surabaya"
+2350,3,2,110,158,"Rungkut, Surabaya"
+2350,4,3,128,160,"Rungkut, Surabaya"
+2350,4,3,102,175,Surabaya
+2350,5,4,102,175,Surabaya
+2350,3,3,160,160,Surabaya
+2350,3,3,97,160,Surabaya
+2350,4,3,180,250,Surabaya
+2350,3,3,160,125,Surabaya
+2350,4,3,120,170,Surabaya
+2350,3,3,180,200,"Rungkut, Surabaya"
+2350,4,4,140,218,Surabaya
+2350,4,3,90,165,Surabaya
+2350,5,3,150,260,Surabaya
+2350,3,3,96,160,"Kenjeran, Surabaya"
+2350,4,3,98,140,Surabaya
+2350,4,3,128,176,Surabaya
+2350,4,3,135,165,Surabaya
+2350,4,3,128,160,Surabaya
+2350,4,4,144,240,Surabaya
+2350,3,3,160,128,"Tenggilis Mejoyo, Surabaya"
+2350,4,3,96,160,"Kenjeran, Surabaya"
+2350,4,3,120,200,Surabaya
+2350,4,3,117,140,Surabaya
+2350,3,2,113,180,Surabaya
+2350,3,3,104,135,Surabaya
+2350,3,3,110,158,"Rungkut, Surabaya"
+2350,4,3,128,176,"Rungkut, Surabaya"
+2350,3,3,96,160,"Mulyorejo, Surabaya"
+2350,4,2,140,210,Surabaya
+2350,4,3,102,175,"Tenggilis Mejoyo, Surabaya"
+2350,3,4,140,218,"Sukolilo, Surabaya"
+2350,4,3,102,150,Surabaya
+2350,3,3,96,160,Surabaya
+2350,3,1,168,145,"Sukolilo, Surabaya"
+2350,5,4,120,160,Surabaya
+2350,5,4,128,160,Surabaya
+2350,5,4,120,170,Surabaya
+2350,5,3,135,220,Surabaya
+2350,5,4,117,140,Surabaya
+2350,4,3,90,135,"Sukolilo, Surabaya"
+2350,3,2,180,123,"Rungkut, Surabaya"
+2350,3,3,156,150,Surabaya
+2350,4,3,96,127,Surabaya
+2350,4,3,153,194,"Kenjeran, Surabaya"
+2350,3,3,96,16,"Kenjeran, Surabaya"
+2350,4,4,160,125,"Tenggilis Mejoyo, Surabaya"
+2350,4,3,90,135,Surabaya
+2350,4,4,72,160,Surabaya
+2350,3,3,160,125,"Tenggilis Mejoyo, Surabaya"
+2350,2,2,110,157,"Rungkut, Surabaya"
+2350,3,2,60,69,Surabaya
+2360,3,2,135,90,Surabaya
+2360,7,3,160,200,"Rungkut, Surabaya"
+2370,3,2,180,160,"Sambikerep, Surabaya"
+2370,1,1,160,160,"Benowo, Surabaya"
+2390,4,4,160,228,"Kenjeran, Surabaya"
+2390,6,3,136,270,"Wiyung, Surabaya"
+2390,4,4,143,130,Surabaya
+2390,1,1,96,96,"Sambikerep, Surabaya"
+2390,3,2,105,180,"Kenjeran, Surabaya"
+2400,4,3,135,160,"Rungkut, Surabaya"
+2400,3,1,104,162,Surabaya
+2400,4,3,125,190,Surabaya
+2400,4,3,128,176,"Rungkut, Surabaya"
+2400,3,3,120,135,Surabaya
+2400,4,3,135,160,Surabaya
+2400,3,2,190,140,Surabaya
+2400,5,3,210,170,Surabaya
+2400,3,3,84,123,Surabaya
+2400,4,3,210,170,Surabaya
+2400,4,4,200,250,Surabaya
+2400,4,3,192,190,Surabaya
+2400,4,3,200,140,Surabaya
+2400,5,4,200,150,"Tenggilis Mejoyo, Surabaya"
+2400,3,3,116,115,Surabaya
+2400,4,3,153,198,Surabaya
+2400,4,3,120,200,"Wonocolo, Surabaya"
+2400,4,3,90,165,Surabaya
+2400,4,3,160,230,"Kenjeran, Surabaya"
+2400,3,2,91,70,"Kenjeran, Surabaya"
+2400,3,3,120,180,"Sambikerep, Surabaya"
+2400,4,3,135,180,"Rungkut, Surabaya"
+2400,4,3,183,250,Surabaya
+2400,3,3,165,150,Surabaya
+2400,3,1,150,175,Surabaya
+2400,3,3,116,115,"Tandes, Surabaya"
+2400,4,3,105,150,"Rungkut, Surabaya"
+2400,3,2,180,180,"Dukuh Pakis, Surabaya"
+2400,4,2,176,140,Surabaya
+2400,4,2,180,170,"Mulyorejo, Surabaya"
+2400,3,2,135,170,"Mulyorejo, Surabaya"
+2400,3,2,162,149,Surabaya
+2400,3,1,171,200,Surabaya
+2400,4,3,193,170,"Sukolilo, Surabaya"
+2400,3,3,110,160,Surabaya
+2400,4,3,165,175,"Mulyorejo, Surabaya"
+2400,6,2,180,256,"Lakarsantri, Surabaya"
+2400,4,3,153,250,Surabaya
+2400,2,1,152,95,Surabaya
+2400,4,3,135,150,Surabaya
+2400,3,2,200,200,"Kenjeran, Surabaya"
+2400,5,4,135,160,"Rungkut, Surabaya"
+2400,4,4,150,200,Surabaya
+2400,4,3,120,125,"Sambikerep, Surabaya"
+2400,4,4,105,160,Surabaya
+2400,4,4,148,150,"Wiyung, Surabaya"
+2400,3,2,135,135,"Mulyorejo, Surabaya"
+2400,3,3,110,160,"Dukuh Pakis, Surabaya"
+2400,3,4,127,175,"Gayungan, Surabaya"
+2400,4,2,112,165,Surabaya
+2400,3,3,225,180,"Wiyung, Surabaya"
+2400,5,4,200,250,Surabaya
+2400,3,2,180,70,Surabaya
+2400,3,2,72,100,"Mulyorejo, Surabaya"
+2400,4,2,200,140,"Sukolilo, Surabaya"
+2400,3,2,176,140,Surabaya
+2400,3,2,200,180,"Rungkut, Surabaya"
+2400,4,2,198,150,"Tenggilis Mejoyo, Surabaya"
+2400,3,2,135,100,Surabaya
+2400,4,3,192,220,"Sukolilo, Surabaya"
+2400,4,3,112,165,"Sambikerep, Surabaya"
+2400,3,1,150,175,"Rungkut, Surabaya"
+2400,3,2,160,160,Surabaya
+2400,3,2,144,128,Surabaya
+2400,3,1,216,160,Surabaya
+2400,3,2,200,140,Surabaya
+2400,4,2,135,200,"Mulyorejo, Surabaya"
+2400,3,2,72,98,Surabaya
+2400,4,4,111,156,Surabaya
+2400,2,2,235,215,Surabaya
+2400,3,1,216,160,"Dukuh Pakis, Surabaya"
+2400,3,2,180,150,Surabaya
+2400,2,1,120,60,"Lakarsantri, Surabaya"
+2400,4,3,120,125,"Benowo, Surabaya"
+2400,3,2,120,100,Surabaya
+2400,3,2,160,110,Surabaya
+2400,3,1,219,180,Surabaya
+2400,3,2,162,149,"Lakarsantri, Surabaya"
+2400,3,2,162,149,"Sambikerep, Surabaya"
+2400,4,3,180,230,"Rungkut, Surabaya"
+2400,5,2,112,250,"Jambangan, Surabaya"
+2400,4,2,150,175,"Tenggilis Mejoyo, Surabaya"
+2420,3,3,100,141,Surabaya
+2440,2,2,143,120,"Tambaksari, Surabaya"
+2450,4,4,210,265,"Rungkut, Surabaya"
+2450,4,3,123,205,Surabaya
+2450,4,3,105,185,"Tenggilis Mejoyo, Surabaya"
+2450,4,3,123,205,"Tenggilis Mejoyo, Surabaya"
+2450,4,3,144,185,Surabaya
+2450,3,3,108,175,"Mulyorejo, Surabaya"
+2450,4,3,120,200,Surabaya
+2450,4,4,110,160,Surabaya
+2450,4,3,210,180,"Rungkut, Surabaya"
+2450,2,1,175,200,"Wiyung, Surabaya"
+2450,4,3,132,192,Surabaya
+2450,3,3,120,120,Surabaya
+2450,2,2,112,124,Surabaya
+2450,3,2,90,100,"Tandes, Surabaya"
+2450,4,3,114,170,"Tenggilis Mejoyo, Surabaya"
+2450,4,3,84,135,"Lakarsantri, Surabaya"
+2450,5,4,123,205,"Tenggilis Mejoyo, Surabaya"
+2450,3,2,120,130,"Waru, Sidoarjo"
+2450,4,3,84,135,Surabaya
+2450,4,3,133,205,Surabaya
+2450,4,3,210,180,Surabaya
+2450,4,3,105,185,Surabaya
+2450,3,3,128,188,"Rungkut, Surabaya"
+2450,3,2,160,120,Surabaya
+2450,4,4,212,265,"Rungkut, Surabaya"
+2450,2,2,175,200,"Wiyung, Surabaya"
+2450,4,3,133,166,Surabaya
+2450,4,4,144,200,"Rungkut, Surabaya"
+2450,5,4,105,185,Surabaya
+2450,3,2,150,120,"Sukolilo, Surabaya"
+2450,2,3,167,190,"Wiyung, Surabaya"
+2450,4,3,120,180,Surabaya
+2450,4,4,150,200,Surabaya
+2450,3,3,90,120,Surabaya
+2450,5,4,97,145,Surabaya
+2450,4,3,133,205,"Rungkut, Surabaya"
+2450,3,2,112,124,"Tandes, Surabaya"
+2470,1,1,148,120,"Gayungan, Surabaya"
+2480,5,3,190,200,"Sukolilo, Surabaya"
+2480,4,3,160,240,Surabaya
+2480,3,2,160,150,Surabaya
+2480,5,2,207,180,"Rungkut, Surabaya"
+2490,4,2,200,150,"Tenggilis Mejoyo, Surabaya"
+2490,3,2,200,150,"Tenggilis Mejoyo, Surabaya"
+2490,3,2,112,165,Surabaya
+2490,3,3,84,130,Surabaya
+2490,4,3,100,175,Surabaya
+2490,4,3,153,194,"Kenjeran, Surabaya"
+2490,4,3,148,200,Surabaya
+2500,5,3,165,225,Surabaya
+2500,3,2,105,180,Surabaya
+2500,3,2,168,150,"Rungkut, Surabaya"
+2500,4,3,175,250,Surabaya
+2500,3,3,105,200,Surabaya
+2500,2,2,146,140,Surabaya
+2500,4,3,98,134,Surabaya
+2500,4,3,200,200,"Rungkut, Surabaya"
+2500,1,3,225,150,"Sukolilo, Surabaya"
+2500,2,3,85,230,Surabaya
+2500,4,3,100,160,Surabaya
+2500,5,4,120,170,"Mulyorejo, Surabaya"
+2500,3,2,72,78,"Sukolilo, Surabaya"
+2500,4,3,160,240,"Sambikerep, Surabaya"
+2500,3,1,165,120,"Sukolilo, Surabaya"
+2500,4,4,144,200,Surabaya
+2500,4,3,151,150,"Wiyung, Surabaya"
+2500,4,3,225,200,"Wiyung, Surabaya"
+2500,3,2,153,204,Surabaya
+2500,1,1,200,200,Surabaya
+2500,4,2,96,127,Surabaya
+2500,3,3,162,164,Surabaya
+2500,4,2,135,180,Surabaya
+2500,3,2,160,150,Surabaya
+2500,6,3,200,200,"Tenggilis Mejoyo, Surabaya"
+2500,4,3,165,250,"Mulyorejo, Surabaya"
+2500,3,2,188,200,Surabaya
+2500,4,3,150,200,Surabaya
+2500,3,2,150,140,Surabaya
+2500,4,3,98,140,Surabaya
+2500,5,3,200,200,"Tenggilis Mejoyo, Surabaya"
+2500,4,2,200,80,"Tenggilis Mejoyo, Surabaya"
+2500,3,3,128,155,"Wiyung, Surabaya"
+2500,5,3,135,135,"Sukolilo, Surabaya"
+2500,4,4,160,140,"Dukuh Pakis, Surabaya"
+2500,3,2,175,120,"Mulyorejo, Surabaya"
+2500,3,2,160,135,Surabaya
+2500,4,2,234,234,"Tenggilis Mejoyo, Surabaya"
+2500,4,3,135,144,Surabaya
+2500,3,2,180,123,"Rungkut, Surabaya"
+2500,3,3,157,190,"Wiyung, Surabaya"
+2500,3,3,180,180,Surabaya
+2500,3,2,160,180,Surabaya
+2500,3,3,97,150,Surabaya
+2500,4,3,162,210,Surabaya
+2500,3,2,200,165,Surabaya
+2500,2,2,135,100,"Mulyorejo, Surabaya"
+2500,3,3,120,180,Surabaya
+2500,4,3,102,175,Surabaya
+2500,4,3,150,200,Surabaya
+2500,3,2,115,130,Surabaya
+2500,3,1,135,135,"Mulyorejo, Surabaya"
+2500,2,1,179,150,Surabaya
+2500,4,2,112,165,Surabaya
+2500,2,1,200,140,"Rungkut, Surabaya"
+2500,3,2,136,240,Surabaya
+2500,4,4,180,180,"Benowo, Surabaya"
+2500,4,2,96,127,"Lakarsantri, Surabaya"
+2500,4,2,162,120,Surabaya
+2500,3,2,150,150,Surabaya
+2500,3,3,108,125,Surabaya
+2500,3,4,120,170,Surabaya
+2500,3,3,200,240,"Rungkut, Surabaya"
+2500,5,3,180,135,Surabaya
+2500,3,2,182,128,Surabaya
+2500,3,2,180,128,"Sukolilo, Surabaya"
+2500,4,2,162,200,Surabaya
+2500,5,3,150,135,Surabaya
+2500,3,3,110,165,Surabaya
+2500,4,3,105,180,Surabaya
+2500,2,1,105,84,Surabaya
+2500,3,2,195,154,Surabaya
+2500,5,3,120,200,"Wiyung, Surabaya"
+2500,3,1,115,115,Surabaya
+2500,4,3,162,190,Surabaya
+2500,4,4,120,148,Surabaya
+2500,4,3,144,220,Surabaya
+2500,4,3,162,200,Surabaya
+2500,3,1,180,70,Surabaya
+2500,2,2,117,111,Surabaya
+2500,3,2,228,110,"Sambikerep, Surabaya"
+2500,3,2,150,124,Surabaya
+2500,4,3,150,100,"Rungkut, Surabaya"
+2500,4,3,120,170,"Sukolilo, Surabaya"
+2500,3,3,91,135,"Mulyorejo, Surabaya"
+2500,4,3,98,179,Surabaya
+2500,3,3,119,208,"Mulyorejo, Surabaya"
+2500,3,2,153,153,"Rungkut, Surabaya"
+2500,2,4,112,200,"Sambikerep, Surabaya"
+2500,5,3,136,120,"Sukolilo, Surabaya"
+2500,3,2,149,139,Surabaya
+2500,4,3,170,150,Surabaya
+2500,4,4,90,150,Surabaya
+2500,3,2,187,130,Surabaya
+2500,3,3,91,135,Surabaya
+2500,3,2,165,165,"Mulyorejo, Surabaya"
+2500,3,3,157,190,Surabaya
+2500,6,2,220,180,"Rungkut, Surabaya"
+2500,5,3,180,180,Surabaya
+2500,2,1,209,150,Surabaya
+2500,3,2,135,120,Surabaya
+2500,3,3,110,160,Surabaya
+2500,4,2,200,240,"Tenggilis Mejoyo, Surabaya"
+2500,3,2,152,152,"Rungkut, Surabaya"
+2500,4,2,226,148,Surabaya
+2500,5,4,150,200,Surabaya
+2500,4,4,105,200,Surabaya
+2500,3,2,153,120,Surabaya
+2500,4,3,128,256,Surabaya
+2500,6,3,136,160,"Wiyung, Surabaya"
+2500,4,4,157,190,"Wiyung, Surabaya"
+2500,3,1,162,130,Surabaya
+2500,4,3,150,200,"Dukuh Pakis, Surabaya"
+2500,4,3,120,170,Surabaya
+2500,5,1,200,180,Surabaya
+2500,3,2,105,121,Surabaya
+2500,3,2,135,128,Surabaya
+2500,5,3,236,170,"Tenggilis Mejoyo, Surabaya"
+2500,3,3,110,168,Surabaya
+2500,4,2,144,220,"Jambangan, Surabaya"
+2500,4,3,114,145,Surabaya
+2500,5,3,180,250,"Wiyung, Surabaya"
+2500,3,2,153,153,"Jambangan, Surabaya"
+2500,3,2,152,150,Surabaya
+2500,3,2,144,150,Surabaya
+2500,4,3,105,105,Surabaya
+2500,4,3,130,150,Surabaya
+2500,2,1,96,61,"Jambangan, Surabaya"
+2500,4,3,98,134,"Mulyorejo, Surabaya"
+2500,4,3,120,180,"Wonocolo, Surabaya"
+2500,4,2,209,150,"Dukuh Pakis, Surabaya"
+2500,4,3,120,180,Surabaya
+2500,5,4,114,145,Surabaya
+2500,4,2,175,225,Surabaya
+2500,3,2,160,100,Surabaya
+2500,3,2,175,250,Surabaya
+2500,3,3,180,200,"Rungkut, Surabaya"
+2500,3,3,135,178,"Pakal, Surabaya"
+2500,3,3,214,165,"Tambaksari, Surabaya"
+2500,4,2,162,130,Surabaya
+2500,3,3,112,190,Surabaya
+2500,4,4,108,150,"Rungkut, Surabaya"
+2500,7,3,132,174,"Gayungan, Surabaya"
+2500,6,2,180,207,"Rungkut, Surabaya"
+2500,5,3,165,225,"Mulyorejo, Surabaya"
+2500,4,3,98,134,"Kenjeran, Surabaya"
+2500,4,2,120,240,Surabaya
+2500,3,2,180,160,"Dukuh Pakis, Surabaya"
+2500,3,2,166,130,Surabaya
+2500,4,4,165,220,"Jambangan, Surabaya"
+2500,4,3,150,250,Surabaya
+2500,4,3,140,220,Surabaya
+2500,4,3,210,249,"Rungkut, Surabaya"
+2500,3,3,110,165,"Dukuh Pakis, Surabaya"
+2500,4,4,108,215,"Rungkut, Surabaya"
+2500,4,4,198,250,Surabaya
+2500,3,2,180,140,"Rungkut, Surabaya"
+2500,3,3,120,130,"Lakarsantri, Surabaya"
+2500,5,3,126,200,"Jambangan, Surabaya"
+2500,4,3,135,200,Surabaya
+2500,4,4,212,265,"Rungkut, Surabaya"
+2500,5,3,175,200,"Wiyung, Surabaya"
+2500,4,3,120,200,Surabaya
+2500,2,2,167,140,"Wiyung, Surabaya"
+2500,3,2,225,200,Surabaya
+2500,3,2,72,94,Surabaya
+2500,3,2,123,102,"Dukuh Pakis, Surabaya"
+2500,4,4,100,160,"Mulyorejo, Surabaya"
+2500,3,3,175,110,"Wiyung, Surabaya"
+2500,4,4,119,208,"Kenjeran, Surabaya"
+2500,3,2,124,155,"Gayungan, Surabaya"
+2500,6,3,180,180,"Wiyung, Surabaya"
+2500,3,2,160,216,Surabaya
+2500,3,2,144,150,"Wiyung, Surabaya"
+2500,3,3,180,140,"Kenjeran, Surabaya"
+2500,3,3,126,226,"Wiyung, Surabaya"
+2500,3,3,180,180,"Wiyung, Surabaya"
+2500,4,4,112,200,"Lakarsantri, Surabaya"
+2500,3,2,225,160,"Wiyung, Surabaya"
+2500,3,2,180,150,Surabaya
+2500,3,3,120,190,"Sukolilo, Surabaya"
+2500,3,3,136,150,"Gayungan, Surabaya"
+2500,4,2,236,200,"Tenggilis Mejoyo, Surabaya"
+2500,5,4,120,170,Surabaya
+2500,4,2,161,188,"Wiyung, Surabaya"
+2500,4,3,140,200,"Mulyorejo, Surabaya"
+2500,3,2,150,150,"Jambangan, Surabaya"
+2500,4,4,190,175,Surabaya
+2500,2,2,175,175,"Wiyung, Surabaya"
+2500,4,2,168,250,Surabaya
+2500,3,2,228,110,Surabaya
+2500,2,1,200,200,Surabaya
+2500,3,3,225,225,"Wiyung, Surabaya"
+2500,4,3,160,160,Surabaya
+2500,3,3,160,160,"Benowo, Surabaya"
+2500,4,4,150,200,Surabaya
+2500,4,2,147,200,"Sukolilo, Surabaya"
+2500,2,1,105,125,Surabaya
+2500,3,1,137,237,Surabaya
