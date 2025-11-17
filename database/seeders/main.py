@@ -1,29 +1,47 @@
 import os
-from sqlalchemy import text
+import logging
+import pandas as pd
+from pathlib import Path
+from sqlmodel import Session
 from app.core.db import engine
 
-BASE_DIR = os.path.dirname(__file__)
+from app.schemas.location import Location
+from app.schemas.house import House
+
+BASE_DIR = Path(os.path.dirname(__file__))
+
+logging.basicConfig(
+    filename=BASE_DIR / "log.txt",
+    filemode="w",
+    level=logging.ERROR,
+)
+
+
+def insert_locations(session):
+    df = pd.read_csv(BASE_DIR / "locations.csv")
+
+    for _, row in df.iterrows():
+        row = row.to_dict()
+        movement = Location(**row)
+        session.add(movement)
+
+    session.commit()
+
+
+def insert_houses(session):
+    df = pd.read_csv(BASE_DIR / "houses.csv")
+    for _, row in df.iterrows():
+        row = row.to_dict()
+        record = House(**row)
+        session.add(record)
+
+    session.commit()
 
 
 def seed():
-    with engine.connect() as conn:
-        with open(os.path.join(BASE_DIR, "locations.sql"), "r") as file:
-            sql_statements = file.read()
-            try:
-                conn.execute(text(sql_statements))
-                conn.commit()
-            except Exception as e:
-                print(e)
-                conn.rollback()
-
-        with open(os.path.join(BASE_DIR, "houses.sql"), "r") as file:
-            sql_statements = file.read()
-            try:
-                conn.execute(text(sql_statements))
-                conn.commit()
-            except Exception as e:
-                print(e)
-                conn.rollback()
+    with Session(engine) as session:
+        insert_locations(session)
+        insert_houses(session)
 
 
 if __name__ == "__main__":
