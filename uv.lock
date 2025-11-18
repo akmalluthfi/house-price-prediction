@@ -536,6 +536,7 @@ dependencies = [
     { name = "pydantic-settings" },
     { name = "scikit-learn" },
     { name = "sqlmodel" },
+    { name = "xgboost-cpu" },
 ]
 
 [package.dev-dependencies]
@@ -557,6 +558,7 @@ requires-dist = [
     { name = "pydantic-settings", specifier = ">=2.12.0" },
     { name = "scikit-learn", specifier = ">=1.7.2" },
     { name = "sqlmodel", specifier = ">=0.0.27" },
+    { name = "xgboost-cpu", specifier = ">=3.1.1" },
 ]
 
 [package.metadata.requires-dev]
@@ -2434,4 +2436,20 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/86/eb/20b6cdf273913d0ad05a6a14aed4b9a85591c18a987a3d47f20fa13dcc47/websockets-15.0.1-cp313-cp313-win32.whl", hash = "sha256:ba9e56e8ceeeedb2e080147ba85ffcd5cd0711b89576b83784d8605a7df455fa", size = 176393, upload-time = "2025-03-05T20:02:53.814Z" },
     { url = "https://files.pythonhosted.org/packages/1b/6c/c65773d6cab416a64d191d6ee8a8b1c68a09970ea6909d16965d26bfed1e/websockets-15.0.1-cp313-cp313-win_amd64.whl", hash = "sha256:e09473f095a819042ecb2ab9465aee615bd9c2028e4ef7d933600a8401c79561", size = 176837, upload-time = "2025-03-05T20:02:55.237Z" },
     { url = "https://files.pythonhosted.org/packages/fa/a8/5b41e0da817d64113292ab1f8247140aac61cbf6cfd085d6a0fa77f4984f/websockets-15.0.1-py3-none-any.whl", hash = "sha256:f7a866fbc1e97b5c617ee4116daaa09b722101d4a3c170c787450ba409f9736f", size = 169743, upload-time = "2025-03-05T20:03:39.41Z" },
+]
+
+[[package]]
+name = "xgboost-cpu"
+version = "3.1.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+    { name = "scipy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/33/39/68b4bad51f8993ca4bef69af5fba962cdbff80b6acaab74671446db6845f/xgboost_cpu-3.1.1.tar.gz", hash = "sha256:d8615d2a83ff524fb15e9d36948dca0c56e73b255d9c874b568c9c985839ef40", size = 1237559, upload-time = "2025-10-21T21:11:44.191Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b1/65/638106a4fd7df80b98c5f5fa524c93baa96130f5688db1c4da5dea8242c0/xgboost_cpu-3.1.1-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:0a8a36a5895f8b0ba928f70909669ae44a29fd4b92e015d584bb4d840c25d9e4", size = 4952708, upload-time = "2025-10-21T21:12:28.598Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/6c/b7031dc0bdf0eac2f67fad068dbf9def8bd6a85d80af6c5e517ef207b4c2/xgboost_cpu-3.1.1-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:a6621e32501433c4ec31da72734e151802a26bb9e68a71fe5d26e07ac146277e", size = 5303801, upload-time = "2025-10-21T21:13:07.616Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/9b/54db6fe37c3d01cd21b4031d4aed3fe3a75616f4c9043f42a4c3736ddfa1/xgboost_cpu-3.1.1-py3-none-win_amd64.whl", hash = "sha256:c0cdf8e71ed87a6f4da738826ca69a7f228ddeb695b4a25595f5953a378df926", size = 2056424, upload-time = "2025-10-21T21:13:48.204Z" },
+    { url = "https://files.pythonhosted.org/packages/b6/1e/46e78dae2e7951be81663b4178b87d9645da7a401c13e6f7de2415ea27f5/xgboost_cpu-3.1.1-py3-none-win_arm64.whl", hash = "sha256:0e32b7360596818985b02371706e992173d861b2cbbb6ac1a16924d6ead3f87a", size = 2005462, upload-time = "2025-10-21T21:13:33.166Z" },
 ]
