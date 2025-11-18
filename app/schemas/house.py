@@ -34,8 +34,8 @@ class PaginatedHouseResponse(BaseModel):
 class HouseRequest(BaseModel):
     bedroom: int = ModelField(ge=0)
     bathroom: int = ModelField(ge=0)
-    land_area: int = ModelField(ge=15)
-    building_area: int = ModelField(ge=15)
+    land_area: int = ModelField(ge=0)
+    building_area: int = ModelField(ge=0)
     location_id: int | str = ModelField(ge=0, serialization_alias="location")
 
 
@@ -45,4 +45,6 @@ class HouseResponse(BaseModel):
     bathroom: int
     land_area: int
     building_area: int
+    # total_rooms: int
+    # land_efficiency: float
     location: LocationResponse | None = None
